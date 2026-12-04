@@ -1,0 +1,156 @@
+{
+  "name": "Steam locomotive",
+  "unit": "USRA Light Mikado 2-8-2 freight locomotive (1918-1929)",
+  "first_built": {
+    "year": 1804,
+    "what": "Richard Trevithick's Penydarren locomotive, the first to haul a load on rails",
+    "source": "https://www.guinnessworldrecords.com/world-records/454107-first-steam-locomotive-to-run-on-rails"
+  },
+  "setting": "Vehicle",
+  "setting_detail": "On a mainline freight run",
+  "energy": {
+    "mode": "Working hard up a grade",
+    "ins": [
+      {
+        "form": "Chemical",
+        "watts": 25500000,
+        "label": "fuel burned"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Motion",
+        "watts": 1530000,
+        "useful": true,
+        "label": "pulling a heavy load"
+      },
+      {
+        "form": "Heat",
+        "watts": 23970000,
+        "useful": false,
+        "label": "smoke, exhaust and friction"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/USRA_Light_Mikado",
+      "https://forum.trains.com/t/the-units-and-measure-of-steam-locomotive-thermal-efficiency/317259",
+      "https://patents.google.com/patent/US4425763A/en"
+    ],
+    "notes": "Grate area 67 sq ft (Wikipedia). Firing rate assumed 100 lb coal per sq ft of grate per hour, inside the 50-200 lb/sq ft/hr range from Bruce's chart cited on the Trains forum: 6,700 lb/hr. Bituminous coal at 13,000 BTU/lb (1 lb/hr = 3,810 W) gives 25.5 MW. Drawbar thermal efficiency 6%, the usual figure for American steam (Trains forum; US patent 4,425,763 says reciprocating steam locomotives averaged about 5% and never beat about 8%): 1.53 MW, about 2,050 drawbar hp, below the 2,991 hp cylinder rating Wikipedia lists. Firing rate and coal heating value are estimates.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "A division freight run: fire banked overnight in the roundhouse, fired up before dawn, eight hours on the road with grades, sidings and level running, then fire cleaned at the far terminal",
+    "measure": "Fuel power going in",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "00:00",
+        "end": "04:00",
+        "watts": 760000,
+        "label": "fire banked in the roundhouse"
+      },
+      {
+        "start": "04:00",
+        "end": "05:30",
+        "watts": 3800000,
+        "label": "building up the fire and steam pressure"
+      },
+      {
+        "start": "05:30",
+        "end": "06:00",
+        "watts": 1900000,
+        "label": "ready track, coupling to the train"
+      },
+      {
+        "start": "14:00",
+        "end": "15:00",
+        "watts": 1900000,
+        "label": "arriving and switching at the yard"
+      },
+      {
+        "start": "15:00",
+        "end": "16:00",
+        "watts": 500000,
+        "label": "fire cleaned and dumped at the ash pit"
+      }
+    ],
+    "cycles": [
+      {
+        "start": "06:00",
+        "end": "14:00",
+        "on_min": 20,
+        "off_min": 40,
+        "on_watts": 25500000,
+        "off_watts": 6000000
+      }
+    ],
+    "produces": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/USRA_Light_Mikado",
+      "https://forum.trains.com/t/the-units-and-measure-of-steam-locomotive-thermal-efficiency/317259"
+    ],
+    "notes": "Estimate. Banked fire about 200 lb coal/hr, fire-up about 1,000 lb/hr, standing about 500 lb/hr, level running and waiting in sidings about 1,575 lb/hr (6 MW), hard pulling on grades 6,700 lb/hr. The eight road hours burn about 26,000 lb (13 short tons), inside the tender's 16-tonne coal capacity.",
+    "estimate": true
+  },
+  "peak_watts": 25500000,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        79
+      ],
+      [
+        "Iron",
+        14
+      ],
+      [
+        "Copper",
+        2
+      ],
+      [
+        "Other",
+        5
+      ]
+    ],
+    "total_weight": "477,400 lb (about 239 tons) with tender: engine 292,000 lb, tender 185,400 lb",
+    "sources": [
+      "https://en.wikipedia.org/wiki/USRA_Light_Mikado"
+    ],
+    "notes": "Weights from Wikipedia. Split is an estimate: boiler, firebox, frames (cast steel), wheels, rods and the tender tank are steel; cylinders, saddle, grates and some castings are cast iron; brass and bronze bearings, piping and fittings count as Copper; Other covers babbitt, asbestos lagging, firebrick arch, glass and paint.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1919,
+    "nominal_usd": 53600,
+    "today_usd": 998000,
+    "cpi_note": "BLS CPI-U annual averages: 1919 = 17.3; 2025 = 322.1 (mean of BLS 2025 half-year indexes 320.229 and 324.000; October 2025 was not collected)",
+    "what": "One new unit, built to a standard government design",
+    "sources": [
+      "https://www.asterhobby.com/pdf/railwayhistory/2017_18_USRA_Mikado.pdf",
+      "https://data.bls.gov/timeseries/CUUR0000SA0?years_option=all_years"
+    ],
+    "notes": "The $53,600 figure comes from a model maker's history sheet and has no primary citation; I could not confirm it in USRA records. Year taken as 1919, mid-production of the original USRA orders.",
+    "estimate": true
+  },
+  "patent": {
+    "number": "US 2,759",
+    "year": 1842,
+    "inventor": "Matthias W. Baldwin",
+    "title": "Locomotive steam engine (flexible beam truck, for adapting locomotives to the curves and undulations of the road)",
+    "figure": "Fig. 1",
+    "drawing_description": "Side view of an early locomotive, long and low, facing left. A horizontal boiler barrel runs most of the length with a tall smokestack at the front and a raised firebox and footplate at the rear. Underneath, a row of wheels: two fore driving wheels near the front and one larger hind driving wheel toward the rear, all drawn as plain circles with spokes. The steam cylinder M sits low and slanted at the front, drawn as a long rectangle with flanges. From it the piston rod N runs back to a crosshead slide O on guide bars. A long connecting rod K runs from the slide back to a crank pin on the hind wheel. Two coupling rods L, L run forward from the hind wheel to the two fore wheels. Above the fore wheels, a short horizontal vibrating bar C spans their axle boxes and is hung from the frame by a pivot pin A at its middle (point B), so the two wheels can rise and fall like a seesaw. Callouts: M cylinder, N piston rod, O slide, K connecting rod, L coupling rods, A pivot pin, C vibrating bar. The patent text was read in OCR form; wheel count and boiler details should be checked against the drawing sheet.",
+    "url": "https://patents.google.com/patent/US2759A/en"
+  },
+  "how_it_works": "A fire of coal heats water in a long boiler until it becomes high-pressure steam. The steam pushes pistons back and forth inside two cylinders, and rods turn that push into the rotation of the big driving wheels. Spent steam blasts up the smokestack, which pulls air through the fire and keeps it burning hot. Only about one part in sixteen of the coal's energy ends up pulling the train; the rest leaves as hot smoke and steam.",
+  "clue_notes": [
+    "Tens of megawatts of fuel go in, and only about six percent comes out as motion, a sign of an old, hot, inefficient heat engine.",
+    "The trace starts before dawn with a slow warm-up and ends with the fire being dumped, a machine that needs hours of tending and burns fuel even while standing.",
+    "Almost all steel and cast iron, and it weighs over two hundred tons.",
+    "About a million of today's dollars for one unit.",
+    "It is a vehicle, and it pulls a long string of freight cars.",
+    "A patent drawing of a locomotive's cylinder, rods and wheels, from the early years of American railroading."
+  ],
+  "fun_fact": "The first USRA locomotive, Baltimore & Ohio No. 4500, a Light Mikado, was built by Baldwin in 20 days in 1918, a record for an engine of its size.",
+  "fun_fact_source": "https://asme.org/About-ASME/Engineering-History/Landmarks/147-Baltimore-Ohio-4500-Freight-USRA-2-8-2A"
+}

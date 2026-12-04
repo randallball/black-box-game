@@ -1,0 +1,130 @@
+{
+  "name": "Incandescent light bulb",
+  "unit": "GE 60-watt soft white A19 incandescent bulb (1,000-hour life, about 840 lumens), sold until the federal phase-out",
+  "first_built": {
+    "year": 1879,
+    "what": "Thomas Edison's carbonized cotton-thread filament lamp, which burned for about 14.5 hours in October 1879",
+    "source": "https://www.energy.gov/articles/history-light-bulb"
+  },
+  "setting": "Home",
+  "setting_detail": "In the living room, on in the evening",
+  "energy": {
+    "mode": "Switched on",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 60,
+        "label": "wall outlet"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Light",
+        "watts": 3,
+        "useful": true,
+        "label": "visible light"
+      },
+      {
+        "form": "Light",
+        "watts": 45,
+        "useful": false,
+        "label": "infrared, felt as warmth"
+      },
+      {
+        "form": "Heat",
+        "watts": 12,
+        "useful": false,
+        "label": "heat carried off through its body"
+      }
+    ],
+    "sources": [
+      "https://courses.ems.psu.edu/egee102/node/2364",
+      "https://www.energystar.gov/products/lighting_fans/light_bulbs/learn_about_led_bulbs",
+      "https://www.1000bulbs.com/product/111176/GE-41028-4PK.html"
+    ],
+    "notes": "Penn State puts visible light at about 5% of input (3 W); DOE and ENERGY STAR round it to 10% light and 90% heat. Most of the waste leaves as infrared radiation (Light category per the brief). The 45 W infrared / 12 W conducted split is an estimate based on the filament radiating most of its power.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "A living room lamp on a winter weekday: on before work, then from dusk until bed",
+    "measure": "Power from the wall",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "06:30",
+        "end": "07:30",
+        "watts": 60,
+        "label": "morning before work"
+      },
+      {
+        "start": "17:00",
+        "end": "23:00",
+        "watts": 60,
+        "label": "dusk until bed"
+      }
+    ],
+    "cycles": [],
+    "produces": false,
+    "sources": [
+      "https://www.energy.gov/sites/default/files/2021-08/ES-EE%20Lighting_080921.pdf"
+    ],
+    "notes": "Usage pattern is an estimate; 7 hours a day is on the high side for one lamp but typical for a main living room light in winter. Pure on/off with no standby."
+  },
+  "peak_watts": 60,
+  "materials": {
+    "split": [
+      [
+        "Glass",
+        82
+      ],
+      [
+        "Aluminum",
+        8
+      ],
+      [
+        "Copper",
+        2
+      ],
+      [
+        "Other",
+        8
+      ]
+    ],
+    "total_weight": "about 1.1 oz (32 g)",
+    "sources": [
+      "https://satco.com/products/S3938"
+    ],
+    "notes": "Weight from a SATCO 60 W A19 spec (0.07 lb). Split is an estimate: thin glass envelope plus glass stem and black glass insulator in the base; aluminum screw shell; copper-clad lead-in wires; Other = basing cement, solder, nickel and molybdenum supports and a tungsten filament weighing a few hundredths of a gram.",
+    "estimate": true
+  },
+  "price": {
+    "year": 2014,
+    "nominal_usd": 0.37,
+    "today_usd": 0.49,
+    "cpi_note": "BLS CPI-U annual average, 2014 (236.736) -> 2024 (313.689)",
+    "what": "One, sold in a four-pack",
+    "sources": [
+      "https://www.dallasnews.com/business/technology/2014/04/04/the-cost-savings-analysis-of-different-light-bulbs/"
+    ]
+  },
+  "patent": {
+    "number": "US 223,898",
+    "year": 1880,
+    "inventor": "Thomas A. Edison",
+    "title": "Electric-Lamp",
+    "figure": "Fig. 1",
+    "drawing_description": "A side section of the lamp, taller than wide. A pear-shaped glass bulb fills most of the frame, with a narrow neck at the bottom. Inside, a carbon filament (n) is wound into a loose spiral coil standing upright in the middle of the bulb. Its two thickened ends (c) hold fine platinum wires (d) that run down and pass through the sealed glass at the base as the leading wires (x, z). Just outside the glass, short copper wires attach to them. A thin tube (a), drawn in dotted lines, shows where the air was pumped out before the glass was sealed. Key letters: n = spiral carbon filament; c = thickened filament ends; d = platinum wires; x, z = lead wires through the glass; a = sealed pump tube.",
+    "url": "https://patents.google.com/patent/US223898A/en"
+  },
+  "how_it_works": "Current flows through a thin coiled tungsten wire, the filament. The wire resists the current and heats to about 2,500 C, hot enough to glow white. The glass bulb holds an inert gas, not air, so the hot wire does not burn up. Most of the energy leaves as infrared heat; only a few percent becomes visible light.",
+  "clue_notes": [
+    "Electricity goes in and almost all of it comes out as heat and infrared; only a sliver is the useful output.",
+    "Square blocks of a steady 60 W, on in the early morning and again all evening, off at night and during the day.",
+    "Almost all glass, with a small aluminum base.",
+    "Less than a dollar: something sold in packs.",
+    "Found in lamps and ceiling fixtures in every room of a house.",
+    "The patent drawing shows a pear-shaped glass bulb with a coiled carbon thread inside and wires sealed through the glass."
+  ],
+  "fun_fact": "A bulb in a Livermore, California fire station has been burning almost nonstop since 1901 and passed one million hours in 2015.",
+  "fun_fact_source": "https://www.guinnessworldrecords.com/world-records/longest-burning-light-bulb"
+}

@@ -1,0 +1,138 @@
+{
+  "name": "Phonograph",
+  "unit": "KLH Model Eleven portable stereo phonograph (1964), Garrard changer, transistor amplifier, detachable speakers",
+  "first_built": {
+    "year": 1877,
+    "what": "Thomas Edison's tinfoil phonograph",
+    "source": "https://en.wikipedia.org/wiki/Phonograph"
+  },
+  "setting": "Home",
+  "setting_detail": "In the living room after dinner",
+  "energy": {
+    "mode": "Running at living-room volume",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 40,
+        "label": "wall outlet"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Sound",
+        "watts": 0.02,
+        "useful": true,
+        "label": "music"
+      },
+      {
+        "form": "Motion",
+        "watts": 0.5,
+        "useful": true,
+        "label": "a spinning part"
+      },
+      {
+        "form": "Heat",
+        "watts": 39.48,
+        "useful": false,
+        "label": "internal losses"
+      }
+    ],
+    "sources": [
+      "https://radiomuseum.org/r/klh_stereo_phonograph_model_eleven_11.html",
+      "https://radiomuseum.org/r/klh_eleven.html"
+    ],
+    "notes": "No measured wall draw found for this model. The Model Eleven's all-transistor amplifier is rated 30 W peak output, but at living-room volume it delivers about 1 W into the speakers. Estimate: about 12 W for the four-speed changer's induction motor, 28 W for the amplifier and power supply at moderate volume. Speakers of the period convert about 1-2% of their electrical input to sound. The platter needs well under 1 W to turn against stylus drag and bearing friction.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "A weekday evening: a stack of LPs on the changer after dinner, quiet the rest of the day",
+    "measure": "Power from the wall",
+    "base_watts": 0,
+    "segments": [],
+    "cycles": [
+      {
+        "start": "19:00",
+        "end": "22:00",
+        "on_min": 20,
+        "off_min": 2,
+        "on_watts": 40,
+        "off_watts": 28
+      }
+    ],
+    "produces": false,
+    "sources": [
+      "https://radiomuseum.org/r/klh_eleven.html"
+    ],
+    "notes": "An LP side runs about 20 minutes. Between sides the changer drops the next record or the listener flips it; the motor stops but the amplifier stays on. The set has a plain on/off switch with no standby draw. Listening hours are an assumption."
+  },
+  "peak_watts": 40,
+  "materials": {
+    "split": [
+      [
+        "Wood",
+        35
+      ],
+      [
+        "Steel",
+        28
+      ],
+      [
+        "Plastic",
+        12
+      ],
+      [
+        "Copper",
+        7
+      ],
+      [
+        "Aluminum",
+        4
+      ],
+      [
+        "Rubber",
+        3
+      ],
+      [
+        "Other",
+        11
+      ]
+    ],
+    "total_weight": "about 21 lb (9.5 kg)",
+    "sources": [
+      "https://radiomuseum.org/r/klh_eleven.html"
+    ],
+    "notes": "Weight from Radiomuseum. Split is an estimate: wood or fiberboard case and speaker boxes under a vinyl luggage covering; a steel record changer chassis and platter; copper in the power transformer, motor and speaker coils; rubber drive wheel and mat; speaker magnets, paper cones and the circuit board in Other.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1964,
+    "nominal_usd": 199,
+    "today_usd": 2070,
+    "cpi_note": "BLS CPI-U annual average, 1964 (31.0) -> 2025 (about 322; October 2025 data missing, 11-month average 321.9)",
+    "what": "One new portable model",
+    "sources": [
+      "https://radiomuseum.org/r/klh_eleven.html",
+      "https://www.soundandvision.com/content/another-side-klh-model-nineteen"
+    ]
+  },
+  "patent": {
+    "number": "US 372,786",
+    "year": 1887,
+    "inventor": "Emile Berliner",
+    "title": "Gramophone",
+    "figure": "Fig. 1",
+    "drawing_description": "A perspective view of a bench-top recording and playback machine. A T-shaped flat base (A) sits at the bottom. Two upright posts rise from it and carry a horizontal axle with a wide cylindrical drum (G) between them; a hand crank (L) sticks out from one end of the axle. The drum's surface is wrapped in a strip record held by two straight clamping bars (c, d) whose ends are pulled tight by small bolts (q); a thin seam line (z) runs along the drum where the strip's ends meet, and a wavy groove winds across the strip. In front of the drum, a round diaphragm (m) in a ring-shaped frame (n) stands upright, its face at right angles to the drum's axle. A short post (o) at the diaphragm's center holds one end of a thin stylus lever (S), which pivots on a second post (p) on the frame and reaches over so its tip just touches the groove. Label for the illustrator: A base, G drum, L crank, m diaphragm, S stylus, z record seam.",
+    "url": "https://patents.google.com/patent/US372786A"
+  },
+  "how_it_works": "A record carries one long spiral groove whose walls wiggle in the shape of the sound wave. As the motor spins the platter, a needle rides the groove and wiggles with it. A stereo cartridge turns the wiggles of each groove wall into a small voltage, one per channel. The amplifier boosts those voltages enough to push the speaker cones, which move the air.",
+  "clue_notes": [
+    "A few tens of watts in, nearly all lost as heat, with a sliver of sound and a little motion, fits a motor-driven machine whose real job is making sound.",
+    "Power that only appears for a few evening hours, in 20-minute blocks with short dips between them, matches playing one record side after another.",
+    "A box made mostly of wood with steel mechanics and some copper points to a piece of home furniture or luggage holding a motor and speakers.",
+    "About two thousand of today's dollars puts it in the range of a serious home entertainment purchase.",
+    "The living room after dinner says it is home entertainment used for hours at a time.",
+    "The patent drawing shows a crank-turned drum, a diaphragm and a needle riding a wavy groove: a machine that records and plays back sound."
+  ],
+  "fun_fact": "The first words Edison recorded and played back on his tinfoil phonograph were the nursery rhyme \"Mary had a little lamb.\"",
+  "fun_fact_source": "https://en.wikipedia.org/wiki/Phonograph"
+}

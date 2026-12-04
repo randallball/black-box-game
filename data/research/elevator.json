@@ -1,0 +1,184 @@
+{
+  "name": "Elevator",
+  "unit": "Gearless electric traction passenger elevator, 3,500 lb capacity, 350 ft/min, in a 10-story office building (typical current US unit)",
+  "first_built": {
+    "year": 1880,
+    "what": "Werner von Siemens's electric elevator, shown at the Mannheim exhibition",
+    "source": "https://en.wikipedia.org/wiki/Elevator"
+  },
+  "setting": "Office",
+  "setting_detail": "Inside a mid-rise office building",
+  "energy": {
+    "mode": "Fully loaded, at full speed",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 19500,
+        "label": "building power supply"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Potential",
+        "watts": 15200,
+        "useful": true,
+        "label": "raising a heavy load"
+      },
+      {
+        "form": "Heat",
+        "watts": 4250,
+        "useful": false,
+        "label": "motor and friction losses"
+      },
+      {
+        "form": "Sound",
+        "watts": 50,
+        "useful": false,
+        "label": "noise"
+      }
+    ],
+    "sources": [
+      "https://www.kone.com/en/Images/KONE_MonoSpace_700_EPD_2205_tcm17-115859.pdf",
+      "https://www.iso.org/standard/60951.html"
+    ],
+    "notes": "Physics estimate. Counterweight balances the empty car plus 45% of rated load, so a full car (1,588 kg) leaves 55% = 873 kg unbalanced. Lifting 873 kg at 1.78 m/s (350 ft/min) takes 873 x 9.81 x 1.78 = 15.2 kW. Overall efficiency of a permanent-magnet gearless machine, drive and hoistway about 78% (estimate), so 19.5 kW in.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "A weekday in a 10-story office building: morning rush up, steady midday trips, a lunch peak, an evening rush down, then standby overnight",
+    "measure": "Power from the wall",
+    "base_watts": 250,
+    "segments": [],
+    "cycles": [
+      {
+        "start": "06:30",
+        "end": "08:00",
+        "on_min": 1,
+        "off_min": 5,
+        "on_watts": 8000,
+        "off_watts": 600
+      },
+      {
+        "start": "08:00",
+        "end": "09:30",
+        "on_min": 1,
+        "off_min": 1,
+        "on_watts": 19500,
+        "off_watts": 600
+      },
+      {
+        "start": "09:30",
+        "end": "11:45",
+        "on_min": 1,
+        "off_min": 4,
+        "on_watts": 7000,
+        "off_watts": 600
+      },
+      {
+        "start": "11:45",
+        "end": "13:30",
+        "on_min": 1,
+        "off_min": 2,
+        "on_watts": 10000,
+        "off_watts": 600
+      },
+      {
+        "start": "13:30",
+        "end": "16:45",
+        "on_min": 1,
+        "off_min": 4,
+        "on_watts": 7000,
+        "off_watts": 600
+      },
+      {
+        "start": "16:45",
+        "end": "18:30",
+        "on_min": 1,
+        "off_min": 2,
+        "on_watts": 4000,
+        "off_watts": 600
+      },
+      {
+        "start": "18:30",
+        "end": "22:00",
+        "on_min": 1,
+        "off_min": 15,
+        "on_watts": 5000,
+        "off_watts": 400
+      }
+    ],
+    "produces": false,
+    "sources": [
+      "https://www.iso.org/standard/60951.html"
+    ],
+    "notes": "Estimate. ISO 25745-2 splits elevator energy into running and standby; the pattern here follows the usual office traffic peaks. Standby 250 W overnight (controller, door operator, cab lights off) and 600 W idle by day with cab lights and fan on. Morning up-peak trips carry full cars up at about 19.5 kW; evening down-peak trips draw little because full cars descend with gravity helping.",
+    "estimate": true
+  },
+  "peak_watts": 19500,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        52
+      ],
+      [
+        "Iron",
+        20
+      ],
+      [
+        "Plastic",
+        3
+      ],
+      [
+        "Copper",
+        1
+      ],
+      [
+        "Rubber",
+        1
+      ],
+      [
+        "Other",
+        23
+      ]
+    ],
+    "total_weight": "about 7,000 kg (15,300 lb) for a comparable 1,600 kg-rated machine-room-less unit",
+    "sources": [
+      "https://www.kone.com/en/Images/KONE_MonoSpace_700_EPD_2205_tcm17-115859.pdf"
+    ],
+    "notes": "KONE MonoSpace 700 EPD (2019), as quoted in search excerpts: total mass 6,953 kg; ferrous metals (zinc-coated, stainless and cold-rolled steel plus cast iron) 72.11%; aluminum and copper 1.10%. The steel/iron split, the plastic and rubber shares, and the Other remainder (inorganic counterweight filler, electronics, cab finishes) are my estimates; I did not open the PDF.",
+    "estimate": true
+  },
+  "price": {
+    "year": 2025,
+    "nominal_usd": 200000,
+    "today_usd": 200000,
+    "cpi_note": "Current price; no CPI conversion needed (2025 dollars)",
+    "what": "One new unit, installed",
+    "sources": [
+      "https://www.retirementliving.com/home-elevators/commercial-elevator-cost"
+    ],
+    "notes": "Contractor guides give $150,000-$350,000 for a mid-rise traction passenger elevator and $100,000-$250,000 for machine-room-less units; $200,000 is a midpoint estimate.",
+    "estimate": true
+  },
+  "patent": {
+    "number": "US 31,128",
+    "year": 1861,
+    "inventor": "Elisha G. Otis",
+    "title": "Improvement in hoisting apparatus",
+    "figure": "Fig. 1",
+    "drawing_description": "Front view of a tall, narrow hoist framework standing on a base platform A. Two vertical uprights B, B rise from the base, each with a toothed rack C running up its inner face, the teeth drawn as small hooks pointing upward. Between the uprights hangs a flat, open load platform D, guided by grooved uprights at its sides. Above the platform a crosshead carries two pivoted levers with pawls f at their lower ends, pressed outward by springs g toward the racks, so that if the rope goes slack the pawls catch the teeth and stop the fall. The lifting rope G runs from the crosshead up over pulleys at the top of the frame and down to a winding drum H near the bottom. A second rope Q runs from the drum over another pulley to a hanging counterweight R, drawn as a heavy block. A thin control rope T with a branched end runs to a lever that shifts the drive belt. Callouts: A base, B uprights, C toothed racks, D platform, G hoisting rope, H drum, R counterweight. Parts come from garbled OCR of the specification; the exact layout should be checked against the drawing sheet.",
+    "url": "https://patents.google.com/patent/US31128A/en"
+  },
+  "how_it_works": "Steel ropes hang the car on one side of a grooved wheel and a heavy counterweight on the other, so the motor only has to lift the difference. An electric motor turns the wheel, and friction between the ropes and the grooves moves the car up or down. Guide rails keep the car straight, and a governor trips safety brakes that grip the rails if the car ever goes too fast. A controller answers calls from each floor and slows the car to stop level with the landing.",
+  "clue_notes": [
+    "Electricity in and lifting (potential energy) out, with most of the input becoming useful lift.",
+    "Short, sharp bursts of power all day, packed tight in the morning and at lunch, with a low standby draw all night.",
+    "Mostly steel and iron, much of it in rails, ropes and a heavy counterweight.",
+    "About two hundred thousand dollars installed.",
+    "Found in office and other commercial buildings.",
+    "A drawing of a platform hung between two toothed uprights, with ropes, a drum and a counterweight."
+  ],
+  "fun_fact": "In 1854, at New York's Crystal Palace exhibition, Elisha Otis rode a raised platform and had the hoisting rope cut to show that his safety catch would stop the fall.",
+  "fun_fact_source": "https://en.wikipedia.org/wiki/Elisha_Otis"
+}

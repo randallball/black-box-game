@@ -1,0 +1,110 @@
+{
+  "name": "Nuclear reactor",
+  "unit": "Callaway Unit 1, Missouri: Westinghouse four-loop pressurized water reactor, about 1,190 MWe (in service since 1984)",
+  "first_built": {
+    "year": 1942,
+    "what": "Chicago Pile-1, the first reactor to sustain a chain reaction, under the stands of a University of Chicago football field",
+    "source": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
+  },
+  "setting": "Infrastructure",
+  "setting_detail": "Beside a river, feeding the regional grid",
+  "energy": {
+    "mode": "At full power",
+    "ins": [
+      {
+        "form": "Nuclear",
+        "watts": 3565000000,
+        "label": "fuel"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Electricity",
+        "watts": 1190000000,
+        "useful": true,
+        "label": "sent to the grid"
+      },
+      {
+        "form": "Heat",
+        "watts": 2375000000,
+        "useful": false,
+        "label": "warm vapor and cooling water"
+      }
+    ],
+    "sources": [
+      "https://www.nrc.gov/info-finder/reactors/call",
+      "https://en.wikipedia.org/wiki/Callaway_Nuclear_Generating_Station",
+      "https://www.ameren.com/-/media/missouri-site/files/callaway/callaway-fact-sheet.pdf"
+    ],
+    "notes": "NRC licensed thermal power 3,565 MWt (after an uprate from the original 3,411 MWt). Net electrical output about 1,190 MWe (Ameren, Wikipedia; World Nuclear lists 1,215 MWe net, 1,275 MWe gross). Net efficiency 1,190 / 3,565 = 33%. The remaining 67% leaves as low-grade heat, mostly through the cooling tower; the plant's own pumps and fans (gross minus net) are folded into that heat."
+  },
+  "day": {
+    "scenario": "An ordinary day at full power; reactors of this type run flat out around the clock between refueling outages every 18 months",
+    "measure": "Electricity produced",
+    "base_watts": 1190000000,
+    "segments": [],
+    "cycles": [],
+    "produces": true,
+    "sources": [
+      "https://www.eia.gov/nuclear/state/missouri/",
+      "https://www.nrc.gov/info-finder/reactors/call"
+    ],
+    "notes": "US pressurized water reactors run as baseload at near-constant output; national capacity factors exceed 90%. A flat line at net rating is the realistic daily trace. peak_watts is the trace peak (electricity produced); the energy-flow input at that time is 3,565 MW of fission heat."
+  },
+  "peak_watts": 1190000000,
+  "materials": {
+    "split": [
+      [
+        "Concrete",
+        84
+      ],
+      [
+        "Steel",
+        15
+      ],
+      [
+        "Other",
+        1
+      ]
+    ],
+    "total_weight": "about 230,000 metric tons for a 1,000 MWe-class plant (estimate from model-plant data)",
+    "sources": [
+      "https://www.osti.gov/biblio/4284838",
+      "https://www.nrc.gov/docs/ML1306/ML13064A122.pdf",
+      "https://fhr.nuc.berkeley.edu/wp-content/uploads/2014/10/05-001-A_Material_input.pdf"
+    ],
+    "notes": "Based on the ORNL 1000 MWe PWR model plant (Bryan and Dudley, ORNL-TM-4515, 1974) as summarized by NRC Regulatory Guide 4.10 and a UC Berkeley study. Berkeley gives 40 t steel and 90 m3 concrete per average MW for 1970s PWRs; at 900 MW average that is about 36,000 t steel and 81,000 m3 (about 194,000 t) concrete. NRC lists 726 t copper, 47 t lead and 18 t aluminum, all under 1%, so in Other with the uranium fuel (about 100 t). Applying the model plant to Callaway is an estimate.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1984,
+    "nominal_usd": 3000000000,
+    "today_usd": 9060000000,
+    "cpi_note": "BLS CPI-U annual average, 1984 (103.9) -> 2024 (313.689)",
+    "what": "Cost to build one, finished and running",
+    "sources": [
+      "https://www.ameren.com/-/media/missouri-site/files/callaway/callaway-fact-sheet.pdf",
+      "https://en.wikipedia.org/wiki/Callaway_Nuclear_Generating_Station"
+    ]
+  },
+  "patent": {
+    "number": "US 3,114,414",
+    "year": 1963,
+    "inventor": "Donald F. Judd (Babcock and Wilcox)",
+    "title": "Nuclear vapor generating apparatus",
+    "figure": "Fig. 1",
+    "drawing_description": "A schematic flow diagram of a pressurized water reactor plant, drawn as boxes and vessels joined by pipe lines. On the left stands the reactor (12), a tall capsule-shaped pressure vessel. From its top a hot pipe, the hot leg (13A), runs right to the steam generator, a U-shaped heat exchanger (E) whose boiler section (14) is drawn as a vertical shell with a U-tube inside. Above it sits a horizontal steam drum (15), linked by a riser (16) and downcomer pipes (17), with a steam outlet leaving the top. The cooled water returns along the cold leg (13B) through two parallel pumps (18, 19), drawn as circles, each followed by a check valve (20, 21), back into the bottom of the reactor. Gate valves (22, 22A), drawn as bow-tie symbols, sit on the hot and cold legs near the reactor. Off to one side stands the pressurizer, a tall narrow vessel (23) with electric heater rods (35) poking up through its bottom, joined to the hot leg by a surge line (28) and fed at the top by a spray line (42) ending in a spray head (44). Label 12 (reactor), 14 (steam generator), 15 (steam drum), 18 (pump), 23 (pressurizer), 35 (heaters).",
+    "url": "https://patents.google.com/patent/US3114414A/en"
+  },
+  "how_it_works": "Uranium atoms in the fuel rods split when struck by neutrons, releasing heat and more neutrons that keep the chain going. Water pumped through the core at very high pressure gets hot, about 600 F, but cannot boil. That water passes through tubes in a steam generator, where it boils a separate loop of water into steam. The steam spins a turbine and generator, then is cooled back to water, and only about a third of the heat becomes electricity.",
+  "clue_notes": [
+    "Nuclear energy in and electricity out, with two thirds lost as heat, can only be a fission power plant.",
+    "A flat line of more than a billion watts produced all day and night is the signature of baseload generation.",
+    "Concrete makes up most of the weight, as it does for a massive reinforced building with heavy shielding.",
+    "A price in the billions of dollars puts it among the largest single things anyone builds.",
+    "Infrastructure beside a river, feeding the grid, fits a large power station that needs cooling water.",
+    "The patent drawing shows a reactor vessel piped to a steam generator, pumps and a pressurizer, the loop that keeps the core water from boiling."
+  ],
+  "fun_fact": "The first reactor, Chicago Pile-1, produced about half a watt when it first went critical, less than a flashlight bulb.",
+  "fun_fact_source": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
+}

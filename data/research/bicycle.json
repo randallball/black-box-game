@@ -1,0 +1,179 @@
+{
+  "name": "Bicycle",
+  "unit": "Schwinn Varsity 10-speed (1973)",
+  "first_built": {
+    "year": 1817,
+    "what": "Karl Drais's running machine (draisine), the first two-wheeled, steerable rider-powered vehicle",
+    "source": "https://en.wikipedia.org/wiki/Dandy_horse"
+  },
+  "setting": "Vehicle",
+  "setting_detail": "Out on the road during the commute",
+  "energy": {
+    "mode": "Climbing a steady hill",
+    "ins": [
+      {
+        "form": "Motion",
+        "watts": 250,
+        "label": "pushed by a person"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Potential",
+        "watts": 209,
+        "useful": true,
+        "label": "climbing the hill"
+      },
+      {
+        "form": "Motion",
+        "watts": 11,
+        "useful": false,
+        "label": "pushing air aside"
+      },
+      {
+        "form": "Heat",
+        "watts": 18,
+        "useful": false,
+        "label": "rolling friction"
+      },
+      {
+        "form": "Heat",
+        "watts": 12,
+        "useful": false,
+        "label": "friction in moving parts"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bicycle_performance",
+      "https://www.sciencedaily.com/releases/1999/08/990819180058.htm"
+    ],
+    "notes": "Physics estimate. Rider 80 kg plus 18 kg bike on a 7% grade. Drivetrain loss 5% (Wikipedia: derailleur systems lose 1-7%; Johns Hopkins chain tests). 237.5 W at the wheel balances gravity 98 x 9.81 x 0.07 x v, rolling resistance with Crr 0.006, and air drag with CdA 0.6 m2 at v = 3.1 m/s: gravity 209 W, rolling 18 W, air 11 W.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "A weekday commute of about 8 km each way, with one short hill each direction",
+    "measure": "Power put in by a person",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "07:40",
+        "end": "07:52",
+        "watts": 110,
+        "label": "riding to work on the flat"
+      },
+      {
+        "start": "07:52",
+        "end": "07:55",
+        "watts": 250,
+        "label": "climbing the hill"
+      },
+      {
+        "start": "07:55",
+        "end": "07:57",
+        "watts": 20,
+        "label": "coasting down the far side"
+      },
+      {
+        "start": "07:57",
+        "end": "08:05",
+        "watts": 110,
+        "label": "riding to work on the flat"
+      },
+      {
+        "start": "17:30",
+        "end": "17:38",
+        "watts": 110,
+        "label": "riding home on the flat"
+      },
+      {
+        "start": "17:38",
+        "end": "17:41",
+        "watts": 250,
+        "label": "climbing the hill"
+      },
+      {
+        "start": "17:41",
+        "end": "17:43",
+        "watts": 20,
+        "label": "coasting down the far side"
+      },
+      {
+        "start": "17:43",
+        "end": "17:56",
+        "watts": 110,
+        "label": "riding home on the flat"
+      }
+    ],
+    "cycles": [],
+    "produces": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bicycle_performance"
+    ],
+    "notes": "Estimate. Wikipedia gives 100 W for about 20 km/h on an upright roadster; a heavier 10-speed at 110 W cruises near 20 km/h, so 8 km takes about 25 minutes. Hill effort of 250 W is a hard but sustainable few-minute push for an untrained adult (about 2x the one-hour level per Wikipedia). Traffic-light stops are left out.",
+    "estimate": true
+  },
+  "peak_watts": 250,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        85
+      ],
+      [
+        "Rubber",
+        7
+      ],
+      [
+        "Plastic",
+        3
+      ],
+      [
+        "Aluminum",
+        2
+      ],
+      [
+        "Other",
+        3
+      ]
+    ],
+    "total_weight": "about 38-41 lb (17-19 kg) depending on frame size",
+    "sources": [
+      "https://bikehistory.org/bikes/varsity/",
+      "https://www.sheldonbrown.com/varsity.html"
+    ],
+    "notes": "Weight from the 1973 catalog figures on bikehistory.org. Split is an estimate: frame, fork, steel rims, one-piece crank, chain, derailleurs, spokes and fenders are steel; tires and tubes about 1.3 kg; saddle cover, grips and pedal blocks are plastic; brake levers and some fittings aluminum; Other is padding, cable housings and paint.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1973,
+    "nominal_usd": 102.95,
+    "today_usd": 747,
+    "cpi_note": "BLS CPI-U annual averages: 1973 = 44.4; 2025 = 322.1 (mean of BLS 2025 half-year indexes 320.229 and 324.000; October 2025 was not collected)",
+    "what": "One new, from a mail-order catalog",
+    "sources": [
+      "https://bikehistory.org/bikes/varsity/",
+      "https://data.bls.gov/timeseries/CUUR0000SA0?years_option=all_years"
+    ],
+    "notes": "1973 catalog: $102.95 without fenders, $109.95 with chrome fenders."
+  },
+  "patent": {
+    "number": "US 59,915",
+    "year": 1866,
+    "inventor": "Pierre Lallement",
+    "title": "Improvement in velocipedes",
+    "figure": "Fig. 1",
+    "drawing_description": "Side view of a pedal velocipede facing left, on a ground line. Two spoked wheels of nearly equal size, the forward wheel A slightly larger, sit one in front of the other, each drawn as a circle with a thick tire and about twelve straight spokes. A single bar C, like a long flattened arch, runs over the top of both wheels and connects them, with short downward arms at each end reaching the wheel axles. On top of bar C, near its middle, a saddle-seat H rests on a flat spring I that curves up from the bar. At the front, the forward wheel turns in a fork whose top carries a crosswise handlebar D, D with a grip at each end. On the hub of the forward wheel, short crank arms E carry small rocking treadles F (pedals). Callouts: A front drive wheel, B rear wheel, C connecting bar, D handles, E cranks, F treadles, H seat, I spring. Wheel spokes and proportions are inferred; check against the drawing sheet.",
+    "url": "https://patents.google.com/patent/US59915A/en"
+  },
+  "how_it_works": "The rider pushes pedals around on cranks, and a chain carries that turning to a sprocket on the rear wheel. A derailleur shifts the chain between sprockets of different sizes so the rider can trade speed for easier pedaling on hills. Steel tubes hold the rider up over two narrow wheels, and the bike stays upright through steering and forward motion. About 95 percent of the rider's effort reaches the rear wheel; most of it then goes into climbing hills, pushing air aside and flexing the tires.",
+  "clue_notes": [
+    "The only input is human effort as motion, a few hundred watts at most, and most of it goes into lifting weight up a hill.",
+    "Two short bursts near 8 in the morning and 5:30 in the evening, a pattern that matches a trip to work and back.",
+    "Almost all steel, with some rubber, and light enough to lift with one hand.",
+    "A few hundred of today's dollars.",
+    "It is a vehicle that one person rides.",
+    "A side view of a two-wheeled, pedal-driven machine with a seat on a spring."
+  ],
+  "fun_fact": "In their first years, Schwinn sold more Varsity and Continental bikes than all other derailleur-geared bicycles in the US combined.",
+  "fun_fact_source": "https://www.sheldonbrown.com/varsity-shaddox.html"
+}

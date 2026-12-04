@@ -1,0 +1,30 @@
+<svg class="patent" viewBox="0 0 420 300" role="img" aria-label="Patent-style perspective drawing of a mechanism with its case removed: a row of long slanted levers with round buttons at the front, two long notched bars behind them, thin tapes looping over small pulleys to a carrier holding a ball covered in small raised marks, which faces a long horizontal cylinder. A small coil sits to one side." xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="44" cy="62" rx="7" ry="15"/><path d="M44 47 H300 M44 77 H300"/><ellipse cx="300" cy="62" rx="7" ry="15"/>
+<path d="M30 62 H37 M307 62 H318"/>
+<circle cx="200" cy="112" r="22"/><path d="M184 97 H216"/>
+<circle cx="188" cy="100" r="1.2" fill="currentColor" stroke="none"/><circle cx="194" cy="100" r="1.2" fill="currentColor" stroke="none"/><circle cx="200" cy="100" r="1.2" fill="currentColor" stroke="none"/><circle cx="206" cy="100" r="1.2" fill="currentColor" stroke="none"/><circle cx="212" cy="100" r="1.2" fill="currentColor" stroke="none"/><circle cx="185" cy="107" r="1.2" fill="currentColor" stroke="none"/><circle cx="191" cy="107" r="1.2" fill="currentColor" stroke="none"/><circle cx="197" cy="107" r="1.2" fill="currentColor" stroke="none"/><circle cx="203" cy="107" r="1.2" fill="currentColor" stroke="none"/><circle cx="209" cy="107" r="1.2" fill="currentColor" stroke="none"/><circle cx="215" cy="107" r="1.2" fill="currentColor" stroke="none"/><circle cx="182" cy="114" r="1.2" fill="currentColor" stroke="none"/><circle cx="188" cy="114" r="1.2" fill="currentColor" stroke="none"/><circle cx="194" cy="114" r="1.2" fill="currentColor" stroke="none"/><circle cx="200" cy="114" r="1.2" fill="currentColor" stroke="none"/><circle cx="206" cy="114" r="1.2" fill="currentColor" stroke="none"/><circle cx="212" cy="114" r="1.2" fill="currentColor" stroke="none"/><circle cx="218" cy="114" r="1.2" fill="currentColor" stroke="none"/><circle cx="185" cy="121" r="1.2" fill="currentColor" stroke="none"/><circle cx="191" cy="121" r="1.2" fill="currentColor" stroke="none"/><circle cx="197" cy="121" r="1.2" fill="currentColor" stroke="none"/><circle cx="203" cy="121" r="1.2" fill="currentColor" stroke="none"/><circle cx="209" cy="121" r="1.2" fill="currentColor" stroke="none"/><circle cx="215" cy="121" r="1.2" fill="currentColor" stroke="none"/>
+<path d="M180 134 H220 L228 150 H172 Z"/>
+<circle cx="186" cy="160" r="7"/><circle cx="186" cy="160" r="3"/><circle cx="214" cy="160" r="7"/><circle cx="214" cy="160" r="3"/>
+<path d="M60 178 H346 M60 190 H346"/>
+<path d="M100 178 l4 -5 l4 5 M150 178 l4 -5 l4 5 M200 178 l4 -5 l4 5 M250 178 l4 -5 l4 5 M300 178 l4 -5 l4 5 M124 190 l4 5 l4 -5 M224 190 l4 5 l4 -5 M274 190 l4 5 l4 -5"/>
+<path d="M346 178 L370 130 L370 124 M346 190 L384 140"/>
+<circle cx="370" cy="120" r="6"/><circle cx="388" cy="136" r="6"/>
+<path d="M364 118 L193 156 M382 132 L221 157"/>
+<path d="M70 202 H340"/>
+<path d="M112 272 L82 206"/><circle cx="114" cy="276" r="7"/><path d="M142 272 L112 206"/><circle cx="144" cy="276" r="7"/><path d="M172 272 L142 206"/><circle cx="174" cy="276" r="7"/><path d="M202 272 L172 206"/><circle cx="204" cy="276" r="7"/><path d="M232 272 L202 206"/><circle cx="234" cy="276" r="7"/><path d="M262 272 L232 206"/><circle cx="264" cy="276" r="7"/><path d="M292 272 L262 206"/><circle cx="294" cy="276" r="7"/><path d="M322 272 L292 206"/><circle cx="324" cy="276" r="7"/>
+<path d="M80 240 H350" stroke-width="1"/>
+<path d="M100 236 v8 M130 236 v8 M160 236 v8 M190 236 v8 M220 236 v8 M250 236 v8 M280 236 v8 M310 236 v8" stroke-width="2.4"/>
+<rect x="370" y="236" width="30" height="20"/><path d="M376 236 v20 M382 236 v20 M388 236 v20 M394 236 v20 M354 246 H370" stroke-width="1"/>
+</g>
+<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
+<text x="20" y="282">10</text><line x1="34" y1="278" x2="104" y2="272" stroke="currentColor"/>
+<text x="360" y="232">25</text>
+<text x="30" y="194">32</text><line x1="44" y1="188" x2="60" y2="184" stroke="currentColor"/>
+<text x="290" y="114">56</text>
+<text x="240" y="96">80</text><line x1="238" y1="98" x2="220" y2="104" stroke="currentColor"/>
+<text x="110" y="36">89</text><line x1="120" y1="40" x2="128" y2="48" stroke="currentColor"/>
+<text x="20" y="232">11</text><line x1="34" y1="236" x2="80" y2="240" stroke="currentColor"/>
+<text x="330" y="24" font-size="15" font-weight="600">FIG. 1</text>
+</g>
+</svg>

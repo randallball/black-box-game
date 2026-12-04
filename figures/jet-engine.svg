@@ -1,0 +1,22 @@
+<svg class="patent" viewBox="0 0 420 270" role="img" aria-label="Patent-style cut-away drawing: a wide flat drum at the front with an open eye on its face and a vaned wheel inside. Curved trunks sweep back from its rim into a ring of long tubes running back alongside each other, which meet at a bladed wheel. Behind it a cone narrows into a straight pipe open at the rear." xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="80" cy="136" rx="34" ry="108"/><ellipse cx="96" cy="136" rx="34" ry="108"/>
+<ellipse cx="80" cy="136" rx="10" ry="30"/>
+<path d="M80 106 L58 52 M80 166 L58 220 M90 136 L112 136 M84 108 L100 60 M84 164 L100 212" stroke-width="1"/>
+<path d="M112 58 Q130 58 150 66 M118 98 Q134 92 150 96 M124 136 Q138 128 150 130 M118 172 Q134 166 150 164 M112 212 Q130 206 150 198"/>
+<path d="M150 60 H300"/><path d="M150 78 H300"/><path d="M300 60 A9 9 0 0 1 300 78"/><path d="M150 94 H300"/><path d="M150 112 H300"/><path d="M300 94 A9 9 0 0 1 300 112"/><path d="M150 128 H300"/><path d="M150 146 H300"/><path d="M300 128 A9 9 0 0 1 300 146"/><path d="M150 162 H300"/><path d="M150 180 H300"/><path d="M300 162 A9 9 0 0 1 300 180"/><path d="M150 196 H300"/><path d="M150 214 H300"/><path d="M300 196 A9 9 0 0 1 300 214"/>
+<path d="M310 74 L330 110 M310 210 L330 162 M330 104 V168"/>
+<ellipse cx="334" cy="136" rx="6" ry="34"/>
+<path d="M330 104 l6 -3 M330 112 l6 -3 M330 120 l6 -3 M330 128 l6 -3 M330 136 l6 -3 M330 144 l6 -3 M330 152 l6 -3 M330 160 l6 -3 M330 168 l6 -3" stroke-width="1"/>
+<path d="M340 106 L370 122 H408 M340 166 L370 150 H408 M344 136 L366 136" />
+<path d="M366 130 L378 136 L366 142"/>
+</g>
+<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
+<text x="56" y="140">1</text>
+<text x="20" y="36">2</text><line x1="28" y1="38" x2="52" y2="58" stroke="currentColor"/>
+<text x="122" y="40">3</text><line x1="126" y1="44" x2="130" y2="58" stroke="currentColor"/>
+<text x="222" y="40">5</text><line x1="226" y1="44" x2="226" y2="58" stroke="currentColor"/>
+<text x="340" y="70">12</text><line x1="344" y1="74" x2="336" y2="102" stroke="currentColor"/>
+<text x="330" y="258" font-size="15" font-weight="600">FIG. 1</text>
+</g>
+</svg>

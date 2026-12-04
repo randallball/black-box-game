@@ -1,0 +1,165 @@
+{
+  "name": "Refrigerator",
+  "unit": "GE GTE18GTNRWW 17.5 cu ft top-freezer refrigerator (ENERGY STAR, no ice maker)",
+  "first_built": {
+    "year": 1835,
+    "what": "Vapor-compression ice machine built by John Hague to Jacob Perkins's 1834 British patent",
+    "source": "https://www.asme.org/about-asme/engineering-history/landmarks/274-perkins-vapor-compression-cycle-for-refrigeration"
+  },
+  "setting": "Home",
+  "setting_detail": "In the kitchen, on around the clock",
+  "energy": {
+    "mode": "Running",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 90,
+        "label": "wall outlet"
+      },
+      {
+        "form": "Heat",
+        "watts": 140,
+        "label": "heat drawn out of a cold space"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Heat",
+        "watts": 140,
+        "useful": true,
+        "label": "released through coils on the back"
+      },
+      {
+        "form": "Heat",
+        "watts": 90,
+        "useful": false,
+        "label": "motor work, also released into the room"
+      }
+    ],
+    "sources": [
+      "https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2344566/export/pdf",
+      "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16932",
+      "https://www.solar.com/learn/how-many-watts-does-a-refrigerator-use/"
+    ],
+    "notes": "Running draw of about 90 W is an estimate near the 100-150 W range published for top-freezer compressors, set so the day trace reproduces the ENERGY STAR rating of 359 kWh/yr (0.98 kWh/day). Heat moved (140 W) assumes a coefficient of performance of about 1.55, typical of small household compressors; this is an estimate. All 230 W ends up as heat in the kitchen.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "An ordinary weekday in a family kitchen: the compressor cycles on and off all day and runs longer after the door is opened at dinner",
+    "measure": "Power from the wall",
+    "base_watts": 2,
+    "segments": [
+      {
+        "start": "17:30",
+        "end": "19:00",
+        "watts": 90,
+        "label": "door opened often while cooking dinner; compressor runs nonstop"
+      },
+      {
+        "start": "02:10",
+        "end": "02:35",
+        "watts": 450,
+        "label": "defrost heater"
+      }
+    ],
+    "cycles": [
+      {
+        "start": "00:00",
+        "end": "17:30",
+        "on_min": 24,
+        "off_min": 36,
+        "on_watts": 90,
+        "off_watts": 2
+      },
+      {
+        "start": "19:00",
+        "end": "24:00",
+        "on_min": 26,
+        "off_min": 34,
+        "on_watts": 90,
+        "off_watts": 2
+      }
+    ],
+    "produces": false,
+    "sources": [
+      "https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2344566/export/pdf",
+      "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16932"
+    ],
+    "notes": "Duty cycle of about 40-43% and 90 W running draw give about 0.99 kWh/day, matching the 359 kWh/yr ENERGY STAR figure. Off draw of 2 W for the control board is an estimate. A real unit also runs a defrost heater (a few hundred watts for about 20 minutes once or twice a day); it is left out so the trace peak matches the energy-flow clue. Add it back if a defrost spike is wanted, and raise peak_watts to match. Defrost heater added back: about 450 W for 25 minutes once a day (typical for frost-free top-freezer units)."
+  },
+  "peak_watts": 450,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        50
+      ],
+      [
+        "Plastic",
+        22
+      ],
+      [
+        "Foam",
+        12
+      ],
+      [
+        "Glass",
+        5
+      ],
+      [
+        "Copper",
+        3
+      ],
+      [
+        "Aluminum",
+        3
+      ],
+      [
+        "Iron",
+        2
+      ],
+      [
+        "Other",
+        3
+      ]
+    ],
+    "total_weight": "about 173 lb (net weight listed for the sibling GTE18GTHBB)",
+    "sources": [
+      "https://www.geappliances.com/appliance/GE-ENERGY-STAR-17-5-Cu-Ft-Top-Freezer-Refrigerator-GTE18GTHBB",
+      "https://orbi.uliege.be/bitstream/2268/102036/2/Poster_SB.pdf",
+      "https://api.environdec.com/api/v1/EPDLibrary/Files/f4036441-d00a-44c1-7508-08dba3f6d3f1/Data"
+    ],
+    "notes": "Blend of an average-fridge recycling breakdown (iron/steel about 42%, plastics about 17%, polyurethane foam about 11%, plus a separate compressor) and a manufacturer EPD (ferrous about 26%, plastics about 39%, glass about 30% for a glass-door design). Adjusted for a plain steel-door top-freezer: steel cabinet and compressor shell, plastic liners, foam walls, glass shelves, copper and aluminum tubing, cast-iron compressor parts.",
+    "estimate": true
+  },
+  "price": {
+    "year": 2026,
+    "nominal_usd": 1049,
+    "today_usd": 1049,
+    "cpi_note": "Current 2026 list price; no conversion needed",
+    "what": "One new unit, list price",
+    "sources": [
+      "https://www.geappliances.com/appliance/GE-ENERGY-STAR-17-5-Cu-Ft-Top-Freezer-Refrigerator-GTE18GTNRWW"
+    ]
+  },
+  "patent": {
+    "number": "US 10,221",
+    "year": 1853,
+    "inventor": "Alexander C. Twining",
+    "title": "Manufacturing Ice",
+    "figure": "Fig. 1",
+    "drawing_description": "A sectional side view of the whole apparatus, wider than tall. On the left stands a vertical pump cylinder (a) drawn as a tall rectangle with a piston and a piston rod rising out of the top. Valved pipes leave it: an induction pipe (e) running in low from the exhaust vessel, and an eduction pipe (g) leaving from the top. In the middle sits the exhaust vessel or 'cistern' (d), a low flat box where the volatile liquid boils and absorbs heat; above it a row of small branching tubes with tiny holes (the 'percolator') sprays ether over the water chambers. On the right is the 'restorer' (j), a coiled pipe drawn as stacked loops inside a taller rectangular tank (c) of cooling water, with an inlet and an overflow for the water. A connecting pipe with a cock (t) runs back from the bottom of the restorer coil to the cistern, closing the loop. Key numerals: a = pump cylinder; d = cistern (evaporator); j = restorer coil (condenser); c = cooling-water tank; t = return cock (expansion valve); e/g = suction and discharge pipes. Note: built from the specification text; check the drawing image on the patent page before redrawing.",
+    "url": "https://patents.google.com/patent/US10221A/en"
+  },
+  "how_it_works": "A pump squeezes a refrigerant gas, which makes it hot. The hot gas flows through coils on the back of the fridge, gives its heat to the kitchen air, and turns to liquid. The liquid then passes through a narrow opening into coils inside the fridge, where it boils at low pressure and soaks up heat from the food. The gas returns to the pump and the loop repeats, switched on and off by a thermostat.",
+  "clue_notes": [
+    "It takes in electricity and also pulls heat out of something, then dumps all of it as heat: a machine that moves heat rather than making it.",
+    "A low draw that cycles on and off day and night, plus one tall spike in the small hours from a heater that melts frost off the cold coils",
+    "Mostly steel and plastic with a thick layer of foam insulation and some glass shelves.",
+    "About a thousand dollars: a major home appliance.",
+    "It lives in the kitchen and stays plugged in around the clock.",
+    "The patent drawing shows a pump, a coil in a water tank, and a box where a liquid boils to make ice: the cycle every fridge still uses."
+  ],
+  "fun_fact": "A typical new US refrigerator uses about a quarter of the energy of a 1973 model, while holding about 20% more food and costing about half as much.",
+  "fun_fact_source": "https://www.energy.gov/cmei/buildings/articles/refrigerator-standards-save-consumers-billions"
+}

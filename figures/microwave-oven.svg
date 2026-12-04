@@ -1,0 +1,25 @@
+<svg class="patent" viewBox="0 0 420 260" role="img" aria-label="Patent-style schematic: a transformer drawn as two coils, wired to two round tubes with spoke-like vanes around a small center. Short lines carry their output into a tall box that opens downward onto a conveyor belt carrying small items." xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M8 84 H40 M8 156 H40"/>
+<path d="M40 84 q10 6 0 12 q10 6 0 12 q10 6 0 12 q10 6 0 12 q10 6 0 12 q10 6 0 12"/>
+<path d="M51 80 V160 M55 80 V160" stroke-width="1.2"/>
+<path d="M68 72 q-10 6 0 12 q-10 6 0 12 q-10 6 0 12 q-10 6 0 12 q-10 6 0 12 q-10 6 0 12 q-10 6 0 12 q-10 6 0 12 q-10 6 0 12 q-10 6 0 12 q-10 6 0 12"/>
+<path d="M68 72 H120 V70 H134 M68 204 H134 V186"/>
+<path d="M66 138 H110 M110 138 L156 74 M110 138 L156 182"/>
+<circle cx="160" cy="70" r="26"/><circle cx="160" cy="70" r="4"/><path d="M186.0 70.0 L171.0 70.0 M178.4 88.4 L167.8 77.8 M160.0 96.0 L160.0 81.0 M141.6 88.4 L152.2 77.8 M134.0 70.0 L149.0 70.0 M141.6 51.6 L152.2 62.2 M160.0 44.0 L160.0 59.0 M178.4 51.6 L167.8 62.2 "/>
+<circle cx="160" cy="186" r="26"/><circle cx="160" cy="186" r="4"/><path d="M186.0 186.0 L171.0 186.0 M178.4 204.4 L167.8 193.8 M160.0 212.0 L160.0 197.0 M141.6 204.4 L152.2 193.8 M134.0 186.0 L149.0 186.0 M141.6 167.6 L152.2 178.2 M160.0 160.0 L160.0 175.0 M178.4 167.6 L167.8 178.2 "/>
+<path d="M186 70 H244 M186 186 H244"/><circle cx="240" cy="70" r="5"/><circle cx="240" cy="186" r="5"/>
+<path d="M248 206 V40 H316 V206"/>
+<rect x="200" y="226" width="210" height="14" rx="7"/><circle cx="208" cy="233" r="5"/><circle cx="402" cy="233" r="5"/>
+<rect x="236" y="212" width="30" height="14" rx="3"/><rect x="296" y="212" width="30" height="14" rx="3"/><rect x="356" y="212" width="30" height="14" rx="3"/>
+</g>
+<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
+<text x="186" y="30">10</text><line x1="186" y1="34" x2="176" y2="50" stroke="currentColor"/>
+<text x="186" y="234">11</text>
+<text x="118" y="44">13</text><line x1="130" y1="48" x2="148" y2="58" stroke="currentColor"/>
+<text x="20" y="66">18</text>
+<text x="330" y="70">23</text><line x1="328" y1="66" x2="316" y2="70" stroke="currentColor"/>
+<text x="398" y="214">28</text>
+<text x="330" y="136" font-size="15" font-weight="600">FIG. 1</text>
+</g>
+</svg>

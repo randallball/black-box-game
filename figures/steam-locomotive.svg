@@ -1,0 +1,27 @@
+<svg class="patent" viewBox="0 0 420 280" role="img" aria-label="Patent-style side view of a long, low machine facing left: a horizontal barrel with a tall stack at the front and a raised platform at the rear. Beneath are two spoked wheels in front and one larger spoked wheel behind, linked by rods to a slanted cylinder at the front. A short bar pivots over the two front wheels." xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M70 118 H300 V178 H70 Z"/>
+<path d="M90 118 V58 M108 118 V58 M82 58 H116 L112 48 H86 Z"/>
+<path d="M300 100 H360 V178 M300 100 V118 M330 100 V82 H366 V100"/>
+<path d="M60 178 H372"/>
+<path d="M48 160 L100 176 L104 194 L44 178 Z"/>
+<path d="M102 186 H160 M150 180 H190 M150 192 H190"/>
+<path d="M170 186 L300 186"/>
+<path d="M120 198 H196 M196 198 L300 190" stroke-width="2.4"/>
+<circle cx="120" cy="214" r="30"/><circle cx="120" cy="214" r="34"/><path d="M120.0 214.0 L150.0 214.0 M120.0 214.0 L144.3 231.6 M120.0 214.0 L129.3 242.5 M120.0 214.0 L110.7 242.5 M120.0 214.0 L95.7 231.6 M120.0 214.0 L90.0 214.0 M120.0 214.0 L95.7 196.4 M120.0 214.0 L110.7 185.5 M120.0 214.0 L129.3 185.5 M120.0 214.0 L144.3 196.4 " stroke-width="1"/>
+<circle cx="196" cy="214" r="30"/><circle cx="196" cy="214" r="34"/><path d="M196.0 214.0 L226.0 214.0 M196.0 214.0 L220.3 231.6 M196.0 214.0 L205.3 242.5 M196.0 214.0 L186.7 242.5 M196.0 214.0 L171.7 231.6 M196.0 214.0 L166.0 214.0 M196.0 214.0 L171.7 196.4 M196.0 214.0 L186.7 185.5 M196.0 214.0 L205.3 185.5 M196.0 214.0 L220.3 196.4 " stroke-width="1"/>
+<circle cx="300" cy="204" r="40"/><circle cx="300" cy="204" r="44"/><path d="M300.0 204.0 L340.0 204.0 M300.0 204.0 L334.6 224.0 M300.0 204.0 L320.0 238.6 M300.0 204.0 L300.0 244.0 M300.0 204.0 L280.0 238.6 M300.0 204.0 L265.4 224.0 M300.0 204.0 L260.0 204.0 M300.0 204.0 L265.4 184.0 M300.0 204.0 L280.0 169.4 M300.0 204.0 L300.0 164.0 M300.0 204.0 L320.0 169.4 M300.0 204.0 L334.6 184.0 " stroke-width="1"/>
+<path d="M118 172 H198" stroke-width="3"/><circle cx="158" cy="172" r="4"/>
+<path d="M20 248 H400"/>
+</g>
+<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
+<text x="24" y="156">M</text><line x1="34" y1="158" x2="52" y2="166" stroke="currentColor"/>
+<text x="134" y="140">N</text><line x1="140" y1="144" x2="140" y2="184" stroke="currentColor"/>
+<text x="168" y="140">O</text><line x1="174" y1="144" x2="172" y2="180" stroke="currentColor"/>
+<text x="236" y="216">K</text><line x1="240" y1="204" x2="244" y2="188" stroke="currentColor"/>
+<text x="150" y="246">L</text><line x1="154" y1="234" x2="156" y2="200" stroke="currentColor"/>
+<text x="150" y="158">A</text>
+<text x="196" y="164">C</text>
+<text x="20" y="274" font-size="15" font-weight="600">FIG. 1</text>
+</g>
+</svg>

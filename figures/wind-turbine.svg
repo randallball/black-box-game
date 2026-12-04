@@ -1,0 +1,26 @@
+<svg class="patent" viewBox="0 0 320 390" role="img" aria-label="Patent-style drawing: a tall, slim tapering tower with a rounded housing on top. Two long, narrow blades stretch left and right from a small hub. A dashed vertical line runs up the tower, set slightly to one side of the hub's center." xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="wt-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="currentColor" stroke-width="1"/></pattern></defs>
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M140 362 L147 142 L155 142 L162 362 Z"/>
+<rect x="141" y="134" width="20" height="8"/>
+<circle cx="151" cy="117" r="19"/>
+<circle cx="157" cy="117" r="7"/>
+<path d="M151 112 C112 110 62 113 20 115 L20 119 C62 121 112 123 151 122"/>
+<path d="M163 112 C202 110 252 113 300 115 L300 119 C252 121 202 123 163 122"/>
+<path d="M157 111 v12 M151 117 h12" stroke-width="1"/>
+<path d="M151 60 V380" stroke-dasharray="7 5" stroke-width="1"/>
+<path d="M70 362 H232"/>
+<rect x="70" y="362" width="162" height="10" fill="url(#wt-hatch)" stroke="none"/>
+</g>
+<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
+<text x="54" y="96">6</text><line x1="60" y1="100" x2="70" y2="112" stroke="currentColor"/>
+<text x="258" y="96">7</text><line x1="262" y1="100" x2="252" y2="112" stroke="currentColor"/>
+<text x="186" y="80">9</text><line x1="186" y1="84" x2="162" y2="111" stroke="currentColor"/>
+<text x="104" y="82">18</text><line x1="116" y1="86" x2="138" y2="103" stroke="currentColor"/>
+<text x="126" y="58">21</text>
+<text x="182" y="146">27</text><line x1="180" y1="142" x2="162" y2="138" stroke="currentColor"/>
+<text x="182" y="262">24</text><line x1="180" y1="258" x2="159" y2="258" stroke="currentColor"/>
+<text x="198" y="122">12</text><line x1="196" y1="118" x2="166" y2="117" stroke="currentColor"/>
+<text x="250" y="386" font-size="15" font-weight="600">FIG. 1</text>
+</g>
+</svg>

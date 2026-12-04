@@ -1,0 +1,169 @@
+{
+  "name": "Telephone",
+  "unit": "Western Electric Model 500 rotary dial desk telephone (1950-1984)",
+  "first_built": {
+    "year": 1876,
+    "what": "Alexander Graham Bell's telephone",
+    "source": "https://patents.google.com/patent/US174465A"
+  },
+  "setting": "Home",
+  "setting_detail": "On a side table in the front hall",
+  "energy": {
+    "mode": "In use, during a conversation",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 0.3,
+        "label": "DC from a central 48 V battery"
+      },
+      {
+        "form": "Sound",
+        "watts": 1e-05,
+        "label": "a voice"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Electricity",
+        "watts": 0.002,
+        "useful": true,
+        "label": "signal sent out"
+      },
+      {
+        "form": "Sound",
+        "watts": 5e-05,
+        "useful": true,
+        "label": "sound for the user"
+      },
+      {
+        "form": "Heat",
+        "watts": 0.29796,
+        "useful": false,
+        "label": "internal resistance"
+      }
+    ],
+    "sources": [
+      "https://computer.rip/2023-05-07-electrical-characteristics-of-telephone-lines.pdf",
+      "https://people.ece.ubc.ca/edc/4550.fall2017/lec2.pdf",
+      "https://en.wikipedia.org/wiki/Model_500_telephone"
+    ],
+    "notes": "The central office feeds the line from a 48 V battery. Off hook, loop current is typically 20-120 mA and the voltage at the set drops to roughly 3-9 V depending on loop length. A mid-length loop at about 40 mA and 7.5 V gives 0.3 W into the set. The carbon transmitter acts as an amplifier: the speaker's voice (on the order of 10 microwatts of sound reaching it) modulates a much larger DC current, so the signal sent down the line is a few milliwatts. Signal and earpiece figures are estimates.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "A household weekday: two incoming calls, two outgoing calls, silent the rest of the time",
+    "measure": "Power drawn (minute averages)",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "08:05",
+        "end": "08:06",
+        "watts": 0.16,
+        "label": "ringing"
+      },
+      {
+        "start": "08:06",
+        "end": "08:14",
+        "watts": 0.3,
+        "label": "call from a relative"
+      },
+      {
+        "start": "12:30",
+        "end": "12:41",
+        "watts": 0.3,
+        "label": "dialing out and talking"
+      },
+      {
+        "start": "18:20",
+        "end": "18:21",
+        "watts": 0.16,
+        "label": "ringing"
+      },
+      {
+        "start": "18:21",
+        "end": "18:45",
+        "watts": 0.3,
+        "label": "evening call"
+      },
+      {
+        "start": "20:00",
+        "end": "20:12",
+        "watts": 0.3,
+        "label": "calling a friend"
+      }
+    ],
+    "cycles": [],
+    "produces": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Model_500_telephone",
+      "https://en.wikipedia.org/wiki/Ringer_equivalence_number"
+    ],
+    "notes": "On hook, a capacitor in the ringer circuit blocks DC, so the idle set draws nothing. Ringing is about 90 V AC at 20 Hz, on 2 s and off 4 s. A ringer load of about 7 kilohm (1 REN) takes about 1.2 W while the bell sounds; averaged over a minute with a few rings, that is about 0.16 W. Call times and counts are assumptions."
+  },
+  "peak_watts": 0.3,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        38
+      ],
+      [
+        "Plastic",
+        32
+      ],
+      [
+        "Copper",
+        12
+      ],
+      [
+        "Rubber",
+        3
+      ],
+      [
+        "Other",
+        15
+      ]
+    ],
+    "total_weight": "about 5 lb",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Model_500_telephone",
+      "https://www.thehenryford.org/collections/explore/artifact/577819",
+      "https://collectorsweekly.com/stories/196840-western-electric-model-500-telephone"
+    ],
+    "notes": "No official weight found; collectors put it near 5 lb. Wikipedia describes a molded plastic housing over a steel chassis with nylon dial parts; The Henry Ford lists plastic, metal and rubber. Split is an estimate: steel base plate, ringer frame and dial; plastic housing and handset; copper in the ringer coils, induction coil and cords; rubber feet; brass gongs, carbon granules, the capacitor and paper in Other.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1987,
+    "nominal_usd": 45,
+    "today_usd": 128,
+    "cpi_note": "BLS CPI-U annual average, 1987 (113.6) -> 2025 (about 322; October 2025 data missing, 11-month average 321.9)",
+    "what": "One new unit, from a mail-order catalog",
+    "sources": [
+      "https://www.telephonecollectors.info/index.php/browse/document-repository/catalogs-manuals/at-t/13682-1987ca-at-t-telephone-sets-and-prices-extract/file",
+      "https://telephonecollectors.org/resources/500set.htm"
+    ],
+    "notes": "Before 1984 the Bell System leased these sets by the month and did not sell them, so there is no period list price. The earliest retail figure found is a circa-1987 AT&T catalog listing a rotary desk set (#3100-0RDB) at $45; that it is the 500-style traditional set is an inference from the part number. The Bell System found the 500 nearly 50% more expensive to make than the older 302.",
+    "estimate": true
+  },
+  "patent": {
+    "number": "US 174,465",
+    "year": 1876,
+    "inventor": "Alexander Graham Bell",
+    "title": "Improvement in Telegraphy",
+    "figure": "Fig. 7",
+    "drawing_description": "A simple side-view diagram of two instruments joined by a wire loop. On the left, a funnel-shaped mouthpiece cone (A) opens to the left and narrows to the right, where a thin stretched membrane (a) closes its small end. A small flat steel armature (c) is fixed at its center to the membrane and hinged at one end to one leg (d) of a horseshoe electromagnet (b), drawn as two short upright cylinders wrapped in coil hatching, joined at the bottom. Wires run from this magnet through a battery (drawn as stacked short and long plates) and along a line to a second, matching electromagnet (f) on the right, which has its own armature (h) held just above its poles. A letter L near the right armature marks where the copied sound is heard. Label for the illustrator: A mouthpiece cone, a membrane, c armature, b transmitting electromagnet, f receiving electromagnet, h receiving armature.",
+    "url": "https://patents.google.com/patent/US174465A"
+  },
+  "how_it_works": "The phone company keeps a steady current on the line from a battery at its office. Speaking into the mouthpiece shakes a diaphragm against carbon granules; when they are squeezed they conduct better, so the current rises and falls in the shape of your voice. At the other end, that varying current drives an electromagnet that moves a thin diaphragm and recreates the sound. Turning the dial and letting it spin back breaks the circuit a set number of times, which the exchange counts as a digit.",
+  "clue_notes": [
+    "A fraction of a watt in, with a faint sound coming in and a faint sound going out, points to a device that carries voices rather than making them loud.",
+    "Nothing for hours, then short blips and blocks of a few minutes to half an hour, is the pattern of calls coming and going.",
+    "Steel and plastic with a good share of copper fits a small desk object full of coils and wire.",
+    "A price near a hundred of today's dollars says it is a cheap household item, even though for decades most people rented it.",
+    "A side table in the front hall puts it in a fixed spot in the home where everyone in the family shares it.",
+    "The patent drawing shows a cone and membrane driving one magnet, wired to a second magnet that copies its motion: sound sent as electricity."
+  ],
+  "fun_fact": "Western Electric and AT&T made more than 165 million basic Model 500 sets, and the design life of each was 30 years.",
+  "fun_fact_source": "https://telephonecollectors.org/resources/500set.htm"
+}

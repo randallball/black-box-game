@@ -1,0 +1,28 @@
+<svg class="patent" viewBox="0 0 340 370" role="img" aria-label="Patent-style side view: a tub raised on four legs with a pair of rollers in a frame on top. A dashed drum with blades sits inside the tub. Below, a small motor on a cross brace drives a large wheel by a belt, and a second belt runs up to a pulley on the tub. A slanted rod rises beside one leg." xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M76 176 V344 M244 176 V344 M76 304 H244 M90 176 V344 M230 176 V344" />
+<rect x="56" y="92" width="208" height="86" rx="12"/>
+<circle cx="160" cy="135" r="36" stroke-dasharray="5 4"/>
+<path d="M160 99 V113 M196 135 H182 M160 171 V157 M124 135 H138" stroke-dasharray="3 3"/>
+<path d="M136 92 V34 M184 92 V34 M136 34 H184"/>
+<circle cx="160" cy="52" r="12"/><circle cx="160" cy="76" r="12"/>
+<path d="M184 52 H204 V70 H212"/>
+<rect x="104" y="280" width="50" height="24"/><circle cx="160" cy="292" r="5"/>
+<circle cx="232" cy="244" r="22"/><circle cx="232" cy="244" r="6"/>
+<path d="M160 287 L232 222 M160 297 L232 266"/>
+<circle cx="232" cy="160" r="14"/>
+<path d="M226 244 L218 160 M238 244 L246 160"/>
+<path d="M290 344 L262 190"/><circle cx="262" cy="186" r="5"/>
+<path d="M30 344 H310"/>
+</g>
+<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
+<text x="52" y="270">16</text><line x1="62" y1="266" x2="76" y2="262" stroke="currentColor"/>
+<text x="96" y="140">17</text><line x1="110" y1="136" x2="125" y2="136" stroke="currentColor"/>
+<text x="112" y="326">50</text>
+<text x="176" y="250">51</text>
+<text x="270" y="250">52</text><line x1="268" y1="246" x2="254" y2="246" stroke="currentColor"/>
+<text x="270" y="166">56</text><line x1="268" y1="162" x2="248" y2="170" stroke="currentColor"/>
+<text x="298" y="300">60</text><line x1="296" y1="296" x2="282" y2="296" stroke="currentColor"/>
+<text x="24" y="40" font-size="15" font-weight="600">FIG. 1</text>
+</g>
+</svg>

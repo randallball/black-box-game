@@ -1,0 +1,157 @@
+{
+  "name": "Typewriter",
+  "unit": "IBM Selectric II electric typewriter (1971-1986)",
+  "first_built": {
+    "year": 1874,
+    "what": "Sholes and Glidden Type-Writer, sold by E. Remington and Sons",
+    "source": "https://en.wikipedia.org/wiki/Sholes_and_Glidden_typewriter"
+  },
+  "setting": "Office",
+  "setting_detail": "On a secretary's desk",
+  "energy": {
+    "mode": "Switched on, in steady use",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 90,
+        "label": "wall outlet"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Motion",
+        "watts": 3,
+        "useful": true,
+        "label": "moving the mechanism"
+      },
+      {
+        "form": "Sound",
+        "watts": 0.01,
+        "useful": false,
+        "label": "clatter"
+      },
+      {
+        "form": "Heat",
+        "watts": 86.99,
+        "useful": false,
+        "label": "motor and friction"
+      }
+    ],
+    "sources": [
+      "https://public.bht-berlin.de/hamann/workshop/ibm/index2.html",
+      "https://www.covingtoninnovations.com/selectric",
+      "https://en.wikipedia.org/wiki/IBM_Selectric"
+    ],
+    "notes": "Nameplate rating of the Correcting Selectric II is 115 V AC, 1.2 A (about 138 VA maximum). The motor runs all the time the machine is on and drives one shaft; every keystroke is powered mechanically from that shaft. Running draw is estimated at about 75 W idle and 90 W while typing, below the nameplate maximum. Motion and sound outputs are estimates; nearly all input ends as heat.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "An office workday: machine switched on at 8:30, typing in bursts, off over lunch, off at 5",
+    "measure": "Power from the wall",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "08:30",
+        "end": "09:00",
+        "watts": 75,
+        "label": "on, motor humming, reading the mail"
+      }
+    ],
+    "cycles": [
+      {
+        "start": "09:00",
+        "end": "12:00",
+        "on_min": 20,
+        "off_min": 10,
+        "on_watts": 90,
+        "off_watts": 75
+      },
+      {
+        "start": "13:00",
+        "end": "17:00",
+        "on_min": 15,
+        "off_min": 15,
+        "on_watts": 90,
+        "off_watts": 75
+      }
+    ],
+    "produces": false,
+    "sources": [
+      "https://www.covingtoninnovations.com/selectric"
+    ],
+    "notes": "The motor turns whenever the switch is on, so idle draw is close to typing draw. Typing bursts and the lunch switch-off are assumptions for a typical office."
+  },
+  "peak_watts": 90,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        55
+      ],
+      [
+        "Plastic",
+        22
+      ],
+      [
+        "Aluminum",
+        8
+      ],
+      [
+        "Copper",
+        4
+      ],
+      [
+        "Iron",
+        3
+      ],
+      [
+        "Rubber",
+        3
+      ],
+      [
+        "Other",
+        5
+      ]
+    ],
+    "total_weight": "about 37-40 lb",
+    "sources": [
+      "https://www.ibm.com/history/selectric",
+      "https://en.wikipedia.org/wiki/IBM_Selectric"
+    ],
+    "notes": "IBM lists the original Selectric at 31 lb (11-inch carriage) and 37 lb (15-inch). The Selectric II, with a full-width 15-inch platen, is taken as about 37-40 lb. The machine has about 2,800 parts, mostly steel levers, cams, springs and tapes; the cover and typeball are plastic; the motor holds the copper; the platen is rubber. Split is an estimate.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1971,
+    "nominal_usd": 500,
+    "today_usd": 3970,
+    "cpi_note": "BLS CPI-U annual average, 1971 (40.5) -> 2025 (about 322; October 2025 data missing, 11-month average 321.9)",
+    "what": "One new unit",
+    "sources": [
+      "https://typewriterchicago.com/shop/p/1971-ibm-correcting-selectric-ii-local-pickup",
+      "https://www.ibm.com/history/selectric"
+    ],
+    "notes": "No IBM price list found. A typewriter dealer gives the original price of a 1971 Selectric II as $500. For scale, IBM lists the original 1961 Selectric at $395 (11-inch) and $445 (15-inch).",
+    "estimate": true
+  },
+  "patent": {
+    "number": "US 2,905,302",
+    "year": 1959,
+    "inventor": "John E. Hickerson",
+    "title": "Selection mechanism for typewriter",
+    "figure": "Fig. 1",
+    "drawing_description": "A perspective view, looking down and from the front-right, of the typewriter's selecting mechanism with the case removed. In the lower foreground runs a row of long thin key levers (10), each with a small round key button at its front end, pivoting on a fixed rod (12) across the back. Under the key levers, at right angles to them, lies a row of thin flat interposers (11) on another rod (16). Behind them, two long horizontal differential bars (32, 33) with angled notches run side to side; small pivoting arms (34, 35, 41, 42) on studs hold them. From the ends of these arms, thin metal tapes (56 for tilt, 66 for rotate) loop around small round pulleys (50, 52, 60, 62) and run to two double-track pulleys (54, 64) on the print carrier. On the carrier sits the printing head, a truncated sphere (80) shown as a ball with rows of small raised characters on its surface, facing a long horizontal cylinder, the platen (89), at the upper left. A small solenoid (25) drawn as a coil with a plunger sits to one side and drives a long bail (31) under the interposers. Label for the illustrator: 10 key lever, 11 interposer, 32/33 differential bars, 56/66 tilt and rotate tapes, 80 spherical printing element, 89 platen.",
+    "url": "https://patents.google.com/patent/US2905302"
+  },
+  "how_it_works": "There are no typebars. Each key drops a small metal slide whose tabs encode the character, and a shaft spun by the motor turns that code into two settings: how far to rotate and how far to tilt a golf-ball-sized print head. Thin steel tapes carry those motions to the ball, which then swings into the ribbon and paper in about a twentieth of a second. The paper stays still while the ball and ribbon ride across the page.",
+  "clue_notes": [
+    "A steady wall draw near 90 W that is almost all heat, with a small slice of motion, points to a motor that runs constantly to drive a mechanism.",
+    "Power that switches on in the morning, stays near the same level all day with small bumps, and drops at lunch and at five fits office equipment that hums while idle.",
+    "Mostly steel with a plastic shell and a little copper and rubber suggests a heavy desktop machine full of levers and springs.",
+    "Several thousand of today's dollars is a lot for a desk tool, which fits expensive office equipment bought by companies.",
+    "A secretary's desk narrows it to office equipment used by hand all day.",
+    "The patent drawing shows a row of keys driving tapes that tilt and turn a ball covered in letters, which is the typing element."
+  ],
+  "fun_fact": "IBM cleaned the plastic typeballs by blasting them with ground walnut shells, because sand was too abrasive.",
+  "fun_fact_source": "https://www.ibm.com/history/selectric"
+}

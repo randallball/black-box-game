@@ -1,0 +1,30 @@
+<svg class="patent" viewBox="0 0 380 380" role="img" aria-label="Patent-style front view of a tall narrow frame on a base. Two uprights carry toothed racks on their inner faces. An open platform hangs between them below a crosshead with spring-loaded catches facing the teeth. A rope rises over pulleys at the top and down to a drum near the bottom, and a second rope runs to a hanging block." xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<rect x="60" y="340" width="260" height="16"/>
+<path d="M104 340 V40 H118 V340 M276 340 V40 H262 V340"/>
+<path d="M118 80 l10 -6 M262 80 l-10 -6 M118 92 l10 -6 M262 92 l-10 -6 M118 104 l10 -6 M262 104 l-10 -6 M118 116 l10 -6 M262 116 l-10 -6 M118 128 l10 -6 M262 128 l-10 -6 M118 140 l10 -6 M262 140 l-10 -6 M118 152 l10 -6 M262 152 l-10 -6 M118 164 l10 -6 M262 164 l-10 -6 M118 176 l10 -6 M262 176 l-10 -6 M118 188 l10 -6 M262 188 l-10 -6 M118 200 l10 -6 M262 200 l-10 -6 M118 212 l10 -6 M262 212 l-10 -6 M118 224 l10 -6 M262 224 l-10 -6 M118 236 l10 -6 M262 236 l-10 -6 M118 248 l10 -6 M262 248 l-10 -6 M118 260 l10 -6 M262 260 l-10 -6 M118 272 l10 -6 M262 272 l-10 -6 M118 284 l10 -6 M262 284 l-10 -6 M118 296 l10 -6 M262 296 l-10 -6 M118 308 l10 -6 M262 308 l-10 -6 " stroke-width="1.2"/>
+<path d="M98 40 H282"/>
+<circle cx="190" cy="54" r="10"/><circle cx="300" cy="54" r="10"/>
+<path d="M128 200 H252 M128 210 H252 M128 200 V210 M252 200 V210"/>
+<path d="M140 200 L150 150 M240 200 L230 150 M136 150 H244"/>
+<path d="M150 150 L134 126 M230 150 L246 126 M134 126 l-8 -4 M246 126 l8 -4"/>
+<path d="M150 140 q8 -6 0 -12 q8 -6 0 -12 M230 140 q-8 -6 0 -12 q-8 -6 0 -12" stroke-width="1"/>
+<path d="M190 150 V64 M196 56 Q240 40 300 44 M310 54 V290"/>
+<circle cx="310" cy="300" r="14"/><circle cx="310" cy="300" r="4"/>
+<path d="M296 300 H330 M330 300 V64 M330 54 l10 0"/>
+<circle cx="340" cy="54" r="8"/><path d="M348 54 V170"/>
+<rect x="336" y="170" width="24" height="40"/>
+<path d="M300 320 L280 334 M284 326 h-10 M284 334 h-10" stroke-width="1"/>
+</g>
+<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
+<text x="40" y="354">A</text>
+<text x="84" y="250">B</text><line x1="94" y1="246" x2="104" y2="246" stroke="currentColor"/>
+<text x="138" y="260">C</text><line x1="136" y1="256" x2="124" y2="250" stroke="currentColor"/>
+<text x="186" y="230">D</text>
+<text x="176" y="110">G</text>
+<text x="300" y="336">H</text>
+<text x="364" y="196">R</text>
+<text x="112" y="118">f</text>
+<text x="20" y="30" font-size="15" font-weight="600">FIG. 1</text>
+</g>
+</svg>

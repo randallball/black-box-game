@@ -1,0 +1,161 @@
+{
+  "name": "Photocopier",
+  "unit": "Xerox 914 plain-paper office copier (1959-1977)",
+  "first_built": {
+    "year": 1938,
+    "what": "Chester Carlson's first xerographic copy, made in Astoria, Queens",
+    "source": "https://en.wikipedia.org/wiki/Xerography"
+  },
+  "setting": "Office",
+  "setting_detail": "In the corner of a busy office",
+  "energy": {
+    "mode": "Running a job",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 1500,
+        "label": "wall outlet"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Heat",
+        "watts": 50,
+        "useful": true,
+        "label": "heat the process needs"
+      },
+      {
+        "form": "Light",
+        "watts": 30,
+        "useful": true,
+        "label": "light the process needs"
+      },
+      {
+        "form": "Motion",
+        "watts": 20,
+        "useful": true,
+        "label": "moving parts"
+      },
+      {
+        "form": "Heat",
+        "watts": 1400,
+        "useful": false,
+        "label": "warm air"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xerox_914",
+      "https://www.manualsdir.com/manuals/227749/xerox-5765-5760.html?page=5"
+    ],
+    "notes": "No published power rating for the 914 was found. Estimate: a large 115 V machine with a radiant fuser, a bank of exposure lamps and several motors, scaled from later Xerox copiers (the Xerox 5765 manual lists 1,400 VA warm-up and 960 VA run peak). Almost all input ends as room heat; the 914 ran hot enough to catch fire, which supports a high heater load. The useful split is a rough estimate."
+  },
+  "day": {
+    "scenario": "An office copier switched on at 8am, warmed up, then used in bursts until 5:30pm and switched off",
+    "measure": "Power from the wall",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "08:00",
+        "end": "08:15",
+        "watts": 1500,
+        "label": "warming up the fuser"
+      },
+      {
+        "start": "08:15",
+        "end": "17:30",
+        "watts": 700,
+        "label": "ready, heaters holding temperature"
+      }
+    ],
+    "cycles": [
+      {
+        "start": "08:30",
+        "end": "17:30",
+        "on_min": 4,
+        "off_min": 26,
+        "on_watts": 1500,
+        "off_watts": 700
+      }
+    ],
+    "produces": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xerox_914",
+      "https://xeroxnostalgia.com/copiers/xerox-914"
+    ],
+    "notes": "The 914 was rated for up to 100,000 copies a month at 7 a minute. The trace assumes about 2 hours of copying across the day, roughly 500 to 800 copies, a mid-size office load (estimate). Standby and running wattages are estimates (see energy notes)."
+  },
+  "peak_watts": 1500,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        55
+      ],
+      [
+        "Aluminum",
+        15
+      ],
+      [
+        "Iron",
+        5
+      ],
+      [
+        "Copper",
+        6
+      ],
+      [
+        "Plastic",
+        5
+      ],
+      [
+        "Glass",
+        4
+      ],
+      [
+        "Rubber",
+        3
+      ],
+      [
+        "Other",
+        7
+      ]
+    ],
+    "total_weight": "about 650 lb",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xerox_914",
+      "https://xeroxnostalgia.com/copiers/xerox-914"
+    ],
+    "notes": "Weight is sourced (Wikipedia: about 650 lb; Xerox Nostalgia: 648 lb in text, 720 lb in its table). The split is an estimate: steel cabinet and frame; an aluminum drum and castings; copper in motors, wiring and transformers; a glass platen; rubber rollers; Other covers selenium, toner and paper-path parts.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1959,
+    "nominal_usd": 27500,
+    "today_usd": 296000,
+    "cpi_note": "BLS CPI-U annual average, 1959 (29.1) -> 2024 (313.689)",
+    "what": "One bought outright, though most were leased",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xerox_914"
+    ]
+  },
+  "patent": {
+    "number": "US 2,297,691",
+    "year": 1942,
+    "inventor": "Chester F. Carlson",
+    "title": "Electrophotography",
+    "figure": "Fig. 1",
+    "drawing_description": "A cross-section through a flat photographic plate, drawn wide and thin like a slab seen edge-on, with a hand-held cloth rubbing its top surface. The bottom layer is a metal backing plate (22), drawn as a long rectangle with diagonal hatching for metal. Bonded on top is a thin layer of photoconductive insulating material (21), a narrow band with fine stippling or a different hatch. Together they form the plate (20), marked with a leader to the whole slab. Above the plate, a bunched cotton or silk handkerchief (23) is drawn as a soft folded shape pressed on the surface, with short motion lines showing it is being rubbed back and forth to charge the layer. Label 20 (plate), 21 (photoconductive layer), 22 (metal backing), 23 (rubbing cloth). Later figures show the same plate in a camera lit by lamps (Fig. 2) and dusted with powder (Fig. 3), if a richer image is wanted.",
+    "url": "https://patents.google.com/patent/US2297691"
+  },
+  "how_it_works": "A drum coated with selenium gets an even static charge in the dark. A lamp shines on the original, and the reflected image falls on the drum: where light hits, the charge leaks away; where the dark letters are, it stays. Black powder called toner sticks only to the charged spots, then is pulled onto plain paper and melted in place by a heater.",
+  "clue_notes": [
+    "About 1.5 kW in, nearly all lost as heat, with small useful shares of light, motion and heat, fits a machine that lights something, moves paper and fuses with heat.",
+    "On from morning to evening, a warm-up bump, then short bursts on top of a steady standby, matches a shared office machine used in batches.",
+    "A cabinet of several hundred pounds, mostly steel, with glass and rubber rollers suggests office equipment that handles paper.",
+    "Costing as much as a house when new, and usually rented, marks it as a business machine rather than a home appliance.",
+    "Found in an office, a corner of a busy workplace where people line up.",
+    "The patent drawing shows a coated plate being rubbed with cloth to charge it, the first step of copying with static electricity."
+  ],
+  "fun_fact": "The 914 ran hot enough to catch fire, so Xerox shipped it with a small fire extinguisher it called a scorch eliminator.",
+  "fun_fact_source": "https://en.wikipedia.org/wiki/Xerox_914"
+}

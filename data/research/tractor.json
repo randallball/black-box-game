@@ -1,0 +1,169 @@
+{
+  "name": "Tractor",
+  "unit": "Farmall H row-crop tractor, gasoline (1939-1953)",
+  "first_built": {
+    "year": 1892,
+    "what": "John Froelich's gasoline traction engine, the first practical gasoline tractor",
+    "source": "https://en.wikipedia.org/wiki/Tractor"
+  },
+  "setting": "Farm",
+  "setting_detail": "In the fields, plowing and cultivating",
+  "energy": {
+    "mode": "Full load, in a standard engine test",
+    "ins": [
+      {
+        "form": "Chemical",
+        "watts": 76843,
+        "label": "gasoline burned"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Motion",
+        "watts": 19537,
+        "useful": true,
+        "label": "power delivered"
+      },
+      {
+        "form": "Heat",
+        "watts": 57256,
+        "useful": false,
+        "label": "radiator and exhaust"
+      },
+      {
+        "form": "Sound",
+        "watts": 50,
+        "useful": false,
+        "label": "engine noise"
+      }
+    ],
+    "sources": [
+      "https://www.tractordata.com/farm-tractors/000/2/9/290-farmall-h-tests.html",
+      "https://en.wikipedia.org/wiki/Farmall_H",
+      "https://afdc.energy.gov/fuels/properties"
+    ],
+    "notes": "Nebraska test (gasoline): 26.20 belt hp at 2.3 gal/hr (tractordata). Gasoline 114,000 BTU/gal lower heating value (DOE AFDC), so 2.3 gal/hr = 76843 W. Efficiency about 25%. Sound power about 50 W is an estimate.",
+    "estimate": false
+  },
+  "day": {
+    "scenario": "A spring day plowing a field with a two-bottom plow, with a lunch break and a drive back to the barn",
+    "measure": "Fuel power going in",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "06:45",
+        "end": "07:00",
+        "watts": 16705,
+        "label": "warming up and hitching the plow"
+      },
+      {
+        "start": "15:00",
+        "end": "15:40",
+        "watts": 76843,
+        "label": "heavy ground on a slope, engine at full load"
+      },
+      {
+        "start": "17:30",
+        "end": "17:45",
+        "watts": 40092,
+        "label": "driving back to the barn in road gear"
+      }
+    ],
+    "cycles": [
+      {
+        "start": "07:00",
+        "end": "11:30",
+        "on_min": 12,
+        "off_min": 1,
+        "on_watts": 66820,
+        "off_watts": 16705
+      },
+      {
+        "start": "12:30",
+        "end": "15:00",
+        "on_min": 12,
+        "off_min": 1,
+        "on_watts": 66820,
+        "off_watts": 16705
+      },
+      {
+        "start": "15:40",
+        "end": "17:30",
+        "on_min": 12,
+        "off_min": 1,
+        "on_watts": 66820,
+        "off_watts": 16705
+      }
+    ],
+    "produces": false,
+    "sources": [
+      "https://www.tractordata.com/farm-tractors/000/2/9/290-farmall-h-tests.html",
+      "https://forums.yesterdaystractors.com/threads/h-nebraska-tractor-test.1000743/"
+    ],
+    "notes": "Estimate. Plowing near rated drawbar load at about 2.0 gal/hr, idling at headland turns about 0.5 gal/hr, road travel about 1.2 gal/hr. A forum copy of the Nebraska test reports 2.26 gal/hr at 26.2 hp and about 0.93 gal/hr at near-zero load at governed speed. The day burns about 19 gallons, so the 17.5-gallon tank gets topped up at lunch.",
+    "estimate": true
+  },
+  "peak_watts": 76843,
+  "materials": {
+    "split": [
+      [
+        "Iron",
+        55
+      ],
+      [
+        "Steel",
+        33
+      ],
+      [
+        "Rubber",
+        7
+      ],
+      [
+        "Copper",
+        1
+      ],
+      [
+        "Other",
+        4
+      ]
+    ],
+    "total_weight": "about 3,875 lb (1,757 kg) without ballast",
+    "sources": [
+      "https://www.tractordata.com/farm-tractors/000/2/9/290-farmall-h.html"
+    ],
+    "notes": "Weight from tractordata (Wikipedia lists 2,845 lb). Split is an estimate: engine block, transmission case, rear axle housings and front bolster are cast iron; frame rails, wheels, axles, gears, sheet metal and fuel tank are steel; four rubber tires weigh about 270 lb; brass radiator core counts as Copper; Other covers babbitt, paint, glass gauges and gaskets.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1940,
+    "nominal_usd": 962,
+    "today_usd": 22100,
+    "cpi_note": "BLS CPI-U annual averages: 1940 = 14.0; 2025 = 322.1 (mean of BLS 2025 half-year indexes 320.229 and 324.000; October 2025 was not collected)",
+    "what": "One new unit on rubber tires, list price",
+    "sources": [
+      "https://www.yesterdaystractors.com/atrp/list/ih.htm",
+      "https://data.bls.gov/timeseries/CUUR0000SA0?years_option=all_years"
+    ],
+    "notes": "1940 list $962 on rubber, $789 on steel wheels; dealers often sold 5-10% below list. Price list page was blocked to direct reading; figures taken from search excerpts of it."
+  },
+  "patent": {
+    "number": "US 1,607,230",
+    "year": 1926,
+    "inventor": "Bert R. Benjamin, Clemma R. Raney and Arnold E. W. Johnson (International Harvester)",
+    "title": "Cultivator attachment for tractors",
+    "figure": "Fig. 1",
+    "drawing_description": "Side view of a three-wheeled row-crop tractor facing left, the tractor drawn in dashed lines and the cultivator in solid lines. The tractor has a long, narrow body 10 (engine hood and frame) running from a single small front steering wheel 13 at the left to two tall rear traction wheels 11 at the right (only the near one shows, a large circle with lugs or spokes, about twice the height of the front wheel). The front wheel sits in a steering truck 12, a short vertical fork under the front of the body. A transverse frame member 23 crosses the tractor just behind the front wheel. Hung from it, on each side, a pair of long cultivator beams 36 slope down and back, ending in small curved shovels that touch the ground line between the front and rear wheels. Callouts: 10 tractor body, 11 rear traction wheel, 12 steering truck, 13 front wheel, 23 cross frame member, 36 cultivator beams.",
+    "url": "https://patents.google.com/patent/US1607230A/en"
+  },
+  "how_it_works": "A four-cylinder gasoline engine turns a crankshaft, and a gearbox slows that rotation and sends it to the two big rear wheels. The front wheels sit close together so they can run between crop rows while the tall rear wheels straddle them. Plows and cultivators hitch behind or mount alongside, and a belt pulley and a power take-off shaft let the engine drive other farm machines. About a quarter of the fuel's energy becomes useful work; the rest is heat from the radiator and exhaust.",
+  "clue_notes": [
+    "About 75 kilowatts of fuel in for about 20 kilowatts of shaft work, the efficiency of a small gasoline engine.",
+    "A long working day from dawn to evening, steady heavy load broken by short idle dips every few minutes and a lunch break.",
+    "Mostly cast iron and steel, with rubber tires, and it weighs nearly two tons.",
+    "About twenty-two thousand of today's dollars, the price of a small car.",
+    "Found on a farm.",
+    "A side view of a three-wheeled machine with cultivator shovels hung beneath it."
+  ],
+  "fun_fact": "International Harvester built 391,227 Farmall H tractors between 1939 and 1953.",
+  "fun_fact_source": "https://www.tractordata.com/farm-tractors/000/2/9/290-farmall-h.html"
+}

@@ -1,0 +1,151 @@
+{
+  "name": "Portable cassette player",
+  "unit": "Sony Walkman TPS-L2 (sold in the US as the Soundabout), 1979-1981",
+  "first_built": {
+    "year": 1963,
+    "what": "Philips EL 3300, the first portable compact cassette recorder",
+    "source": "https://en.wikipedia.org/wiki/Cassette_tape"
+  },
+  "setting": "Carried",
+  "setting_detail": "Clipped to a belt on the walk to work",
+  "energy": {
+    "mode": "Running at normal volume",
+    "ins": [
+      {
+        "form": "Chemical",
+        "watts": 0.45,
+        "label": "two AA batteries"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Motion",
+        "watts": 0.05,
+        "useful": true,
+        "label": "a small, steady motor"
+      },
+      {
+        "form": "Sound",
+        "watts": 0.001,
+        "useful": true,
+        "label": "sound for one listener"
+      },
+      {
+        "form": "Heat",
+        "watts": 0.399,
+        "useful": false,
+        "label": "electronics and motor losses"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walkman",
+      "https://radiomuseum.org/r/sony_soundabout_orig_walkman_t.html"
+    ],
+    "notes": "The TPS-L2 runs on two 1.5 V AA cells (3 V). No published current draw was found. Estimate: about 150 mA while playing (cassette players of the period drew roughly 100-200 mA, most of it for the capstan motor), giving 0.45 W. Tape motion and headphone sound outputs are estimates; most of the battery's energy ends as heat in the motor and electronics.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "A commuter's weekday: music on the walk to work, at lunch, on the way home and on an evening jog",
+    "measure": "Battery power drawn",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "07:40",
+        "end": "08:20",
+        "watts": 0.45,
+        "label": "walk and bus to work"
+      },
+      {
+        "start": "12:15",
+        "end": "12:45",
+        "watts": 0.45,
+        "label": "lunch break"
+      },
+      {
+        "start": "17:30",
+        "end": "18:15",
+        "watts": 0.45,
+        "label": "trip home"
+      },
+      {
+        "start": "19:00",
+        "end": "19:40",
+        "watts": 0.45,
+        "label": "evening jog"
+      }
+    ],
+    "cycles": [],
+    "produces": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walkman"
+    ],
+    "notes": "The player has no standby draw; the play key closes the motor circuit. Listening times are assumptions."
+  },
+  "peak_watts": 0.45,
+  "materials": {
+    "split": [
+      [
+        "Aluminum",
+        30
+      ],
+      [
+        "Steel",
+        20
+      ],
+      [
+        "Plastic",
+        20
+      ],
+      [
+        "Copper",
+        6
+      ],
+      [
+        "Rubber",
+        3
+      ],
+      [
+        "Other",
+        21
+      ]
+    ],
+    "total_weight": "about 0.9 lb (0.4 kg) without batteries and headphones",
+    "sources": [
+      "https://radiomuseum.org/r/sony_soundabout_orig_walkman_t.html",
+      "https://en.wikipedia.org/wiki/TPS-L2"
+    ],
+    "notes": "Weight and the full metal case are from Radiomuseum; Wikipedia describes a metal-cased blue-and-silver body. Split is an estimate: aluminum case; steel flywheel, chassis and screws; plastic buttons, cassette door window and internal parts; copper in the motor and wiring; rubber drive belt and pinch roller; circuit board, magnets, tape head and electronic parts in Other.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1980,
+    "nominal_usd": 200,
+    "today_usd": 780,
+    "cpi_note": "BLS CPI-U annual average, 1980 (82.4) -> 2025 (about 322; October 2025 data missing, 11-month average 321.9)",
+    "what": "One new unit",
+    "sources": [
+      "https://www.computerworld.com/article/1601672/happy-birthday-the-walkman-turns-30.html",
+      "https://engadget.com/2318873/how-much-sony-walkman-cost-1980-vs-2026"
+    ]
+  },
+  "patent": {
+    "number": "US 4,412,106",
+    "year": 1983,
+    "inventor": "Andreas Pavel",
+    "title": "High fidelity stereophonic reproduction system",
+    "figure": "Fig. 1",
+    "drawing_description": "A front view of a wide, curved belt (6) shown as if worn around the waist, drawn as a long horizontal band with rounded ends. Mounted on its outer face, centered, is a rectangular box, the cassette playback device (1), with a few small push-buttons on top. On either side of it sit two smaller rectangular boxes, the headphone amplifiers (2), each with small round control knobs. Further out on the band are two small battery boxes (4). Two tiny round microphones (7) sit at the left and right front of the band. At one end is a buckle (8), and near each hip a short ribbed section (9) shows where the belt stretches to fit. Dashed lines inside the band trace the hidden wiring (10). Label for the illustrator: 6 belt, 1 cassette player, 2 amplifiers, 4 battery boxes, 7 microphones, 8 buckle.",
+    "url": "https://patents.google.com/patent/US4412106A"
+  },
+  "how_it_works": "A small motor spins a heavy flywheel and a thin steel shaft called the capstan, which pinches the tape against a rubber roller and pulls it past the playback head at a steady 4.76 cm per second. The tape's coating holds a magnetic pattern; as it slides past the head it induces a tiny voltage that follows the music. A battery-powered amplifier boosts that voltage just enough to drive a pair of lightweight headphones. There is no speaker, which is why it can run for hours on two AA cells.",
+  "clue_notes": [
+    "Under half a watt drawn from batteries, with a little motion and a trace of sound, points to a small battery-powered device that moves something while making sound for one listener.",
+    "Short blocks of use spread across the commute, lunch and an evening jog say it travels with its owner through the day.",
+    "A light machine whose biggest material is aluminum suggests a compact metal-cased gadget, not a household appliance.",
+    "Several hundred of today's dollars made it a pricey personal gadget, more than a typical radio.",
+    "Clipped to a belt with headphones on narrows it to personal, portable music.",
+    "The patent drawing shows a player, amplifiers and batteries mounted on a belt to feed headphones: music you wear."
+  ],
+  "fun_fact": "Sony expected to sell about 5,000 a month and sold more than 30,000 in the first two months.",
+  "fun_fact_source": "https://en.wikipedia.org/wiki/Walkman"
+}

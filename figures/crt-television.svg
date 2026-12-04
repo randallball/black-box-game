@@ -1,0 +1,22 @@
+<svg class="patent" viewBox="0 0 420 250" role="img" aria-label="Patent-style cut-away drawing of a glass tube lying on its side: a narrow neck holding three small parallel cylinders flares into a wide funnel that ends in a flat striped face. Two pairs of coils ring the joint, a grid of thin wires hangs just inside the face, and dotted lines from the three cylinders meet at one spot." xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M130 104 H20 A8 18 0 0 0 20 140 H130"/>
+<path d="M130 104 L330 26 M130 140 L330 218"/>
+<rect x="330" y="22" width="14" height="200"/>
+<g stroke-width="1"><path d="M332 30 h10"/><path d="M332 38 h10"/><path d="M332 46 h10"/><path d="M332 54 h10"/><path d="M332 62 h10"/><path d="M332 70 h10"/><path d="M332 78 h10"/><path d="M332 86 h10"/><path d="M332 94 h10"/><path d="M332 102 h10"/><path d="M332 110 h10"/><path d="M332 118 h10"/><path d="M332 126 h10"/><path d="M332 134 h10"/><path d="M332 142 h10"/><path d="M332 150 h10"/><path d="M332 158 h10"/><path d="M332 166 h10"/><path d="M332 174 h10"/><path d="M332 182 h10"/><path d="M332 190 h10"/><path d="M332 198 h10"/><path d="M332 206 h10"/></g>
+<path d="M316 38 V206" stroke-dasharray="2 3"/><path d="M310 40 V204" stroke-dasharray="2 3"/>
+<rect x="32" y="106" width="46" height="9" rx="2"/><rect x="32" y="128" width="46" height="9" rx="2"/><rect x="40" y="117" width="46" height="9" rx="2"/>
+<ellipse cx="140" cy="122" rx="9" ry="30"/><ellipse cx="166" cy="122" rx="10" ry="40"/>
+<path d="M80 110 L336 88 M88 121 L336 88 M80 132 L336 88" stroke-dasharray="2 4" stroke-width="1"/>
+</g>
+<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
+<text x="20" y="92">10</text><line x1="30" y1="96" x2="40" y2="104" stroke="currentColor"/>
+<text x="230" y="40">11</text><line x1="236" y1="44" x2="242" y2="60" stroke="currentColor"/>
+<text x="52" y="164">12</text><line x1="58" y1="152" x2="60" y2="138" stroke="currentColor"/>
+<text x="122" y="178">20</text><line x1="130" y1="166" x2="138" y2="152" stroke="currentColor"/>
+<text x="176" y="186">21</text><line x1="178" y1="174" x2="170" y2="162" stroke="currentColor"/>
+<text x="282" y="236">25</text><line x1="292" y1="226" x2="310" y2="204" stroke="currentColor"/>
+<text x="356" y="140">15</text><line x1="354" y1="136" x2="344" y2="136" stroke="currentColor"/>
+<text x="20" y="236" font-size="15" font-weight="600">FIG. 1</text>
+</g>
+</svg>

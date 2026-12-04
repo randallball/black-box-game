@@ -1,0 +1,376 @@
+{
+  "name": "Jet engine",
+  "unit": "Pratt & Whitney JT8D-9 turbofan, one engine on a Boeing 737-200",
+  "first_built": {
+    "year": 1937,
+    "what": "Frank Whittle's Power Jets WU, the first jet engine designed for aircraft to run",
+    "source": "https://en.wikipedia.org/wiki/Power_Jets_WU"
+  },
+  "setting": "Vehicle",
+  "setting_detail": "On a short-haul passenger flight",
+  "energy": {
+    "mode": "At full power",
+    "ins": [
+      {
+        "form": "Chemical",
+        "watts": 46570000,
+        "label": "fuel burned"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Motion",
+        "watts": 4280000,
+        "useful": true,
+        "label": "forward push"
+      },
+      {
+        "form": "Motion",
+        "watts": 10670000,
+        "useful": false,
+        "label": "fast air left behind"
+      },
+      {
+        "form": "Heat",
+        "watts": 31590000,
+        "useful": false,
+        "label": "hot exhaust"
+      },
+      {
+        "form": "Sound",
+        "watts": 30000,
+        "useful": false,
+        "label": "roar"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_JT8D",
+      "https://en.wikipedia.org/wiki/Thrust-specific_fuel_consumption"
+    ],
+    "notes": "JT8D-9 takeoff thrust 14,500 lbf and airflow 144.7 kg/s (Wikipedia). Takeoff TSFC 0.59 lb/lbf/hr is an estimate for a 1960s low-bypass engine (Wikipedia's TSFC table gives 0.519 sea-level static for a later JT8D). Fuel flow 8,555 lb/hr = 1.078 kg/s; at 43.2 MJ/kg (Jet A lower heating value) that is 46.57 MW. At lift-off (77 m/s) thrust taken as about 12,500 lbf (55.6 kN), so useful thrust power = 55.6 kN x 77 m/s = 4.28 MW. Wasted jet kinetic energy = 0.5 x 144.7 kg/s x (55.6 kN / 144.7 kg/s)^2 = 10.67 MW. Sound power about 30 kW (about 165 dB sound power level, estimate). Heat is the remainder.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "One engine on a 737-200 flying six short legs between 06:30 and 18:40, with 40-minute turnarounds at the gate, then parked overnight",
+    "measure": "Fuel power going in",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "06:30",
+        "end": "06:42",
+        "watts": 5440000,
+        "label": "leg 1: taxi out at idle"
+      },
+      {
+        "start": "06:42",
+        "end": "06:43",
+        "watts": 46570000,
+        "label": "leg 1: takeoff"
+      },
+      {
+        "start": "06:43",
+        "end": "07:03",
+        "watts": 28080000,
+        "label": "leg 1: climb"
+      },
+      {
+        "start": "07:03",
+        "end": "07:28",
+        "watts": 16800000,
+        "label": "leg 1: cruise"
+      },
+      {
+        "start": "07:28",
+        "end": "07:46",
+        "watts": 6480000,
+        "label": "leg 1: descent"
+      },
+      {
+        "start": "07:46",
+        "end": "07:52",
+        "watts": 15000000,
+        "label": "leg 1: approach and landing"
+      },
+      {
+        "start": "07:52",
+        "end": "07:58",
+        "watts": 5440000,
+        "label": "leg 1: taxi in at idle"
+      },
+      {
+        "start": "08:38",
+        "end": "08:50",
+        "watts": 5440000,
+        "label": "leg 2: taxi out at idle"
+      },
+      {
+        "start": "08:50",
+        "end": "08:51",
+        "watts": 46570000,
+        "label": "leg 2: takeoff"
+      },
+      {
+        "start": "08:51",
+        "end": "09:11",
+        "watts": 28080000,
+        "label": "leg 2: climb"
+      },
+      {
+        "start": "09:11",
+        "end": "09:36",
+        "watts": 16800000,
+        "label": "leg 2: cruise"
+      },
+      {
+        "start": "09:36",
+        "end": "09:54",
+        "watts": 6480000,
+        "label": "leg 2: descent"
+      },
+      {
+        "start": "09:54",
+        "end": "10:00",
+        "watts": 15000000,
+        "label": "leg 2: approach and landing"
+      },
+      {
+        "start": "10:00",
+        "end": "10:06",
+        "watts": 5440000,
+        "label": "leg 2: taxi in at idle"
+      },
+      {
+        "start": "10:46",
+        "end": "10:58",
+        "watts": 5440000,
+        "label": "leg 3: taxi out at idle"
+      },
+      {
+        "start": "10:58",
+        "end": "10:59",
+        "watts": 46570000,
+        "label": "leg 3: takeoff"
+      },
+      {
+        "start": "10:59",
+        "end": "11:19",
+        "watts": 28080000,
+        "label": "leg 3: climb"
+      },
+      {
+        "start": "11:19",
+        "end": "11:44",
+        "watts": 16800000,
+        "label": "leg 3: cruise"
+      },
+      {
+        "start": "11:44",
+        "end": "12:02",
+        "watts": 6480000,
+        "label": "leg 3: descent"
+      },
+      {
+        "start": "12:02",
+        "end": "12:08",
+        "watts": 15000000,
+        "label": "leg 3: approach and landing"
+      },
+      {
+        "start": "12:08",
+        "end": "12:14",
+        "watts": 5440000,
+        "label": "leg 3: taxi in at idle"
+      },
+      {
+        "start": "12:54",
+        "end": "13:06",
+        "watts": 5440000,
+        "label": "leg 4: taxi out at idle"
+      },
+      {
+        "start": "13:06",
+        "end": "13:07",
+        "watts": 46570000,
+        "label": "leg 4: takeoff"
+      },
+      {
+        "start": "13:07",
+        "end": "13:27",
+        "watts": 28080000,
+        "label": "leg 4: climb"
+      },
+      {
+        "start": "13:27",
+        "end": "13:52",
+        "watts": 16800000,
+        "label": "leg 4: cruise"
+      },
+      {
+        "start": "13:52",
+        "end": "14:10",
+        "watts": 6480000,
+        "label": "leg 4: descent"
+      },
+      {
+        "start": "14:10",
+        "end": "14:16",
+        "watts": 15000000,
+        "label": "leg 4: approach and landing"
+      },
+      {
+        "start": "14:16",
+        "end": "14:22",
+        "watts": 5440000,
+        "label": "leg 4: taxi in at idle"
+      },
+      {
+        "start": "15:02",
+        "end": "15:14",
+        "watts": 5440000,
+        "label": "leg 5: taxi out at idle"
+      },
+      {
+        "start": "15:14",
+        "end": "15:15",
+        "watts": 46570000,
+        "label": "leg 5: takeoff"
+      },
+      {
+        "start": "15:15",
+        "end": "15:35",
+        "watts": 28080000,
+        "label": "leg 5: climb"
+      },
+      {
+        "start": "15:35",
+        "end": "16:00",
+        "watts": 16800000,
+        "label": "leg 5: cruise"
+      },
+      {
+        "start": "16:00",
+        "end": "16:18",
+        "watts": 6480000,
+        "label": "leg 5: descent"
+      },
+      {
+        "start": "16:18",
+        "end": "16:24",
+        "watts": 15000000,
+        "label": "leg 5: approach and landing"
+      },
+      {
+        "start": "16:24",
+        "end": "16:30",
+        "watts": 5440000,
+        "label": "leg 5: taxi in at idle"
+      },
+      {
+        "start": "17:10",
+        "end": "17:22",
+        "watts": 5440000,
+        "label": "leg 6: taxi out at idle"
+      },
+      {
+        "start": "17:22",
+        "end": "17:23",
+        "watts": 46570000,
+        "label": "leg 6: takeoff"
+      },
+      {
+        "start": "17:23",
+        "end": "17:43",
+        "watts": 28080000,
+        "label": "leg 6: climb"
+      },
+      {
+        "start": "17:43",
+        "end": "18:08",
+        "watts": 16800000,
+        "label": "leg 6: cruise"
+      },
+      {
+        "start": "18:08",
+        "end": "18:26",
+        "watts": 6480000,
+        "label": "leg 6: descent"
+      },
+      {
+        "start": "18:26",
+        "end": "18:32",
+        "watts": 15000000,
+        "label": "leg 6: approach and landing"
+      },
+      {
+        "start": "18:32",
+        "end": "18:38",
+        "watts": 5440000,
+        "label": "leg 6: taxi in at idle"
+      }
+    ],
+    "cycles": [],
+    "produces": false,
+    "sources": [
+      "https://www.fzt.haw-hamburg.de/pers/Scholz/links/Data_for_some_Civil_Gas_Turbine_Engines.html",
+      "https://www.pprune.org/tech-log/226066-fuel-burn-jt8d-9-powered-732-a.html"
+    ],
+    "notes": "Per-engine fuel flows: ground idle 0.126 kg/s (estimate), takeoff 1.078 kg/s, climb average 0.65 kg/s (estimate), cruise 0.389 kg/s (1,400 kg/hr; pilots on PPRuNe report 2,550-3,200 kg/hr for both engines of a JT8D 737-200 in cruise; the Scholz table gives cruise TSFC 0.779 for the JT8D-15A), descent 0.15 kg/s and approach 0.347 kg/s (estimates). All at 43.2 MJ/kg. Each 88-minute block burns about 1,850 kg per engine, 3,700 kg per airplane. Engines are off at the gate; the auxiliary power unit handles power there.",
+    "estimate": true
+  },
+  "peak_watts": 46570000,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        38
+      ],
+      [
+        "Aluminum",
+        9
+      ],
+      [
+        "Other",
+        53
+      ]
+    ],
+    "total_weight": "about 3,300 lb (1,500 kg) dry",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_JT8D"
+    ],
+    "notes": "Weight from Wikipedia's range for the -1/-7/-9 group (3,205-3,402 lb). Split is an estimate: titanium fan and front compressor stages and nickel and cobalt superalloys in the combustors and turbines (Other, since titanium and nickel are not on the list); steel in the rear compressor, shafts, cases and bearings; aluminum in the intake and accessory housings. No published material breakdown found.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1968,
+    "nominal_usd": 350000,
+    "today_usd": 3240000,
+    "cpi_note": "BLS CPI-U annual averages: 1968 = 34.8; 2025 = 322.1 (mean of BLS 2025 half-year indexes 320.229 and 324.000; October 2025 was not collected)",
+    "what": "One new unit",
+    "sources": [
+      "https://www.flightglobal.com/jt8d-runs-up-remarkable-longevity-record/2790.article",
+      "https://data.bls.gov/timeseries/CUUR0000SA0?years_option=all_years"
+    ],
+    "notes": "No published JT8D list price found. Estimate: a 737-200 sold for roughly $4 million in the late 1960s and engines typically made up 15-20% of an airliner's price, about $300,000-$400,000 each. Flight International gives the program's development cost as $75 million.",
+    "estimate": true
+  },
+  "patent": {
+    "number": "US 2,404,334",
+    "year": 1946,
+    "inventor": "Frank Whittle",
+    "title": "Aircraft propulsion system and power unit",
+    "figure": "Fig. 1",
+    "drawing_description": "Perspective view of a complete early jet engine with parts cut away, seen from the front left and slightly above. At the front is a large round centrifugal compressor casing 2, like a wide flat drum, with an open air intake eye on its face (2A) and a matching eye on the back (2B); the cutaway shows the impeller 1 with straight radial vanes 1A. Around the rim of the drum, short curved air trunks 3 sweep backward like the arms of a starfish, each feeding one of about ten long cylindrical combustion chambers 5 that ring the engine, parallel to its axis, each with a domed rear end 6 and small cross-tubes 5A linking neighbours. The chambers converge at the rear onto a ring of turbine nozzle blades 8 and a single turbine wheel 12, shown partly cut away with short blades around its rim. Behind the turbine, a cone-shaped exhaust passage with a central pointed fairing leads into a straight jet pipe that ends in an open nozzle at the right. Callouts: 1 impeller, 2 compressor casing, 3 air trunks, 5 combustion chambers, 12 turbine wheel, jet pipe at the rear. Numerals come from garbled OCR of the specification; check the count of chambers against the drawing sheet.",
+    "url": "https://patents.google.com/patent/US2404334A/en"
+  },
+  "how_it_works": "A large fan and a series of compressor blades at the front squeeze incoming air. Fuel is sprayed into the squeezed air and burned, and the hot gas spins turbines that drive the fan and compressors. The gas then rushes out the back, and some of the fan's air bypasses the core and leaves alongside it. Throwing that mass of air backward at high speed pushes the engine, and the airplane, forward.",
+  "clue_notes": [
+    "Almost fifty megawatts of fuel go in at full power, and the largest waste is hot, fast exhaust, a sign of something that pushes by throwing gas backward.",
+    "Six short bursts of very high power, each followed by a long taper and a gap of zero, like a machine that runs only on trips with stops in between.",
+    "Mostly exotic metals in the Other column (titanium and nickel alloys), with steel and a little aluminum, all in a package of about one and a half tons.",
+    "A few million of today's dollars for one unit.",
+    "It is part of a vehicle that carries passengers between cities.",
+    "A cutaway drawing of a compressor, a ring of combustion chambers, a turbine and a jet pipe."
+  ],
+  "fun_fact": "By 1997 the JT8D family had run 500 million hours in airline service, the first commercial engine to reach that total, and it powered about 60% of all flights on the existing jet fleet.",
+  "fun_fact_source": "https://www.flightglobal.com/jt8d-runs-up-remarkable-longevity-record/2790.article"
+}

@@ -1,0 +1,141 @@
+{
+  "name": "CRT television",
+  "unit": "General Electric Porta-Color portable color TV, model M21THW-1 (1966-1967), 11-inch screen",
+  "first_built": {
+    "year": 1927,
+    "what": "Philo Farnsworth's first all-electronic television image",
+    "source": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+  },
+  "setting": "Home",
+  "setting_detail": "On a kitchen counter or bedroom dresser",
+  "energy": {
+    "mode": "Switched on",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 200,
+        "label": "wall outlet"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Light",
+        "watts": 2,
+        "useful": true,
+        "label": "light you look at"
+      },
+      {
+        "form": "Sound",
+        "watts": 0.1,
+        "useful": true,
+        "label": "sound you listen to"
+      },
+      {
+        "form": "Heat",
+        "watts": 197.9,
+        "useful": false,
+        "label": "internal losses"
+      }
+    ],
+    "sources": [
+      "https://www.earlytelevision.org/Etzold/portacolor-e.html"
+    ],
+    "notes": "Total power consumption of 200 W is from the Early Television Museum's documentation of the set. The 14 vacuum tubes each burn a heater, and the 16 kV picture tube needs strong deflection currents, so most input becomes heat. Light and sound outputs are estimates: a color picture tube of the period gives on the order of 1% of input as visible light, and a small TV speaker gets well under 1 W at normal volume.",
+    "estimate": false
+  },
+  "day": {
+    "scenario": "A household weekday: morning news, off during the day, evening shows until the late news",
+    "measure": "Power from the wall",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "07:00",
+        "end": "07:45",
+        "watts": 200,
+        "label": "morning news"
+      },
+      {
+        "start": "18:00",
+        "end": "23:30",
+        "watts": 200,
+        "label": "evening news and prime time"
+      }
+    ],
+    "cycles": [],
+    "produces": false,
+    "sources": [
+      "https://www.earlytelevision.org/Etzold/portacolor-e.html"
+    ],
+    "notes": "The set is all-tube and has no instant-on circuit, so it draws nothing when switched off. Viewing hours are an assumption."
+  },
+  "peak_watts": 200,
+  "materials": {
+    "split": [
+      [
+        "Glass",
+        42
+      ],
+      [
+        "Plastic",
+        20
+      ],
+      [
+        "Steel",
+        16
+      ],
+      [
+        "Copper",
+        8
+      ],
+      [
+        "Lead",
+        4
+      ],
+      [
+        "Aluminum",
+        2
+      ],
+      [
+        "Other",
+        8
+      ]
+    ],
+    "total_weight": "about 22-25 lb",
+    "sources": [
+      "https://clickamericana.com/topics/science-technology/how-to-enjoy-your-ge-porta-color-television-1967",
+      "https://www.radiomuseum.org/r/general_el_porta_color_m21thw_1.html"
+    ],
+    "notes": "ClickAmericana gives about 25 lb; Radiomuseum lists about 22 lb. Split is an estimate: the picture tube's thick glass dominates; the funnel glass carries lead oxide for X-ray shielding (counted as Lead); a plastic cabinet; a steel chassis and shadow mask; copper in the power transformer, flyback and deflection yoke; tubes, ferrite and circuit boards in Other.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1966,
+    "nominal_usd": 249.95,
+    "today_usd": 2480,
+    "cpi_note": "BLS CPI-U annual average, 1966 (32.4) -> 2025 (about 322; October 2025 data missing, 11-month average 321.9)",
+    "what": "One new portable model",
+    "sources": [
+      "https://clickamericana.com/topics/science-technology/how-to-enjoy-your-ge-porta-color-television-1967"
+    ]
+  },
+  "patent": {
+    "number": "US 2,595,548",
+    "year": 1952,
+    "inventor": "Alfred C. Schroeder",
+    "title": "Picture reproducing apparatus",
+    "figure": "Fig. 1",
+    "drawing_description": "A partly cut-away perspective view of a color picture tube lying on its side, long axis running left to right. At the left is a narrow cylindrical neck (10) containing three electron guns (12, 13, 14), drawn as three small parallel cylinders bundled at the corners of a triangle. The neck flares into a wide funnel-shaped body (11). Around the joint of neck and funnel sit two pairs of saddle-shaped coils, the vertical deflection coils (20) and horizontal deflection coils (21). At the wide right end, a flat rectangular screen (15) stands upright, face-on to the guns; it is drawn with fine stripes for the color phosphors. Just in front of the screen, inside the tube, hangs a grid of thin parallel wires (25) that casts a shadow so each beam lands only on its own color. Dotted lines from the three guns converge through the grid onto one spot on the screen. Label for the illustrator: 10 neck, 12-14 electron guns, 20/21 deflection coils, 25 shadow grid, 15 phosphor screen.",
+    "url": "https://patents.google.com/patent/US2595548A"
+  },
+  "how_it_works": "Three electron guns at the back of a glass vacuum tube shoot beams at the screen. Magnetic coils around the neck sweep the beams across and down the screen many times a second, while the broadcast signal turns each beam up and down in strength. A metal mask with tiny holes sits just behind the screen, so each beam can only hit dots of one color: red, green or blue. Up close the screen is a field of colored dots; from the couch they blend into a picture.",
+  "clue_notes": [
+    "About 200 W in with almost all of it lost as heat, and the useful output being a little light and sound, points to a power-hungry vacuum-tube device that shows pictures.",
+    "Nothing all day, then a short morning block and a long evening block at a flat 200 W, matches how a household watches scheduled programs.",
+    "Glass as the biggest single material, with some lead, says the machine is built around a large, thick glass vessel.",
+    "Around two and a half thousand of today's dollars was cheap for its kind at the time, a big household purchase but not a luxury one.",
+    "A kitchen counter or bedroom dresser says it is small enough to carry from room to room, unlike the console models of the day.",
+    "The patent drawing shows three electron guns firing through a grid of wires at a striped screen: a color picture tube."
+  ],
+  "fun_fact": "The Porta-Color had the first color picture tube with its three electron guns in a straight line instead of a triangle, and it ran at 16 kV, a voltage low enough for a black-and-white set.",
+  "fun_fact_source": "https://www.earlytelevision.org/Etzold/portacolor-e.html"
+}

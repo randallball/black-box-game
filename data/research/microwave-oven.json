@@ -1,0 +1,164 @@
+{
+  "name": "Microwave oven",
+  "unit": "Panasonic NN-SN686S 1.2 cu ft countertop inverter microwave, 1,200 W cooking power",
+  "first_built": {
+    "year": 1947,
+    "what": "Raytheon Radarange, the first commercial microwave oven",
+    "source": "https://www.history.com/news/microwave-oven-invention"
+  },
+  "setting": "Home",
+  "setting_detail": "In the kitchen",
+  "energy": {
+    "mode": "Running at full power",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 1480,
+        "label": "wall outlet"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Light",
+        "watts": 1200,
+        "useful": true,
+        "label": "radio waves absorbed by what's inside"
+      },
+      {
+        "form": "Heat",
+        "watts": 248,
+        "useful": false,
+        "label": "electronics losses"
+      },
+      {
+        "form": "Motion",
+        "watts": 25,
+        "useful": false,
+        "label": "cooling fan"
+      },
+      {
+        "form": "Light",
+        "watts": 7,
+        "useful": true,
+        "label": "a small lamp"
+      }
+    ],
+    "sources": [
+      "https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-sn686sazh/",
+      "https://shop.panasonic.com/products/1-2-cu-ft-inverter-microwave-1200w-nn-sn686sr"
+    ],
+    "notes": "Input 1,480 W and rated output 1,200 W are Panasonic specs (81% on paper). The 1,200 W rating comes from the IEC water-heating test, which is generous; a DOE-style test on smaller loads gives about 40% oven efficiency. The split of the remaining 280 W between heat, fan and lamp is an estimate.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "A weekday at home: coffee reheat in the morning, leftovers at lunch, defrosting and reheating at dinner, popcorn at night",
+    "measure": "Power from the wall",
+    "base_watts": 1,
+    "segments": [
+      {
+        "start": "07:30",
+        "end": "07:32",
+        "watts": 1480,
+        "label": "reheating coffee"
+      },
+      {
+        "start": "12:15",
+        "end": "12:18",
+        "watts": 1480,
+        "label": "lunch leftovers"
+      },
+      {
+        "start": "18:00",
+        "end": "18:08",
+        "watts": 500,
+        "label": "defrosting chicken at low power"
+      },
+      {
+        "start": "18:40",
+        "end": "18:44",
+        "watts": 1480,
+        "label": "steaming vegetables"
+      },
+      {
+        "start": "21:00",
+        "end": "21:03",
+        "watts": 1480,
+        "label": "bag of popcorn"
+      }
+    ],
+    "cycles": [],
+    "produces": false,
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/FR-2023-06-20/html/2023-12958.htm",
+      "https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-sn686sazh/"
+    ],
+    "notes": "Uses and times are an estimate of a typical household; about 20 minutes of cooking a day. Standby of 1 W (clock display) matches the federal standby limit for microwave ovens. An inverter oven runs defrost at reduced continuous power; 500 W is an estimate."
+  },
+  "peak_watts": 1480,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        55
+      ],
+      [
+        "Plastic",
+        15
+      ],
+      [
+        "Glass",
+        10
+      ],
+      [
+        "Aluminum",
+        6
+      ],
+      [
+        "Copper",
+        4
+      ],
+      [
+        "Other",
+        10
+      ]
+    ],
+    "total_weight": "25.5 lb (11.6 kg)",
+    "sources": [
+      "https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-sn686sazh/",
+      "https://designlife-cycle.com/microwave-oven",
+      "https://ocnjdaily.com/news/2025/jun/18/recycling-a-microwave-7-surprising-environmental-benefits-you-cant-ignore"
+    ],
+    "notes": "No published bill of materials found. Sources agree steel is the main material (cabinet, cavity, door frame) and glass second (turntable tray). Estimate: steel case and cavity, glass tray about 1.2 kg, plastic door panel and controls, aluminum magnetron fins and heat sink, copper in wiring and the fan motor (an inverter model has no heavy copper transformer), Other = circuit boards, ferrite magnets, ceramic.",
+    "estimate": true
+  },
+  "price": {
+    "year": 2026,
+    "nominal_usd": 245,
+    "today_usd": 245,
+    "cpi_note": "Current 2026 price; no conversion needed",
+    "what": "One new unit, store price",
+    "sources": [
+      "https://shop.panasonic.com/products/1-2-cu-ft-inverter-microwave-1200w-nn-sn686sr"
+    ]
+  },
+  "patent": {
+    "number": "US 2,495,429",
+    "year": 1950,
+    "inventor": "Percy L. Spencer",
+    "title": "Method of treating foodstuffs",
+    "figure": "Fig. 1",
+    "drawing_description": "A schematic, not a picture of an oven. On the left, a transformer (18) drawn as two facing coils: the primary (19) wired to the AC supply and the secondary (17) with a center tap. Two magnetrons (10 and 11) sit side by side, each drawn as a circle (the copper envelope 12) with radial vanes (13) pointing inward like spokes toward a small central cathode (14). Wires (15, 16) run from the ends of the secondary to the two magnetrons; a third wire (22) joins the tied cathodes to the center tap. A short coaxial line (24, 25) with a small loop (26, 27) leaves each magnetron and enters a shared rectangular waveguide (23), a long open-ended box. The waveguide's open mouth points at a flat conveyor belt (28) carrying food across the drawing. Key numerals: 10/11 = magnetrons; 13 = anode vanes; 18 = transformer; 23 = waveguide; 28 = food conveyor. Note: layout built from the specification text; check the drawing image before redrawing.",
+    "url": "https://patents.google.com/patent/US2495429A/en"
+  },
+  "how_it_works": "A tube called a magnetron turns electricity into microwaves, radio waves about 12 cm long. A metal box keeps the waves inside, and the mesh in the door blocks them while letting you see through. The waves make water molecules in the food twist back and forth billions of times a second, and that motion becomes heat. A turntable moves the food so it heats more evenly.",
+  "clue_notes": [
+    "Electricity goes in and most comes out as invisible light, here microwaves, that the food soaks up.",
+    "Long flat at almost nothing, then short bursts of about 1,500 W lasting a few minutes at meal times.",
+    "Mostly a steel box with a glass plate inside and some plastic.",
+    "A couple of hundred dollars: a small, cheap appliance.",
+    "It sits on a kitchen counter and gets used for minutes a day.",
+    "The patent shows two magnetrons feeding a waveguide aimed at food on a conveyor belt."
+  ],
+  "fun_fact": "The first Radarange stood over five feet tall, weighed about 750 pounds and cost about $5,000.",
+  "fun_fact_source": "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave"
+}

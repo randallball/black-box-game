@@ -1,0 +1,181 @@
+{
+  "name": "Washing machine",
+  "unit": "Whirlpool WTW5057LW 4.7 cu ft top-load washer with removable agitator",
+  "first_built": {
+    "year": 1908,
+    "what": "Thor electric washer, Hurley Machine Company, designed by Alva J. Fisher (mass-marketed from 1908)",
+    "source": "https://www.thehenryford.org/collections-and-research/digital-collections/artifact/280860"
+  },
+  "setting": "Home",
+  "setting_detail": "In the basement or a utility room",
+  "energy": {
+    "mode": "At its highest-power stage, fully loaded",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 500,
+        "label": "wall outlet"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Motion",
+        "watts": 300,
+        "useful": true,
+        "label": "spinning a heavy load"
+      },
+      {
+        "form": "Motion",
+        "watts": 40,
+        "useful": true,
+        "label": "pumping water out"
+      },
+      {
+        "form": "Heat",
+        "watts": 158,
+        "useful": false,
+        "label": "motor and gearbox losses"
+      },
+      {
+        "form": "Sound",
+        "watts": 2,
+        "useful": false,
+        "label": "noise"
+      }
+    ],
+    "sources": [
+      "https://forum.solar-electric.com/discussion/comment/222157",
+      "https://forum.solar-electric.com/discussion/comment/279831",
+      "https://courses.ems.psu.edu/egee102/node/2404"
+    ],
+    "notes": "No lab-published power trace found. Owner measurements show spin ramping to 400-800 W and easing back, drain pumps near 90 W, fill near 10-16 W. 500 W for a top-load final spin and a 68% motor-and-drive efficiency are estimates. Sound power is far below 1 W; 2 W is a rounding placeholder. The washer does not heat water itself; the home water heater does, and that is 85-90% of a washer's energy footprint.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "One normal load of laundry on a weekday evening",
+    "measure": "Power from the wall",
+    "base_watts": 1,
+    "segments": [
+      {
+        "start": "18:00",
+        "end": "18:06",
+        "watts": 12,
+        "label": "filling with water"
+      },
+      {
+        "start": "18:06",
+        "end": "18:20",
+        "watts": 250,
+        "label": "agitating the wash"
+      },
+      {
+        "start": "18:20",
+        "end": "18:24",
+        "watts": 350,
+        "label": "drain and spin"
+      },
+      {
+        "start": "18:24",
+        "end": "18:29",
+        "watts": 12,
+        "label": "rinse fill"
+      },
+      {
+        "start": "18:29",
+        "end": "18:35",
+        "watts": 250,
+        "label": "rinse agitation"
+      },
+      {
+        "start": "18:35",
+        "end": "18:37",
+        "watts": 90,
+        "label": "draining"
+      },
+      {
+        "start": "18:37",
+        "end": "18:40",
+        "watts": 500,
+        "label": "final spin, ramping up"
+      },
+      {
+        "start": "18:40",
+        "end": "18:47",
+        "watts": 300,
+        "label": "final spin, at speed"
+      }
+    ],
+    "cycles": [],
+    "produces": false,
+    "sources": [
+      "https://forum.solar-electric.com/discussion/comment/222157",
+      "https://forum.solar-electric.com/discussion/comment/279831"
+    ],
+    "notes": "Phase order follows a standard agitator cycle; phase powers are estimates guided by owner meter readings. Agitation strokes last seconds, so 250 W is an average. About 0.15 kWh for the machine itself. Standby 1 W is an estimate."
+  },
+  "peak_watts": 500,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        55
+      ],
+      [
+        "Plastic",
+        30
+      ],
+      [
+        "Aluminum",
+        4
+      ],
+      [
+        "Copper",
+        3
+      ],
+      [
+        "Rubber",
+        2
+      ],
+      [
+        "Other",
+        6
+      ]
+    ],
+    "total_weight": "about 120 lb",
+    "sources": [
+      "https://www.bigsandysuperstore.com/product/whirlpool-47-cu-ft-white-removable-agitator-top-load-washer-wtw5057lw-816719"
+    ],
+    "notes": "No top-load bill of materials found. Estimate: painted steel cabinet and lid plus stainless wash basket and motor steel; plastic outer tub, agitator, console and pump housing; aluminum in the gear case and motor; copper motor windings and wiring; rubber hoses and seals; Other = electronics and glass lid. US top-loaders carry no concrete counterweight, unlike front-loaders.",
+    "estimate": true
+  },
+  "price": {
+    "year": 2026,
+    "nominal_usd": 899,
+    "today_usd": 899,
+    "cpi_note": "Current 2026 retail price; no conversion needed",
+    "what": "One new unit, retail",
+    "sources": [
+      "https://www.standardtvandappliance.com/laundry/washers/top-load-washers/wtw5057lw/"
+    ]
+  },
+  "patent": {
+    "number": "US 966,677",
+    "year": 1910,
+    "inventor": "Alva J. Fisher",
+    "title": "Drive mechanism for washing-machines",
+    "figure": "Fig. 1",
+    "drawing_description": "A side elevation of the whole machine. A tub sits high on legs (16) joined near the floor by brace bars. Inside the tub (dashed lines) is a perforated drum (17) with lifting blades that tumbles the clothes. A clothes wringer, two stacked rollers in a frame, stands on top. Below the tub, a small electric motor (50) rests on a cross brace between the legs. A belt (51) runs from the motor's small pulley to a larger drive wheel (52) on a stub shaft (53) fixed to one leg; a second belt (56) runs from a small pulley (55) on that shaft up to a pulley on the tub that turns the drum. A slanted shifting rod (60) runs up beside the leg, used to engage or release the drive. Key numerals: 17 = clothes drum; 50 = electric motor; 51/56 = drive belts; 52 = drive wheel; 60 = shifting rod. Note: built from the specification text; check the drawing image before redrawing.",
+    "url": "https://patents.google.com/patent/US966677A/en"
+  },
+  "how_it_works": "The washer fills its tub with water and detergent through electric valves. A motor turns a post called an agitator back and forth, which rubs and churns the clothes so the soapy water carries dirt away. The water drains, clean water rinses the load, and then the motor spins the basket fast so the water flies out through holes in its wall. A circuit board runs each step in order.",
+  "clue_notes": [
+    "Electricity goes in and most comes out as motion: something heavy being turned and shaken.",
+    "Flat for most of the day, then about 45 minutes of steps: a low draw, a long middle stretch, and a sharp jump near the end.",
+    "Mostly steel and plastic, about the weight of a large child.",
+    "Several hundred dollars: a major home appliance.",
+    "Kept in a laundry room or basement, near water pipes and a drain.",
+    "The patent shows a tub on legs with a small electric motor driving it through belts, and a wringer on top."
+  ],
+  "fun_fact": "About 85-90% of the energy a clothes washer accounts for goes to heating the water, not to running the machine.",
+  "fun_fact_source": "https://courses.ems.psu.edu/egee102/node/2404"
+}

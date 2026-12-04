@@ -1,0 +1,165 @@
+{
+  "name": "X-ray machine",
+  "unit": "Fixed digital radiography room with a 50 kW high-frequency generator (typical current US hospital unit)",
+  "first_built": {
+    "year": 1895,
+    "what": "Wilhelm Roentgen's gas-filled discharge tube, with which he discovered X-rays",
+    "source": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+  },
+  "setting": "Hospital or lab",
+  "setting_detail": "In a shielded room at a hospital",
+  "energy": {
+    "mode": "During a split-second pulse at full rating",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 55500,
+        "label": "three-phase wall power"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Light",
+        "watts": 330,
+        "useful": true,
+        "label": "a narrow beam"
+      },
+      {
+        "form": "Heat",
+        "watts": 49670,
+        "useful": false,
+        "label": "heat in a metal target"
+      },
+      {
+        "form": "Heat",
+        "watts": 5500,
+        "useful": false,
+        "label": "power supply losses"
+      }
+    ],
+    "sources": [
+      "https://www.spellmanhv.com/Products/HFe",
+      "https://en.wikipedia.org/wiki/X-ray_tube",
+      "https://ehs.stanford.edu/manual/radiation-safety-manual/electronic-sources-ionizing-radiation"
+    ],
+    "notes": "Radiographic generators are sold at 40, 50, 65 and 80 kW output (Spellman HFe); 50 kW is a common hospital rating. Input assumes about 90% generator efficiency (55.5 kW in for 50 kW to the tube; estimate). X-ray yield uses the textbook rule efficiency = 0.9e-9 x Z x V: tungsten Z = 74 at 100 kV gives about 0.67%, so about 330 W of X-rays. Wikipedia and Stanford EHS confirm under 1% becomes X-rays and the rest heats the anode. Only part of that 330 W leaves the tube window as the usable beam; the rest is absorbed in the housing."
+  },
+  "day": {
+    "scenario": "A general X-ray room in a hospital that takes patients around the clock: about four exams an hour from 7am to 9pm, about one an hour overnight",
+    "measure": "Power from the wall",
+    "base_watts": 900,
+    "segments": [
+      {
+        "start": "07:00",
+        "end": "21:00",
+        "watts": 1200,
+        "label": "room on, detector and workstation ready"
+      }
+    ],
+    "cycles": [
+      {
+        "start": "07:00",
+        "end": "21:00",
+        "on_min": 1,
+        "off_min": 14,
+        "on_watts": 55500,
+        "off_watts": 1200
+      },
+      {
+        "start": "21:00",
+        "end": "23:59",
+        "on_min": 1,
+        "off_min": 59,
+        "on_watts": 55500,
+        "off_watts": 900
+      },
+      {
+        "start": "00:00",
+        "end": "07:00",
+        "on_min": 1,
+        "off_min": 59,
+        "on_watts": 55500,
+        "off_watts": 900
+      }
+    ],
+    "produces": false,
+    "sources": [
+      "https://nrel.gov/docs/fy24osti/90932.pdf",
+      "https://dev.cocir.org/wp-content/uploads/COCIR_Guidelines_for_users_for_saving_energy_-_X-ray_Sept2015.pdf",
+      "https://marketing.webassets.siemens-healthineers.com/dba4d98aa6c229a5/e594d39ed3ef/siemens-healthineers-insights-series-55-radiology-energy-saving.pdf"
+    ],
+    "notes": "NREL puts average X-ray unit use at 9,500 kWh a year, about 1.1 kW around the clock; Siemens says about two thirds of a system's energy goes to idling. The idle and standby levels (1.2 kW day, 0.9 kW night) are set to match that average (estimate). Each exposure really lasts 0.01 to 0.5 seconds; it is drawn as a one-minute spike so it shows on a minute-by-minute trace. Exam rate is an estimate for a busy general room."
+  },
+  "peak_watts": 55500,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        60
+      ],
+      [
+        "Aluminum",
+        12
+      ],
+      [
+        "Copper",
+        8
+      ],
+      [
+        "Plastic",
+        6
+      ],
+      [
+        "Lead",
+        4
+      ],
+      [
+        "Iron",
+        3
+      ],
+      [
+        "Glass",
+        1
+      ],
+      [
+        "Other",
+        6
+      ]
+    ],
+    "total_weight": "about 3,000 lb for table, ceiling tube mount, wall stand and generator cabinet (estimate)",
+    "sources": [],
+    "notes": "No published material breakdown found. Estimate: steel frames, rails and table base dominate; aluminum in the ceiling carriage and detector trays; copper in the high-voltage transformer; lead lines the tube housing and collimator; Other covers transformer oil, tungsten, electronics and the flat-panel detector.",
+    "estimate": true
+  },
+  "price": {
+    "year": 2024,
+    "nominal_usd": 175000,
+    "today_usd": 175000,
+    "cpi_note": "Price is in 2024 dollars; BLS CPI-U 2024 annual (313.689) used as today, so no conversion",
+    "what": "One new fixed installation, before room shielding work",
+    "sources": [
+      "https://blockimaging.com/x-ray-machine-cost-price-guide",
+      "https://www.blockimaging.com/bid/72486/3-price-points-for-digital-x-ray-equipment-options"
+    ]
+  },
+  "patent": {
+    "number": "US 1,203,495",
+    "year": 1916,
+    "inventor": "William D. Coolidge",
+    "title": "Vacuum-tube",
+    "figure": "Fig. 1",
+    "drawing_description": "A side view of a hot-cathode X-ray tube with its two circuits drawn as simple schematics. The glass envelope (1) is a large round bulb with a long tubular arm (2) on one side and a narrower neck on the other. A flat plate-shaped tungsten anode (3), which is also the target, sits near the center of the bulb on a stem (4) that runs out through the tubular arm. Facing it from the other side is the cathode (5), a small tight spiral of tungsten wire, held on a glass support (8) that carries two lead-in wires (6, 7) out through the neck. Around the cathode spiral is a short hollow metal cylinder (11), held by small springs (12), which focuses the electrons onto a small spot on the anode. Outside the tube, wires 6 and 7 run to a battery (9) drawn as stacked short and long lines, through an adjustable resistor (10) drawn as a zigzag with a slider, to heat the filament. A separate high-voltage source (22) connects by conductors (23, 24) across anode and cathode. Label 1 (glass bulb), 3 (anode target), 5 (filament cathode), 11 (focusing cylinder), 9 (heating battery) and 22 (high-voltage source).",
+    "url": "https://patents.google.com/patent/US1203495"
+  },
+  "how_it_works": "A heated wire filament boils off electrons inside a glass or metal tube with no air in it. A voltage of around 100,000 volts flings those electrons into a tungsten target. When they slam to a stop, under 1% of their energy comes out as X-rays and the rest becomes heat, which is why the target spins and the tube sits in oil. The X-rays pass through soft tissue more easily than bone, so a detector behind the patient records a shadow picture.",
+  "clue_notes": [
+    "A machine that draws over 50 kW but turns less than 1% of it into its useful output, as invisible light, should point to an X-ray tube.",
+    "A trace that idles near 1 kW all day with brief tall spikes every few minutes, all hours of the day and night, fits a machine used in quick shots on a hospital schedule.",
+    "Mostly steel with a measurable share of lead hints at radiation shielding.",
+    "A price in the low hundreds of thousands of dollars places it as institutional medical equipment, not something a household buys.",
+    "Found in a hospital or lab, in a shielded room, narrows it to imaging.",
+    "The patent drawing shows a glass bulb with a coiled filament facing a flat metal target, the layout of the hot-cathode X-ray tube still used today."
+  ],
+  "fun_fact": "The first X-ray photograph of a person was of Anna Bertha Roentgen's hand, showing her bones and wedding ring; on seeing it she is reported to have said she had seen her death.",
+  "fun_fact_source": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+}

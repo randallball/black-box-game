@@ -1,0 +1,117 @@
+{
+  "name": "Radar",
+  "unit": "ASR-9 airport surveillance radar (Westinghouse, S-band, klystron transmitter, in FAA service from 1986)",
+  "first_built": {
+    "year": 1904,
+    "what": "Christian Huelsmeyer's telemobiloscope, which detected ships by echoed radio waves",
+    "source": "https://en.wikipedia.org/wiki/Christian_H%C3%BClsmeyer"
+  },
+  "setting": "Infrastructure",
+  "setting_detail": "On a tower near an airport runway",
+  "energy": {
+    "mode": "Normal operation, around the clock",
+    "ins": [
+      {
+        "form": "Electricity",
+        "watts": 30000,
+        "label": "grid power"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Light",
+        "watts": 1100,
+        "useful": true,
+        "label": "radio waves sent out (average)"
+      },
+      {
+        "form": "Motion",
+        "watts": 2000,
+        "useful": true,
+        "label": "turning a large part"
+      },
+      {
+        "form": "Heat",
+        "watts": 26900,
+        "useful": false,
+        "label": "electronics and cooling"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASR-9",
+      "https://www.ll.mit.edu/sites/default/files/publication/doc/2018-12/Ferranti_1994_ATC-221_WW-15318.pdf"
+    ],
+    "notes": "Peak vs average: each pulse carries about 1.1 MW (Wikipedia infobox; other sources give 1.3 MW or 'over a million watts'), but lasts only 1 microsecond, and pulses repeat about 1,000 times a second. Average transmitted power = peak x pulse width x pulse rate = 1.1 MW x 1e-6 s x 1,000/s = about 1.1 kW. This file uses the average, because energy flow and daily draw follow average power; the 1.1 MW peak exists only for millionths of a second and is fed from energy stored in the modulator. Total site input of 30 kW is an estimate: klystron transmitters run near 30 to 40% efficient, plus the modulator, a large antenna drive at 12.5 rpm, two receiver and processor channels, and shelter air conditioning. A 50 kW standby generator at ASR sites bounds the load from above. Antenna drive power is also an estimate."
+  },
+  "day": {
+    "scenario": "A normal day at a busy airport; the radar runs nonstop, 24 hours a day",
+    "measure": "Power from the grid",
+    "base_watts": 30000,
+    "segments": [],
+    "cycles": [],
+    "produces": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASR-9"
+    ],
+    "notes": "Air traffic radars run continuously whether or not aircraft are present, so the draw is flat. Level is the 30 kW estimate from the energy section."
+  },
+  "peak_watts": 30000,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        55
+      ],
+      [
+        "Aluminum",
+        25
+      ],
+      [
+        "Copper",
+        7
+      ],
+      [
+        "Plastic",
+        4
+      ],
+      [
+        "Other",
+        9
+      ]
+    ],
+    "total_weight": "roughly 20 tons for antenna, pedestal, and equipment shelter, excluding the tower (estimate)",
+    "sources": [],
+    "notes": "No published weight or material breakdown found. Estimate: steel in the pedestal, gearing, cabinets and shelter frame; aluminum in the large reflector antenna and shelter skin; copper in the klystron magnet, transformers and cabling; Other covers electronics, oil and the klystron itself.",
+    "estimate": true
+  },
+  "price": {
+    "year": 1995,
+    "nominal_usd": 5400000,
+    "today_usd": 11100000,
+    "cpi_note": "BLS CPI-U annual average, 1995 (152.4) -> 2024 (313.689)",
+    "what": "One complete system, bought by an air cargo company",
+    "sources": [
+      "https://aviationweek.com/westinghouse-wins-first-commercial-atc-radar-contract"
+    ]
+  },
+  "patent": {
+    "number": "US 1,981,884",
+    "year": 1934,
+    "inventor": "Albert H. Taylor, Leo C. Young, Lawrence A. Hyland",
+    "title": "System for detecting objects by radio",
+    "figure": "Fig. 2",
+    "drawing_description": "A side-view diagram of a radio transmitter and a distant receiver on flat ground with an airplane overhead, and a small graph beneath. At left, a transmitter is drawn as a small box with a vertical antenna mast; at right, a receiver is drawn the same way, well apart. A straight arrow along the ground between them is the ground wave (G). Curved arrows rising from the transmitter into the sky are the sky waves (S). An airplane, drawn as a simple side-view outline, flies between and above the two stations; one sky-wave arrow strikes it and a second arrow bounces down from the plane to the receiver, showing the reradiated signal. Under the scene runs a graph of received signal strength against time: instead of the flat line of Fig. 1 (no airplane), it wavers up and down as the reflected and direct waves add and cancel while the plane moves. Label G (ground wave), S (sky waves), the transmitter, the receiver, the airplane and the signal graph. The patent text gives letters rather than numbers for these parts.",
+    "url": "https://patents.google.com/patent/US1981884"
+  },
+  "how_it_works": "A tube called a klystron fires short, powerful bursts of microwaves, about a thousand times a second. A large curved antenna, turning every few seconds, aims them in a narrow beam and listens for echoes between bursts. The time an echo takes to come back gives the distance to an aircraft, and the antenna's direction gives its bearing. A computer filters out echoes from buildings and hills, and a second channel maps rain.",
+  "clue_notes": [
+    "Electricity in and invisible radio waves out, sent as short bursts whose peak is a thousand times the average, points to a pulsed transmitter.",
+    "A flat, steady draw around the clock fits equipment that can never switch off because people depend on it all the time.",
+    "Mostly steel and aluminum, with copper in the power gear, fits a large turning metal antenna and an equipment shelter.",
+    "Over ten million of today's dollars for one unit marks it as government or industrial infrastructure.",
+    "Infrastructure on a tower beside a runway, sweeping the sky, places it in air traffic control.",
+    "The patent drawing shows radio waves from a transmitter bouncing off an airplane to a receiver, the basic idea of detecting aircraft by radio."
+  ],
+  "fun_fact": "Airborne Express bought its own ASR-9 for its Ohio cargo hub, the first air traffic control radar sold to a buyer other than a government.",
+  "fun_fact_source": "https://aviationweek.com/westinghouse-wins-first-commercial-atc-radar-contract"
+}

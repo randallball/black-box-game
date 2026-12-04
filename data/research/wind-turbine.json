@@ -1,0 +1,168 @@
+{
+  "name": "Wind turbine",
+  "unit": "Vestas V47-660 kW, three-blade utility turbine, about 50 m hub height (late 1990s)",
+  "first_built": {
+    "year": 1887,
+    "what": "James Blyth's cloth-sailed wind turbine that lit his holiday cottage in Marykirk, Scotland",
+    "source": "https://en.wikipedia.org/wiki/Wind_turbine"
+  },
+  "setting": "Infrastructure",
+  "setting_detail": "On a windy ridge, one of many",
+  "energy": {
+    "mode": "At full rated output",
+    "ins": [
+      {
+        "form": "Motion",
+        "watts": 3586000,
+        "label": "moving air passing through"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Electricity",
+        "watts": 660000,
+        "useful": true,
+        "label": "power sent to the grid"
+      },
+      {
+        "form": "Heat",
+        "watts": 50000,
+        "useful": false,
+        "label": "gearbox and generator losses"
+      },
+      {
+        "form": "Motion",
+        "watts": 2876000,
+        "useful": false,
+        "label": "air passing through unused"
+      }
+    ],
+    "sources": [
+      "https://nrel.github.io/turbine-models/VestasV47_660kW_47.html",
+      "https://www.thewindpower.net/turbine_en_176_vestas_v47-660.php"
+    ],
+    "notes": "Wind power through the swept area = 0.5 x 1.225 kg/m3 x 1,735 m2 x (15 m/s)^3 = 3.59 MW. Rated output 660 kW at 15 m/s (NREL turbine model: cut-in 4, rated 15, cut-out 25 m/s). At rated speed the blades pitch to spill wind, so only 18% is captured; at 8 to 10 m/s the share is near 40%. Drivetrain and generator losses of about 7% of the captured power are an estimate (geared drive, asynchronous generator)."
+  },
+  "day": {
+    "scenario": "A windy autumn day on the US plains: moderate wind overnight, a calm late morning, wind building through the afternoon and peaking at night",
+    "measure": "Power produced",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "00:00",
+        "end": "06:00",
+        "watts": 250000,
+        "label": "steady night breeze"
+      },
+      {
+        "start": "06:00",
+        "end": "10:00",
+        "watts": 100000,
+        "label": "wind drops after sunrise"
+      },
+      {
+        "start": "10:00",
+        "end": "14:00",
+        "watts": 120000,
+        "label": "light midday wind"
+      },
+      {
+        "start": "14:00",
+        "end": "18:00",
+        "watts": 300000,
+        "label": "wind building"
+      },
+      {
+        "start": "18:00",
+        "end": "21:00",
+        "watts": 500000,
+        "label": "strong evening wind"
+      },
+      {
+        "start": "21:00",
+        "end": "23:00",
+        "watts": 660000,
+        "label": "full rated power"
+      },
+      {
+        "start": "23:00",
+        "end": "24:00",
+        "watts": 400000,
+        "label": "easing"
+      }
+    ],
+    "cycles": [],
+    "produces": true,
+    "sources": [
+      "https://nrel.github.io/turbine-models/VestasV47_660kW_47.html",
+      "https://eta-publications.lbl.gov/sites/default/files/lbnl-5119e.pdf"
+    ],
+    "notes": "Shape follows the common plains pattern of stronger wind at night, after the ground cools and the low-level jet forms. This day averages about 280 kW, a 43% capacity factor; a typical year for a turbine of this size runs nearer 25 to 30%. Hourly levels are illustrative (estimate). peak_watts is the trace peak (rated electrical output); the energy-flow input at that moment is the 3.59 MW of wind."
+  },
+  "peak_watts": 660000,
+  "materials": {
+    "split": [
+      [
+        "Steel",
+        81
+      ],
+      [
+        "Iron",
+        8
+      ],
+      [
+        "Plastic",
+        6
+      ],
+      [
+        "Copper",
+        2
+      ],
+      [
+        "Aluminum",
+        1
+      ],
+      [
+        "Other",
+        2
+      ]
+    ],
+    "total_weight": "about 94 metric tons (207,000 lb): tower 66.4 t, nacelle 20.4 t, rotor and hub 7.2 t; excludes the concrete foundation",
+    "sources": [
+      "https://www.thewindpower.net/scripts/fpdf181/turbine.php?id=176",
+      "https://en.wind-turbine-models.com/turbines/13-vestas-v47"
+    ],
+    "notes": "Component weights are sourced from turbine databases (tower weight is for the tallest tower option). The split is an estimate: the tubular tower is steel; nacelle bedplate, gearbox and shaft are steel with a cast-iron hub and housings; the three blades (about 1.9 t each) are glass fiber in epoxy or polyester resin, counted as Plastic; copper is in the generator and cables. The foundation adds several hundred tons of concrete and rebar not counted here.",
+    "estimate": true
+  },
+  "price": {
+    "year": 2001,
+    "nominal_usd": 495000,
+    "today_usd": 877000,
+    "cpi_note": "BLS CPI-U annual average, 2001 (177.1) -> 2024 (313.689)",
+    "what": "One unit at the US average price, not counting foundation or grid hookup",
+    "sources": [
+      "https://eta-publications.lbl.gov/sites/default/files/lbnl-5119e.pdf"
+    ]
+  },
+  "patent": {
+    "number": "US 4,353,681",
+    "year": 1982,
+    "inventor": "Glidden S. Doman",
+    "title": "Wind turbine with yaw trimming",
+    "figure": "Fig. 1",
+    "drawing_description": "A front elevation of a horizontal-axis wind turbine, as if standing upwind and looking straight at it. A tall, slim tower (24) rises from the bottom of the page, drawn as a tapering column or lattice. At its top is a yaw bearing (27), a short flat ring, on which sits the nacelle (18), a rounded capsule seen end-on that holds the gearing and generator. A hub (9), a small circle, sits at the center of the rotor, and two long airfoil blades (6 and 7) extend left and right from it in a straight line, together spanning about the tower's height. A dashed vertical line marks the yaw axis (21), and a cross or dot at the hub marks the rotor's spin axis (12); the drawing shows these are offset sideways from each other by a small distance, which is the point of the invention. Label 6 and 7 (blades), 9 (hub), 18 (nacelle), 24 (tower), 27 (yaw bearing). For an earlier landmark alternative, see US 2,360,791 (Putnam, 1944, Smith-Putnam turbine), whose drawings have no machine-readable description.",
+    "url": "https://patents.google.com/patent/US4353681A/en"
+  },
+  "how_it_works": "Wind pushes on long blades shaped like aircraft wings, which turn a slow main shaft. A gearbox in the nacelle speeds that rotation up about fifty times to spin an electric generator. A motor turns the whole head to face the wind, and the blades twist to spill wind in gusts so the machine never exceeds its rated power. A transformer at the base raises the voltage for the grid.",
+  "clue_notes": [
+    "Moving air in and electricity out, with most of the wind passing through unused, points to a machine that harvests wind.",
+    "A trace that produces power rather than using it, rising and falling over hours with no daily schedule, follows the weather.",
+    "About 94 tons and mostly steel, with a share of plastic composite, fits a tall steel tower carrying fiberglass blades.",
+    "Close to a million of today's dollars for one unit, before foundations and wiring, marks it as utility equipment.",
+    "Infrastructure on an exposed ridge, standing in a row with others like it, describes a wind farm.",
+    "The patent drawing shows long blades on a hub atop a tall tower, the outline of a modern wind turbine."
+  ],
+  "fun_fact": "The first wind turbine to reach a megawatt was the 1.25 MW Smith-Putnam machine on a Vermont hilltop in 1941; it fed the grid until a blade broke off in 1945.",
+  "fun_fact_source": "https://en.wikipedia.org/wiki/Smith%E2%80%93Putnam_wind_turbine"
+}

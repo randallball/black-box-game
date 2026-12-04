@@ -1,0 +1,517 @@
+{
+  "name": "Solar panel",
+  "unit": "Qcells Q.PEAK DUO BLK ML-G10+ 400 W residential module (132 half-cut monocrystalline silicon cells)",
+  "first_built": {
+    "year": 1883,
+    "what": "Charles Fritts's selenium cells coated with gold; the first rooftop array followed in New York around 1884",
+    "source": "https://www.smithsonianmag.com/sponsored/brief-history-solar-panels-180972006/"
+  },
+  "setting": "Home",
+  "setting_detail": "On a south-facing roof",
+  "energy": {
+    "mode": "Midday, clear sky",
+    "ins": [
+      {
+        "form": "Light",
+        "watts": 1964,
+        "label": "sunlight on 1.96 square meters"
+      }
+    ],
+    "outs": [
+      {
+        "form": "Electricity",
+        "watts": 360,
+        "useful": true,
+        "label": "power sent to the house"
+      },
+      {
+        "form": "Light",
+        "watts": 80,
+        "useful": false,
+        "label": "reflected"
+      },
+      {
+        "form": "Heat",
+        "watts": 1524,
+        "useful": false,
+        "label": "it warms up"
+      }
+    ],
+    "sources": [
+      "https://www.greentechrenewables.com/product/qcells-400w-132-half-cell-blkblk-solar-panel-qpeak-duo-blk-ml-g10-400",
+      "https://energypal.com/best-solar-panels-for-homes/q-cells/qpeak-duo-blk-ml-g10+-400"
+    ],
+    "notes": "Area 1.879 m x 1.045 m = 1.964 m2; at 1,000 W/m2 the sunlight in is 1,964 W. Rated 400 W (about 20.4% efficient) at 25 C cell temperature. Real cells run about 45 C in sun; with a -0.34%/K power coefficient and small wiring and dirt losses, 360 W out is an estimate. Reflection of about 4% is an estimate for anti-reflective glass. peak_watts here is the peak power produced (360 W), to match the day trace; the light input at that moment is 1,964 W.",
+    "estimate": true
+  },
+  "day": {
+    "scenario": "A clear day in May on a south-facing roof in Colorado (daylight saving time; solar noon near 1 pm)",
+    "measure": "Power produced",
+    "base_watts": 0,
+    "segments": [
+      {
+        "start": "06:30",
+        "end": "06:40",
+        "watts": 2.2
+      },
+      {
+        "start": "06:40",
+        "end": "06:50",
+        "watts": 9.4
+      },
+      {
+        "start": "06:50",
+        "end": "07:00",
+        "watts": 18.2
+      },
+      {
+        "start": "07:00",
+        "end": "07:10",
+        "watts": 28.1
+      },
+      {
+        "start": "07:10",
+        "end": "07:20",
+        "watts": 38.8
+      },
+      {
+        "start": "07:20",
+        "end": "07:30",
+        "watts": 50.2
+      },
+      {
+        "start": "07:30",
+        "end": "07:40",
+        "watts": 62.1
+      },
+      {
+        "start": "07:40",
+        "end": "07:50",
+        "watts": 74.4
+      },
+      {
+        "start": "07:50",
+        "end": "08:00",
+        "watts": 87.1
+      },
+      {
+        "start": "08:00",
+        "end": "08:10",
+        "watts": 100.0
+      },
+      {
+        "start": "08:10",
+        "end": "08:20",
+        "watts": 113.1
+      },
+      {
+        "start": "08:20",
+        "end": "08:30",
+        "watts": 126.3
+      },
+      {
+        "start": "08:30",
+        "end": "08:40",
+        "watts": 139.6
+      },
+      {
+        "start": "08:40",
+        "end": "08:50",
+        "watts": 152.8
+      },
+      {
+        "start": "08:50",
+        "end": "09:00",
+        "watts": 166.0
+      },
+      {
+        "start": "09:00",
+        "end": "09:10",
+        "watts": 179.1
+      },
+      {
+        "start": "09:10",
+        "end": "09:20",
+        "watts": 192.1
+      },
+      {
+        "start": "09:20",
+        "end": "09:30",
+        "watts": 204.8
+      },
+      {
+        "start": "09:30",
+        "end": "09:40",
+        "watts": 217.2
+      },
+      {
+        "start": "09:40",
+        "end": "09:50",
+        "watts": 229.4
+      },
+      {
+        "start": "09:50",
+        "end": "10:00",
+        "watts": 241.3
+      },
+      {
+        "start": "10:00",
+        "end": "10:10",
+        "watts": 252.7
+      },
+      {
+        "start": "10:10",
+        "end": "10:20",
+        "watts": 263.8
+      },
+      {
+        "start": "10:20",
+        "end": "10:30",
+        "watts": 274.3
+      },
+      {
+        "start": "10:30",
+        "end": "10:40",
+        "watts": 284.4
+      },
+      {
+        "start": "10:40",
+        "end": "10:50",
+        "watts": 294.0
+      },
+      {
+        "start": "10:50",
+        "end": "11:00",
+        "watts": 303.0
+      },
+      {
+        "start": "11:00",
+        "end": "11:10",
+        "watts": 311.5
+      },
+      {
+        "start": "11:10",
+        "end": "11:20",
+        "watts": 319.3
+      },
+      {
+        "start": "11:20",
+        "end": "11:30",
+        "watts": 326.5
+      },
+      {
+        "start": "11:30",
+        "end": "11:40",
+        "watts": 333.1
+      },
+      {
+        "start": "11:40",
+        "end": "11:50",
+        "watts": 339.0
+      },
+      {
+        "start": "11:50",
+        "end": "12:00",
+        "watts": 344.1
+      },
+      {
+        "start": "12:00",
+        "end": "12:10",
+        "watts": 348.6
+      },
+      {
+        "start": "12:10",
+        "end": "12:20",
+        "watts": 352.4
+      },
+      {
+        "start": "12:20",
+        "end": "12:30",
+        "watts": 355.4
+      },
+      {
+        "start": "12:30",
+        "end": "12:40",
+        "watts": 357.6
+      },
+      {
+        "start": "12:40",
+        "end": "12:50",
+        "watts": 359.1
+      },
+      {
+        "start": "12:50",
+        "end": "13:00",
+        "watts": 359.9
+      },
+      {
+        "start": "13:00",
+        "end": "13:10",
+        "watts": 359.9
+      },
+      {
+        "start": "13:10",
+        "end": "13:20",
+        "watts": 359.1
+      },
+      {
+        "start": "13:20",
+        "end": "13:30",
+        "watts": 357.6
+      },
+      {
+        "start": "13:30",
+        "end": "13:40",
+        "watts": 355.4
+      },
+      {
+        "start": "13:40",
+        "end": "13:50",
+        "watts": 352.4
+      },
+      {
+        "start": "13:50",
+        "end": "14:00",
+        "watts": 348.6
+      },
+      {
+        "start": "14:00",
+        "end": "14:10",
+        "watts": 344.1
+      },
+      {
+        "start": "14:10",
+        "end": "14:20",
+        "watts": 339.0
+      },
+      {
+        "start": "14:20",
+        "end": "14:30",
+        "watts": 333.1
+      },
+      {
+        "start": "14:30",
+        "end": "14:40",
+        "watts": 326.5
+      },
+      {
+        "start": "14:40",
+        "end": "14:50",
+        "watts": 319.3
+      },
+      {
+        "start": "14:50",
+        "end": "15:00",
+        "watts": 311.5
+      },
+      {
+        "start": "15:00",
+        "end": "15:10",
+        "watts": 303.0
+      },
+      {
+        "start": "15:10",
+        "end": "15:20",
+        "watts": 294.0
+      },
+      {
+        "start": "15:20",
+        "end": "15:30",
+        "watts": 284.4
+      },
+      {
+        "start": "15:30",
+        "end": "15:40",
+        "watts": 274.3
+      },
+      {
+        "start": "15:40",
+        "end": "15:50",
+        "watts": 263.8
+      },
+      {
+        "start": "15:50",
+        "end": "16:00",
+        "watts": 252.7
+      },
+      {
+        "start": "16:00",
+        "end": "16:10",
+        "watts": 241.3
+      },
+      {
+        "start": "16:10",
+        "end": "16:20",
+        "watts": 229.4
+      },
+      {
+        "start": "16:20",
+        "end": "16:30",
+        "watts": 217.2
+      },
+      {
+        "start": "16:30",
+        "end": "16:40",
+        "watts": 204.8
+      },
+      {
+        "start": "16:40",
+        "end": "16:50",
+        "watts": 192.1
+      },
+      {
+        "start": "16:50",
+        "end": "17:00",
+        "watts": 179.1
+      },
+      {
+        "start": "17:00",
+        "end": "17:10",
+        "watts": 166.0
+      },
+      {
+        "start": "17:10",
+        "end": "17:20",
+        "watts": 152.8
+      },
+      {
+        "start": "17:20",
+        "end": "17:30",
+        "watts": 139.6
+      },
+      {
+        "start": "17:30",
+        "end": "17:40",
+        "watts": 126.3
+      },
+      {
+        "start": "17:40",
+        "end": "17:50",
+        "watts": 113.1
+      },
+      {
+        "start": "17:50",
+        "end": "18:00",
+        "watts": 100.0
+      },
+      {
+        "start": "18:00",
+        "end": "18:10",
+        "watts": 87.1
+      },
+      {
+        "start": "18:10",
+        "end": "18:20",
+        "watts": 74.4
+      },
+      {
+        "start": "18:20",
+        "end": "18:30",
+        "watts": 62.1
+      },
+      {
+        "start": "18:30",
+        "end": "18:40",
+        "watts": 50.2
+      },
+      {
+        "start": "18:40",
+        "end": "18:50",
+        "watts": 38.8
+      },
+      {
+        "start": "18:50",
+        "end": "19:00",
+        "watts": 28.1
+      },
+      {
+        "start": "19:00",
+        "end": "19:10",
+        "watts": 18.2
+      },
+      {
+        "start": "19:10",
+        "end": "19:20",
+        "watts": 9.4
+      },
+      {
+        "start": "19:20",
+        "end": "19:30",
+        "watts": 2.2
+      }
+    ],
+    "produces": true,
+    "sources": [
+      "https://pvwatts.nrel.gov/"
+    ],
+    "notes": "Bell-shaped clear-day curve, about 2.7 kWh for the day (6.8 kWh per kW of panel), consistent with clear late-spring days in Colorado. Hourly values are an estimate, not an actual PVWatts run. Zero at night. Trace redrawn as a smooth clear-day curve in 10-minute steps: sunrise 6:30, sunset 7:30 PM, 360 W peak near 1 PM."
+  },
+  "peak_watts": 359.9,
+  "materials": {
+    "split": [
+      [
+        "Glass",
+        75
+      ],
+      [
+        "Plastic",
+        11
+      ],
+      [
+        "Aluminum",
+        9
+      ],
+      [
+        "Silicon",
+        3
+      ],
+      [
+        "Copper",
+        1
+      ],
+      [
+        "Other",
+        1
+      ]
+    ],
+    "total_weight": "48.5 lb (22.0 kg)",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8860921/table/tbl2",
+      "https://met.com/en/mind-the-fyouture/mindthefyouture/what-are-solar-panels-made-of/",
+      "https://www.greentechrenewables.com/product/qcells-400w-132-half-cell-blkblk-solar-panel-qpeak-duo-blk-ml-g10-400"
+    ],
+    "notes": "Typical crystalline silicon module breakdown: about 75% glass, 12% polymers (EVA encapsulant, backsheet, junction box), 9% aluminum frame, 3% silicon, 1% copper. Plastic set to 11 to leave 1% Other for silver paste, tin and lead solder. Industry averages, not a Qcells bill of materials.",
+    "estimate": false
+  },
+  "price": {
+    "year": 2025,
+    "nominal_usd": 108,
+    "today_usd": 108,
+    "cpi_note": "US module price of about $0.27/W in Q3 2025 x 400 W; 2025 to 2026 inflation is small and not applied. An installed rooftop system costs about $2.50/W, or roughly $1,000 per panel.",
+    "what": "One unit at the US average wholesale price",
+    "sources": [
+      "https://www.energy.gov/eere/solar/quarterly-solar-industry-update",
+      "https://www.pv-magazine.com/2025/04/30/us-residential-solar-hits-record-low-of-2-50-w-says-energysage"
+    ]
+  },
+  "patent": {
+    "number": "US 2,780,765",
+    "year": 1957,
+    "inventor": "Daryl M. Chapin, Calvin S. Fuller, Gerald L. Pearson",
+    "title": "Solar energy converting apparatus",
+    "figure": "Fig. 1",
+    "drawing_description": "A cross section of one silicon solar cell, drawn as a flat rectangular slab much wider than it is thick, with sunlight arrows coming down onto the top face. The slab (silicon body 11) is mostly the thick inner n-type zone (12). A very thin skin (13), the boron-diffused p-type layer, wraps the top and sides, drawn as a narrow band. The top face (14) faces the sun and has no metal on it, only a thin transparent anti-reflection coating (20) drawn as a hairline layer. On the bottom face (15), the thin skin is cut away along the middle, where a center metal strip (17) touches the n-type core; two outer metal strips (18, 19) on either side touch the p-type skin. Wax (21, 22) fills the gaps between the strips. Lead wires drop from the three strips. Key numerals: 11 = silicon body; 12 = n-type core; 13 = thin p-type layer (the junction); 17 = negative contact; 18/19 = positive contacts; 20 = anti-reflection coating.",
+    "url": "https://patents.google.com/patent/US2780765A/en"
+  },
+  "how_it_works": "Each panel holds a few dozen thin wafers of purified silicon, treated so that the top and bottom layers differ slightly in chemistry. Where the layers meet, an electric field forms. When sunlight hits the wafer, it knocks electrons loose, and the field pushes them out through thin metal lines as an electric current. The cells are wired together, sealed in plastic behind glass and framed in aluminum; an inverter turns their direct current into household alternating current.",
+  "clue_notes": [
+    "Light goes in and about a fifth comes out as electricity; the rest becomes heat. It makes power rather than using it.",
+    "A smooth hump that rises after dawn, peaks at midday and falls to zero at night, drawn below the line because it produces power.",
+    "Three quarters glass, with an aluminum frame, some plastic and only a few percent of the material that does the work.",
+    "About a hundred dollars for the part itself, far more once installed.",
+    "Found on house roofs, usually in rows, facing the sun.",
+    "The patent shows a cross section of a single silicon cell with metal contacts on the back."
+  ],
+  "fun_fact": "Vanguard 1, launched in 1958 as the first solar-powered satellite, is still in orbit, the oldest human-made satellite up there.",
+  "fun_fact_source": "https://www.smithsonianmag.com/smart-news/worlds-first-solar-powered-satellite-still-there-after-59-years-180962510/"
+}
