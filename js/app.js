@@ -115,11 +115,11 @@ function drawEnergy(svg) {
   const y0 = r.y + r.h / 2 - (lines.length - 1) * 8 + 4;
   return lines.map((l, q) => '<text x="' + x + '" y="' + (y0 + q * 16) + '" text-anchor="' + anc + '" font-size="' + (q ? 12.5 : 14) + '" font-weight="' + (q ? 400 : 600) + '" fill="var(--' + (q ? 'mute' : 'ink') + ')">' + esc(l) + '</text>').join('');
  };
- const wrap = (t, n) => { const w = t.split(' '), r = ['']; for (const x of w) { const c = r[r.length - 1]; if (c && (c + ' ' + x).length > n) r.push(x); else r[r.length - 1] = c ? c + ' ' + x : x; } return r.slice(0, 2); };
- ins.forEach((b, q) => { o += node(x0, li[q], b[0]) + lab(x0 - 10, li[q], [b[0], fmtW(b[1])].concat(b[2] && !nar ? wrap(b[2], Math.floor((L - 16) / 6.4)) : []), 'end'); });
+ // labels show only the energy form and size; descriptions would give the machine away
+ ins.forEach((b, q) => { o += node(x0, li[q], b[0]) + lab(x0 - 10, li[q], [b[0], fmtW(b[1])], 'end'); });
  outs.forEach((b, q) => {
   const tag = b[2] ? 'useful' : 'wasted';
-  o += node(x1, lo[q], b[0], !b[2]) + lab(x1 + nw + 10, lo[q], nar ? [b[0], tag + ' · ' + fmtW(b[1])] : [b[0] + ' · ' + tag, fmtW(b[1])].concat(b[3] ? wrap(b[3], Math.floor((R - 26) / 6.4)) : []), 'start');
+  o += node(x1, lo[q], b[0], !b[2]) + lab(x1 + nw + 10, lo[q], nar ? [b[0], tag + ' · ' + fmtW(b[1])] : [b[0] + ' · ' + tag, fmtW(b[1])], 'start');
  });
  svg.innerHTML = defs + '</defs>' + o;
 }
@@ -178,7 +178,7 @@ function clueHTML(i) {
  const z = Z(), a = ANS();
  if (i === 0) {
   const used = new Set([...z.energy.ins, ...z.energy.outs].map(b => b[0]));
-  return '<p class="cap">Energy in on the left, out on the right, in watts. Band widths are to scale; striped outputs are wasted. Shown: ' + esc(z.energy.mode.charAt(0).toLowerCase() + z.energy.mode.slice(1)) + '.</p>' +
+  return '<p class="cap">Energy in on the left, out on the right, in watts. Band widths are to scale; striped outputs are wasted. Shown while running.</p>' +
    '<div class="fig"><svg id="cv" role="img" aria-label="Energy flow: ' + esc(z.energy.ins.map(b => b[0] + ' ' + fmtW(b[1])).join(', ') + ' in; ' + z.energy.outs.map(b => b[0] + ' ' + fmtW(b[1]) + (b[2] ? ' useful' : ' wasted')).join(', ') + ' out') + '"></svg></div>' +
    chips('Every energy form a machine can take in or give out. Solid boxes appear in this one.', FORMS.map(([k, c, l]) => [l, used.has(k), 'e-' + c]));
  }
