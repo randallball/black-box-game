@@ -98,7 +98,7 @@ window.MACHINES = [
  ['Traffic light',50,1868,['traffic signal','stoplight']],
  ['Transformer',1000,1885,[]],
  ['Transistor radio',1,1954,['pocket radio']],
- ['Typewriter',38,1868,['electric typewriter']],
+ ['Typewriter',30,1868,['manual typewriter','electric typewriter']],
  ['Ultrasound machine',300,1956,['ultrasound','sonogram']],
  ['Vacuum cleaner',15,1901,['vacuum','hoover']],
  ['VCR',10,1956,['vhs','video recorder','videocassette recorder']],
