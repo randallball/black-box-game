@@ -1,28 +1,50 @@
-<svg class="patent" viewBox="0 0 340 370" role="img" aria-label="Patent-style side view: a tub raised on four legs with a pair of rollers in a frame on top. A dashed drum with blades sits inside the tub. Below, a small motor on a cross brace drives a large wheel by a belt, and a second belt runs up to a pulley on the tub. A slanted rod rises beside one leg." xmlns="http://www.w3.org/2000/svg">
-<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
-<path d="M76 176 V344 M244 176 V344 M76 304 H244 M90 176 V344 M230 176 V344" />
-<rect x="56" y="92" width="208" height="86" rx="12"/>
-<circle cx="160" cy="135" r="36" stroke-dasharray="5 4"/>
-<path d="M160 99 V113 M196 135 H182 M160 171 V157 M124 135 H138" stroke-dasharray="3 3"/>
-<path d="M136 92 V34 M184 92 V34 M136 34 H184"/>
-<circle cx="160" cy="52" r="12"/><circle cx="160" cy="76" r="12"/>
-<path d="M184 52 H204 V70 H212"/>
-<rect x="104" y="280" width="50" height="24"/><circle cx="160" cy="292" r="5"/>
-<circle cx="232" cy="244" r="22"/><circle cx="232" cy="244" r="6"/>
-<path d="M160 287 L232 222 M160 297 L232 266"/>
-<circle cx="232" cy="160" r="14"/>
-<path d="M226 244 L218 160 M238 244 L246 160"/>
-<path d="M290 344 L262 190"/><circle cx="262" cy="186" r="5"/>
-<path d="M30 344 H310"/>
+<svg class="patent" viewBox="110 0 450 620" role="img" aria-label="Patent-style end view of a machine on a stand: two splayed riveted legs joined by a brace near the floor, a wide stepped housing behind the top, a large four-spoked wheel at the top with a large toothed gear ring overlapping below it, a small round motor at the lower right driving a big spoked pulley at the lower left by a belt, a second belt from that pulley up to the top wheel, and a long slanted rod ending in a ball-knob handle outside the right leg." xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M150 95 H500 V225 H470 V250 M150 95 V225 H180 V250"/>
+<path d="M185 170 L140 600 M225 170 L196 560 M450 170 L476 560 M490 170 L522 600"/>
+<circle cx="196" cy="275" r="3.5" stroke-width="1.4"/>
+<circle cx="189" cy="351" r="3.5" stroke-width="1.4"/>
+<circle cx="182" cy="427" r="3.5" stroke-width="1.4"/>
+<circle cx="175" cy="503" r="3.5" stroke-width="1.4"/>
+<circle cx="478" cy="275" r="3.5" stroke-width="1.4"/>
+<circle cx="484" cy="351" r="3.5" stroke-width="1.4"/>
+<circle cx="490" cy="427" r="3.5" stroke-width="1.4"/>
+<circle cx="496" cy="503" r="3.5" stroke-width="1.4"/>
+<path d="M140 520 H525 M138 545 H527"/>
+<circle cx="165" cy="532" r="3.5" stroke-width="1.4"/>
+<circle cx="500" cy="532" r="3.5" stroke-width="1.4"/>
+<circle cx="340" cy="268" r="90"/>
+<polygon points="440.0,268.0 432.9,272.6 439.5,277.8 432.0,281.6 438.1,287.5 430.2,290.6 435.7,297.0 427.6,299.3 432.4,306.3 424.1,307.8 428.2,315.1 419.8,315.8 423.1,323.6 414.7,323.4 417.3,331.4 408.9,330.5 410.7,338.7 402.5,336.9 403.4,345.3 395.4,342.7 395.6,351.1 387.8,347.8 387.1,356.2 379.8,352.1 378.3,360.4 371.3,355.6 369.0,363.7 362.6,358.2 359.5,366.1 353.6,360.0 349.8,367.5 344.6,360.9 340.0,368.0 335.4,360.9 330.2,367.5 326.4,360.0 320.5,366.1 317.4,358.2 311.0,363.7 308.7,355.6 301.7,360.4 300.2,352.1 292.9,356.2 292.2,347.8 284.4,351.1 284.6,342.7 276.6,345.3 277.5,336.9 269.3,338.7 271.1,330.5 262.7,331.4 265.3,323.4 256.9,323.6 260.2,315.8 251.8,315.1 255.9,307.8 247.6,306.3 252.4,299.3 244.3,297.0 249.8,290.6 241.9,287.5 248.0,281.6 240.5,277.8 247.1,272.6 240.0,268.0 247.1,263.4 240.5,258.2 248.0,254.4 241.9,248.5 249.8,245.4 244.3,239.0 252.4,236.7 247.6,229.7 255.9,228.2 251.8,220.9 260.2,220.2 256.9,212.4 265.3,212.6 262.7,204.6 271.1,205.5 269.3,197.3 277.5,199.1 276.6,190.7 284.6,193.3 284.4,184.9 292.2,188.2 292.9,179.8 300.2,183.9 301.7,175.6 308.7,180.4 311.0,172.3 317.4,177.8 320.5,169.9 326.4,176.0 330.2,168.5 335.4,175.1 340.0,168.0 344.6,175.1 349.8,168.5 353.6,176.0 359.5,169.9 362.6,177.8 369.0,172.3 371.3,180.4 378.3,175.6 379.8,183.9 387.1,179.8 387.8,188.2 395.6,184.9 395.4,193.3 403.4,190.7 402.5,199.1 410.7,197.3 408.9,205.5 417.3,204.6 414.7,212.6 423.1,212.4 419.8,220.2 428.2,220.9 424.1,228.2 432.4,229.7 427.6,236.7 435.7,239.0 430.2,245.4 438.1,248.5 432.0,254.4 439.5,258.2 432.9,263.4" stroke-width="1.2"/>
+<path d="M340 178 V358" stroke-width="1.6"/><circle cx="332" cy="282" r="9"/>
+<circle cx="330" cy="135" r="120"/><circle cx="330" cy="135" r="113" stroke-width="1.4"/>
+<path d="M217 135 H443 M330 22 V248"/>
+<circle cx="330" cy="135" r="14"/><circle cx="330" cy="135" r="5"/>
+<rect x="292" y="110" width="20" height="22" stroke-width="1.4"/><rect x="348" y="110" width="20" height="22" stroke-width="1.4"/>
+<circle cx="180" cy="440" r="55"/><circle cx="180" cy="440" r="48" stroke-width="1.4"/>
+<path d="M192.7 452.7 L213.9 473.9" stroke-width="1.6"/>
+<path d="M167.3 452.7 L146.1 473.9" stroke-width="1.6"/>
+<path d="M167.3 427.3 L146.1 406.1" stroke-width="1.6"/>
+<path d="M192.7 427.3 L213.9 406.1" stroke-width="1.6"/>
+<circle cx="180" cy="440" r="16"/><circle cx="180" cy="440" r="6"/>
+<circle cx="420" cy="472" r="36"/><circle cx="420" cy="472" r="26" stroke-width="1.2"/><circle cx="420" cy="472" r="16" stroke-width="1.2"/><circle cx="420" cy="472" r="6"/>
+<path d="M392 500 V518 H448 V500 M386 518 H454" stroke-width="1.8"/>
+<path d="M420 508 L184 495 M402 440 L208 392"/>
+<path d="M164 438 L212 150 M194 446 L300 252"/>
+<path d="M186 446 L470 345"/>
+<path d="M458 349.0 l3 -10 M463 347.2 l3 -10 M468 345.4 l3 -10 M473 343.6 l3 -10 M478 341.8 l3 -10 M483 340.0 l3 -10 " stroke-width="1.4"/>
+<path d="M488 338 L520 327"/><ellipse cx="530" cy="323" rx="12" ry="9" transform="rotate(-20 530 323)"/>
+<path d="M60 600 H600" stroke-width="1.4"/>
 </g>
-<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
-<text x="52" y="270">16</text><line x1="62" y1="266" x2="76" y2="262" stroke="currentColor"/>
-<text x="96" y="140">17</text><line x1="110" y1="136" x2="125" y2="136" stroke="currentColor"/>
-<text x="112" y="326">50</text>
-<text x="176" y="250">51</text>
-<text x="270" y="250">52</text><line x1="268" y1="246" x2="254" y2="246" stroke="currentColor"/>
-<text x="270" y="166">56</text><line x1="268" y1="162" x2="248" y2="170" stroke="currentColor"/>
-<text x="298" y="300">60</text><line x1="296" y1="296" x2="282" y2="296" stroke="currentColor"/>
-<text x="24" y="40" font-size="15" font-weight="600">FIG. 1</text>
+<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="19" fill="currentColor">
+<text x="150" y="60">30</text><line x1="170" y1="62" x2="228" y2="82" stroke="currentColor" stroke-width="1.2"/>
+<text x="520" y="220">91</text><line x1="518" y1="216" x2="438" y2="250" stroke="currentColor" stroke-width="1.2"/>
+<text x="520" y="120">15</text><line x1="518" y1="118" x2="500" y2="118" stroke="currentColor" stroke-width="1.2"/>
+<text x="535" y="470">16</text><line x1="533" y1="466" x2="500" y2="470" stroke="currentColor" stroke-width="1.2"/>
+<text x="120" y="380">52</text><line x1="140" y1="382" x2="150" y2="400" stroke="currentColor" stroke-width="1.2"/>
+<text x="470" y="430">50</text><line x1="470" y1="434" x2="450" y2="448" stroke="currentColor" stroke-width="1.2"/>
+<text x="300" y="530">51</text><line x1="310" y1="514" x2="300" y2="502" stroke="currentColor" stroke-width="1.2"/>
+<text x="226" y="330">56</text><line x1="246" y1="318" x2="270" y2="290" stroke="currentColor" stroke-width="1.2"/>
+<text x="300" y="390">60</text><line x1="310" y1="376" x2="320" y2="398" stroke="currentColor" stroke-width="1.2"/>
+<text x="125" y="34" font-size="21" font-weight="600">FIG. 1</text>
 </g>
 </svg>

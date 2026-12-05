@@ -2,8 +2,8 @@
   "name": "Elevator",
   "unit": "Gearless electric traction passenger elevator, 3,500 lb capacity, 350 ft/min, in a 10-story office building (typical current US unit)",
   "first_built": {
-    "year": 1880,
-    "what": "Werner von Siemens's electric elevator, shown at the Mannheim exhibition",
+    "year": 1857,
+    "what": "Otis's steam-powered passenger elevator in the E. V. Haughwout Building, New York, the first passenger elevator with a safety brake",
     "source": "https://en.wikipedia.org/wiki/Elevator"
   },
   "setting": "Office",
@@ -26,28 +26,22 @@
       },
       {
         "form": "Heat",
-        "watts": 4250,
+        "watts": 4300,
         "useful": false,
-        "label": "motor and friction losses"
-      },
-      {
-        "form": "Sound",
-        "watts": 50,
-        "useful": false,
-        "label": "noise"
+        "label": "motor, drive and friction losses"
       }
     ],
     "sources": [
       "https://www.kone.com/en/Images/KONE_MonoSpace_700_EPD_2205_tcm17-115859.pdf",
       "https://www.iso.org/standard/60951.html"
     ],
-    "notes": "Physics estimate. Counterweight balances the empty car plus 45% of rated load, so a full car (1,588 kg) leaves 55% = 873 kg unbalanced. Lifting 873 kg at 1.78 m/s (350 ft/min) takes 873 x 9.81 x 1.78 = 15.2 kW. Overall efficiency of a permanent-magnet gearless machine, drive and hoistway about 78% (estimate), so 19.5 kW in.",
+    "notes": "Physics estimate. Counterweight balances the empty car plus 45% of rated load, so a full car (1,588 kg) leaves 55% = 873 kg unbalanced. Lifting 873 kg at 1.78 m/s (350 ft/min) takes 873 x 9.81 x 1.78 = 15.2 kW. Overall efficiency of a permanent-magnet gearless machine, drive and hoistway about 78% (estimate), so 19.5 kW in. Machine noise (about 70-80 dB near the machine) is well under 0.01 W of sound, so no sound band is shown. An independent blind check using VA design criteria (gearless 90% mechanical efficiency, counterweight at car plus 40% of load) got 20.5 kW in and 81% efficiency, close to this.",
     "estimate": true
   },
   "day": {
     "scenario": "A weekday in a 10-story office building: morning rush up, steady midday trips, a lunch peak, an evening rush down, then standby overnight",
     "measure": "Power from the wall",
-    "base_watts": 250,
+    "base_watts": 150,
     "segments": [],
     "cycles": [
       {
@@ -56,7 +50,8 @@
         "on_min": 1,
         "off_min": 5,
         "on_watts": 8000,
-        "off_watts": 600
+        "off_watts": 300,
+        "pulse_seconds": 20
       },
       {
         "start": "08:00",
@@ -64,7 +59,8 @@
         "on_min": 1,
         "off_min": 1,
         "on_watts": 19500,
-        "off_watts": 600
+        "off_watts": 300,
+        "pulse_seconds": 20
       },
       {
         "start": "09:30",
@@ -72,7 +68,8 @@
         "on_min": 1,
         "off_min": 4,
         "on_watts": 7000,
-        "off_watts": 600
+        "off_watts": 300,
+        "pulse_seconds": 20
       },
       {
         "start": "11:45",
@@ -80,7 +77,8 @@
         "on_min": 1,
         "off_min": 2,
         "on_watts": 10000,
-        "off_watts": 600
+        "off_watts": 300,
+        "pulse_seconds": 20
       },
       {
         "start": "13:30",
@@ -88,7 +86,8 @@
         "on_min": 1,
         "off_min": 4,
         "on_watts": 7000,
-        "off_watts": 600
+        "off_watts": 300,
+        "pulse_seconds": 20
       },
       {
         "start": "16:45",
@@ -96,7 +95,8 @@
         "on_min": 1,
         "off_min": 2,
         "on_watts": 4000,
-        "off_watts": 600
+        "off_watts": 300,
+        "pulse_seconds": 20
       },
       {
         "start": "18:30",
@@ -104,14 +104,15 @@
         "on_min": 1,
         "off_min": 15,
         "on_watts": 5000,
-        "off_watts": 400
+        "off_watts": 200,
+        "pulse_seconds": 20
       }
     ],
     "produces": false,
     "sources": [
       "https://www.iso.org/standard/60951.html"
     ],
-    "notes": "Estimate. ISO 25745-2 splits elevator energy into running and standby; the pattern here follows the usual office traffic peaks. Standby 250 W overnight (controller, door operator, cab lights off) and 600 W idle by day with cab lights and fan on. Morning up-peak trips carry full cars up at about 19.5 kW; evening down-peak trips draw little because full cars descend with gravity helping.",
+    "notes": "Estimate. ISO 25745-2 splits elevator energy into running and standby; the pattern here follows the usual office traffic peaks. Standby 150 W overnight (controller, door operator, cab lights off) and 300 W idle by day with cab lights and fan on. Morning up-peak trips carry full cars up at about 19.5 kW; evening down-peak trips draw little because full cars descend with gravity helping. Idle and standby lowered 2026-12-04 so the year total (about 6,000 kWh) sits near a scaled KONE environmental declaration (about 5,000 kWh). Each trip lasts about 20 seconds (pulse_seconds); it is drawn one minute wide so it shows, and hover gives its real length.",
     "estimate": true
   },
   "peak_watts": 19500,
@@ -119,34 +120,30 @@
     "split": [
       [
         "Steel",
-        52
+        64
       ],
       [
         "Iron",
-        20
+        8
+      ],
+      [
+        "Concrete",
+        23
       ],
       [
         "Plastic",
-        3
-      ],
-      [
-        "Copper",
-        1
-      ],
-      [
-        "Rubber",
         1
       ],
       [
         "Other",
-        23
+        4
       ]
     ],
-    "total_weight": "about 7,000 kg (15,300 lb) for a comparable 1,600 kg-rated machine-room-less unit",
+    "total_weight": "about 6,950 kg (15,300 lb) for a comparable 1,600 kg-rated machine-room-less unit; a 10-story hoistway adds rails and ropes",
     "sources": [
-      "https://www.kone.com/en/Images/KONE_MonoSpace_700_EPD_2205_tcm17-115859.pdf"
+      "https://www.kone.nl/Images/KONE_MonoSpace_700_EPD_22012714_tcm30-94408.pdf"
     ],
-    "notes": "KONE MonoSpace 700 EPD (2019), as quoted in search excerpts: total mass 6,953 kg; ferrous metals (zinc-coated, stainless and cold-rolled steel plus cast iron) 72.11%; aluminum and copper 1.10%. The steel/iron split, the plastic and rubber shares, and the Other remainder (inorganic counterweight filler, electronics, cab finishes) are my estimates; I did not open the PDF.",
+    "notes": "KONE MonoSpace 700 EPD (2019), read directly: 1,600 kg rated load, 1.0 m/s, 5 stops, 12 m travel; total mass 6,953 kg; ferrous metals (zinc-coated, stainless and cold-rolled steel, cast iron) 72.11%; inorganic materials (concrete, glass) 24.62%, mostly the concrete counterweight filler ('a counterweight made of concrete'); non-ferrous metals (aluminium, copper) 1.10%; plastics and rubbers 1.00%; electronics 0.76%; plywood 0.29%; other 0.13%. Estimates: the steel/cast iron split (the cast-iron hoisting machine and sheaves about 8%), concrete taken as 23 of the 24.6 inorganic points. Other = non-ferrous metals, glass, electronics, plywood and glue. The EPD unit is shorter and slower than this 10-story unit, which would carry more rail and rope steel.",
     "estimate": true,
     "weight_lb": 15300
   },
@@ -175,7 +172,7 @@
   "clue_notes": [
     "Electricity in and lifting (potential energy) out, with most of the input becoming useful lift.",
     "Short, sharp bursts of power all day, packed tight in the morning and at lunch, with a low standby draw all night.",
-    "Mostly steel and iron, much of it in rails, ropes and a heavy counterweight.",
+    "Mostly steel and iron in rails, ropes, car and frame, plus about a quarter concrete: the filler of a heavy counterweight.",
     "About two hundred thousand dollars installed.",
     "Found in office and other commercial buildings.",
     "A drawing of a platform hung between two toothed uprights, with ropes, a drum and a counterweight."

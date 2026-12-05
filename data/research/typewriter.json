@@ -2,8 +2,8 @@
   "name": "Typewriter",
   "unit": "Underwood No. 5 manual typewriter (1900-1931)",
   "first_built": {
-    "year": 1874,
-    "what": "Sholes and Glidden Type-Writer, sold by E. Remington and Sons",
+    "year": 1868,
+    "what": "Sholes, Glidden and Soule's working typewriter, patented in 1868; its descendant, the Sholes and Glidden of 1874, was the first to sell in large numbers",
     "source": "https://en.wikipedia.org/wiki/Sholes_and_Glidden_typewriter"
   },
   "setting": "Office",
@@ -139,7 +139,7 @@
     "inventor": "Herman L. Wagner and Franz X. Wagner",
     "title": "Type-writing machine",
     "figure": "Fig. 1",
-    "drawing_description": "A plan view, looking straight down on the whole machine. (On the patent sheet the figure is turned sideways; rotate it so the label Fig. 1 reads normally.) The outline is a wide rectangle, about one and a half times as wide as it is deep. Across the top (rear) runs a long horizontal cylinder, the platen (20), drawn as a long rectangle filled with fine horizontal lines, with a large ribbed hand-wheel (G) at each end and a coiled spring and toothed collars on its shaft at the upper left and upper right. Just below the platen, two fans of closely spaced thin bars sweep in from left and right and meet at the center: these are the typebars lying at rest on a curved plate (18) that holds their pivots, so their tips all point at one printing spot. At that center spot sits a small forked ribbon guide (48). Two round ribbon spools (B and B') sit at the left and right edges below the platen, drawn as short ribbed cylinders, and a thin ribbon (47) runs from each spool in a straight diagonal line to the guide at the center, forming a shallow V. Below that, a long horizontal carriage bar crosses the width, with a toothed feed rack (113) drawn as a row of saw teeth along it. At the lower left a curved lever with a crank-shaped handle (151) swings out past the frame; it is the lever the operator pushes to turn the platen and return the carriage. Along the bottom (front) edge, thin vertical key stems drop down to small round key buttons, two of them drawn as circles (2 and 5). Label for the illustrator: 20 platen, G hand-wheel, 18 curved typebar plate with the fan of typebars, 47 ribbon between spools B and B', 48 ribbon guide at the printing point, 151 carriage lever.",
+    "drawing_description": "A plan view, looking down on the whole machine. On the sheet the figure is turned sideways; rotate it a quarter turn clockwise so the label Fig. 1 reads normally. Across the top (rear) runs the carriage: a long frame with a toothed rack and a long coil spring along its upper edge. Inside it lies the platen (20), a long roller drawn with fine lengthwise lines, with a large knurled hand-wheel (G, G') on its shaft at each side of the frame. Just below the platen, a horizontal strip (18) of many short, closely spaced parallel bars: the typebars at rest, seen end-on. At the center of the strip is the ribbon guide (48). Two ribbed ribbon spools (B' at left, B at right) sit lower at the left and right edges, and the ribbon (47) runs from each spool up to the guide, forming an inverted V. Below that, two long horizontal bars cross the width; the lower one (19, on rail 100) carries a saw-toothed feed rack (113) along its left half. At the lower left a curved lever (151) with an S-shaped crank handle swings out past the frame. Along the bottom a cross rod (109) carries a few long thin key levers (1, 2, 3, 4) that run down off the page; two round key buttons (2 and 5) hang at the lower right. Label 20 platen, G hand-wheel, 18 typebars, 47 ribbon, 48 ribbon guide, 113 feed rack, 151 lever.",
     "url": "https://patents.google.com/patent/US559345A/en"
   },
   "how_it_works": "Each key is a lever. Pressing it swings a steel typebar up from a half-circle of bars so its raised letter hits an inked cloth ribbon against the front of a rubber roller holding the paper, and the operator can see the line as it is written. As the key comes back up, a spring-driven escapement lets the paper carriage step one space to the left. At the end of each line the operator pushes a lever that turns the roller down a line and slides the carriage back, winding its spring again.",
@@ -149,8 +149,8 @@
     "Mostly cast iron and steel with a little rubber and glass points to a heavy, all-metal machine built before plastics.",
     "A few thousand of today's dollars for a desk tool says it was costly equipment that businesses bought for staff.",
     "A desk in a busy office narrows it to office equipment used by hand all day.",
-    "The patent drawing shows a row of key buttons, a fan of thin bars meeting at one point in front of a long roller, and a ribbon running between two spools, which is a typewriter seen from above."
+    "The patent drawing, seen from above, shows a long roller with a hand wheel at each end, a row of thin bars resting just in front of it, a ribbon running in a V from two spools to the printing point, a toothed rack, a crank-handled lever and a few key levers, which is a typewriter seen from above."
   ],
-  "fun_fact": "For the 1915 Panama-Pacific Exposition in San Francisco, Underwood built a working No. 5 twelve times larger in every direction: 1,728 times the volume, weighing 14 tons.",
-  "fun_fact_source": "https://www.historyofinformation.com/detail.php?id=5417"
+  "fun_fact": "For the 1915 Panama-Pacific Exposition in San Francisco, Underwood built a scaled-up working copy of the No. 5 that weighed 28,000 pounds.",
+  "fun_fact_source": "https://jimsteinhart.com/v/USCAF/CAFNW341.HTM"
 }

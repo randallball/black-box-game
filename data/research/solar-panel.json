@@ -481,7 +481,7 @@
       "https://www.greentechrenewables.com/product/qcells-400w-132-half-cell-blkblk-solar-panel-qpeak-duo-blk-ml-g10-400"
     ],
     "notes": "Typical crystalline silicon module breakdown: about 75% glass, 12% polymers (EVA encapsulant, backsheet, junction box), 9% aluminum frame, 3% silicon, 1% copper. Plastic set to 11 to leave 1% Other for silver paste, tin and lead solder. Industry averages, not a Qcells bill of materials.",
-    "estimate": false,
+    "estimate": true,
     "weight_lb": 48.5
   },
   "price": {

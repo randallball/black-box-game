@@ -49,7 +49,7 @@
       "https://www.fzt.haw-hamburg.de/pers/Scholz/links/Data_for_some_Civil_Gas_Turbine_Engines.html",
       "https://www.grc.nasa.gov/www/K-12/airplane/sfc.html"
     ],
-    "notes": "Cruise at about Mach 0.73 and 33,000 ft, about 3,500 lbf thrust per engine. Fuel flow from TSFC 0.80 lb/(lbf h) (sister JT8D-15A lists 0.779 at cruise) at 43 MJ/kg gives 15.25 MW. Useful power = thrust x airspeed (about 220 m/s) = 3.43 MW, 22.5%. Waste split assumes thermal efficiency about 0.39. Independent blind check, 2026-12-04; replaced a takeoff-power case.",
+    "notes": "Cruise at about Mach 0.73 and 33,000 ft, about 3,500 lbf thrust per engine. Fuel flow from TSFC 0.80 lb/(lbf h) (sister JT8D-15A lists 0.779 at cruise) at 43.2 MJ/kg (0.353 kg/s) gives 15.25 MW. Useful power = thrust x airspeed (about 220 m/s) = 3.43 MW, 22.5%. Waste split assumes thermal efficiency about 0.39. Independent blind check, 2026-12-04; replaced a takeoff-power case.",
     "estimate": true
   },
   "day": {
@@ -78,7 +78,7 @@
       {
         "start": "07:03",
         "end": "07:28",
-        "watts": 16800000,
+        "watts": 15250000,
         "label": "leg 1: cruise"
       },
       {
@@ -120,7 +120,7 @@
       {
         "start": "09:11",
         "end": "09:36",
-        "watts": 16800000,
+        "watts": 15250000,
         "label": "leg 2: cruise"
       },
       {
@@ -162,7 +162,7 @@
       {
         "start": "11:19",
         "end": "11:44",
-        "watts": 16800000,
+        "watts": 15250000,
         "label": "leg 3: cruise"
       },
       {
@@ -204,7 +204,7 @@
       {
         "start": "13:27",
         "end": "13:52",
-        "watts": 16800000,
+        "watts": 15250000,
         "label": "leg 4: cruise"
       },
       {
@@ -246,7 +246,7 @@
       {
         "start": "15:35",
         "end": "16:00",
-        "watts": 16800000,
+        "watts": 15250000,
         "label": "leg 5: cruise"
       },
       {
@@ -288,7 +288,7 @@
       {
         "start": "17:43",
         "end": "18:08",
-        "watts": 16800000,
+        "watts": 15250000,
         "label": "leg 6: cruise"
       },
       {
@@ -316,7 +316,7 @@
       "https://www.fzt.haw-hamburg.de/pers/Scholz/links/Data_for_some_Civil_Gas_Turbine_Engines.html",
       "https://www.pprune.org/tech-log/226066-fuel-burn-jt8d-9-powered-732-a.html"
     ],
-    "notes": "Per-engine fuel flows: ground idle 0.126 kg/s (estimate), takeoff 1.078 kg/s, climb average 0.65 kg/s (estimate), cruise 0.389 kg/s (1,400 kg/hr; pilots on PPRuNe report 2,550-3,200 kg/hr for both engines of a JT8D 737-200 in cruise; the Scholz table gives cruise TSFC 0.779 for the JT8D-15A), descent 0.15 kg/s and approach 0.347 kg/s (estimates). All at 43.2 MJ/kg. Each 88-minute block burns about 1,850 kg per engine, 3,700 kg per airplane. Engines are off at the gate; the auxiliary power unit handles power there.",
+    "notes": "Per-engine fuel flows: ground idle 0.126 kg/s (estimate), takeoff 1.078 kg/s, climb average 0.65 kg/s (estimate), cruise 0.353 kg/s (1,270 kg/hr, the same figure as the energy flow: 3,500 lbf at TSFC 0.80; a pilot on PPRuNe estimates about 2,550 kg/hr for both engines of a JT8D 737-200 in cruise, and the Scholz table gives cruise TSFC 0.779 for the sister JT8D-15A), descent 0.15 kg/s and approach 0.347 kg/s (estimates). All at 43.2 MJ/kg. Each 88-minute block burns about 1,800 kg per engine, 3,600 kg per airplane. Engines are off at the gate; the auxiliary power unit handles power there.",
     "estimate": true
   },
   "peak_watts": 46570000,
@@ -365,7 +365,7 @@
     "drawing_description": "Perspective view of a complete early jet engine with parts cut away, seen from the front left and slightly above. At the front is a large round centrifugal compressor casing 2, like a wide flat drum, with an open air intake eye on its face (2A) and a matching eye on the back (2B); the cutaway shows the impeller 1 with straight radial vanes 1A. Around the rim of the drum, short curved air trunks 3 sweep backward like the arms of a starfish, each feeding one of about ten long cylindrical combustion chambers 5 that ring the engine, parallel to its axis, each with a domed rear end 6 and small cross-tubes 5A linking neighbours. The chambers converge at the rear onto a ring of turbine nozzle blades 8 and a single turbine wheel 12, shown partly cut away with short blades around its rim. Behind the turbine, a cone-shaped exhaust passage with a central pointed fairing leads into a straight jet pipe that ends in an open nozzle at the right. Callouts: 1 impeller, 2 compressor casing, 3 air trunks, 5 combustion chambers, 12 turbine wheel, jet pipe at the rear. Numerals come from garbled OCR of the specification; check the count of chambers against the drawing sheet.",
     "url": "https://patents.google.com/patent/US2404334A/en"
   },
-  "how_it_works": "A large fan and a series of compressor blades at the front squeeze incoming air. Fuel is sprayed into the squeezed air and burned, and the hot gas spins turbines that drive the fan and compressors. The gas then rushes out the back, and some of the fan's air bypasses the core and leaves alongside it. Throwing that mass of air backward at high speed pushes the engine, and the airplane, forward.",
+  "how_it_works": "A fan and a series of compressor blades at the front squeeze incoming air. Fuel is sprayed into the squeezed air and burned, and the hot gas spins turbines that drive the fan and compressors. The gas then rushes out the back, and some of the fan's air bypasses the core and leaves alongside it. Throwing that mass of air backward at high speed pushes the engine, and the airplane, forward.",
   "clue_notes": [
     "About fifteen megawatts of fuel go in at cruise, and the largest waste is hot, fast exhaust, a sign of something that pushes by throwing gas backward.",
     "Six short bursts of very high power, each followed by a long taper and a gap of zero, like a machine that runs only on trips with stops in between.",
@@ -374,6 +374,6 @@
     "It is part of a vehicle that carries passengers between cities.",
     "A cutaway drawing of a compressor, a ring of combustion chambers, a turbine and a jet pipe."
   ],
-  "fun_fact": "By 1997 the JT8D family had run 500 million hours in airline service, the first commercial engine to reach that total, and it powered about 60% of all flights on the existing jet fleet.",
+  "fun_fact": "By 1997 the JT8D family had run 500 million hours in airline service, the first commercial engine to reach that total.",
   "fun_fact_source": "https://www.flightglobal.com/jt8d-runs-up-remarkable-longevity-record/2790.article"
 }

@@ -26,7 +26,7 @@
       },
       {
         "form": "Heat",
-        "watts": 558,
+        "watts": 561,
         "useful": false,
         "label": "electronics losses"
       },
@@ -38,8 +38,8 @@
       },
       {
         "form": "Light",
-        "watts": 7,
-        "useful": true,
+        "watts": 4,
+        "useful": false,
         "label": "a small lamp"
       }
     ],
@@ -48,7 +48,7 @@
       "https://shop.panasonic.com/products/1-2-cu-ft-inverter-microwave-1200w-nn-sn686sr",
       "https://www.govinfo.gov/content/pkg/FR-2010-07-22/html/2010-17773.htm"
     ],
-    "notes": "Input 1,480 W and rated output 1,200 W are Panasonic specs (81% on paper). The 1,200 W rating comes from the IEC water-heating test, which is generous; a DOE-style test on smaller loads gives about 40% oven efficiency. The split of the remaining 280 W between heat, fan and lamp is an estimate. Useful output set to 60% of input, from DOE tests of 53 ovens with a water load (55 to 62%, Federal Register 2010-07-22), rather than the 1,200 W cooking-power label. Independent blind check, 2026-12-04.",
+    "notes": "Input 1,480 W is Panasonic's power-consumption spec. Its 1,200 W cooking-power rating comes from the IEC water-heating test, which favors the oven, so useful output uses DOE measurements instead: 53 ovens tested with a water load gave 55 to 62% cooking efficiency (Federal Register 2010-07-22); 60% of 1,480 W = 890 W. The microwaves are shown as Light, the game's category for radio waves and microwaves; they become heat inside the food. The rest is an estimate: fan and turntable about 25 W, lamp light about 4 W (counted as waste), and about 560 W of heat from the magnetron and inverter, blown out the vents. Checked against an independent blind estimate (data/verify), which gives the same split.",
     "estimate": true
   },
   "day": {
@@ -91,9 +91,10 @@
     "produces": false,
     "sources": [
       "https://www.govinfo.gov/content/pkg/FR-2023-06-20/html/2023-12958.htm",
-      "https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-sn686sazh/"
+      "https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-sn686sazh/",
+      "https://www.energy.gov/eere/buildings/articles/mwo-ecs-rfi-faq"
     ],
-    "notes": "Uses and times are an estimate of a typical household; about 20 minutes of cooking a day. Standby of 1 W (clock display) matches the federal standby limit for microwave ovens. An inverter oven runs defrost at reduced continuous power; 500 W is an estimate."
+    "notes": "Uses and times are an estimate of a typical household; about 20 minutes of cooking a day. Integrated, the trace gives about 0.46 kWh of cooking a day plus 1 W standby, about 178 kWh a year, close to DOE's average of 166 kWh a year per microwave. Standby of 1 W (clock display) is the federal limit for ovens built before June 2026 (0.6 W after). An inverter oven runs defrost at reduced continuous power; 500 W is an estimate."
   },
   "peak_watts": 1480,
   "materials": {
@@ -123,7 +124,7 @@
         10
       ]
     ],
-    "total_weight": "25.5 lb (11.6 kg)",
+    "total_weight": "25.5 lb (11.5 kg)",
     "sources": [
       "https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-sn686sazh/",
       "https://designlife-cycle.com/microwave-oven",
@@ -161,6 +162,6 @@
     "It sits on a kitchen counter and gets used for minutes a day.",
     "The patent shows two magnetrons feeding a waveguide aimed at food on a conveyor belt."
   ],
-  "fun_fact": "The first Radarange stood over five feet tall, weighed about 750 pounds and cost about $5,000.",
+  "fun_fact": "The first Radarange ovens stood nearly six feet tall, weighed more than 750 pounds and cost about $5,000.",
   "fun_fact_source": "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave"
 }

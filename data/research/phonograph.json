@@ -13,35 +13,36 @@
     "ins": [
       {
         "form": "Electricity",
-        "watts": 40,
+        "watts": 20,
         "label": "wall outlet"
       }
     ],
     "outs": [
       {
         "form": "Sound",
-        "watts": 0.02,
+        "watts": 0.01,
         "useful": true,
         "label": "music"
       },
       {
         "form": "Motion",
         "watts": 0.5,
-        "useful": true,
+        "useful": false,
         "label": "a spinning part"
       },
       {
         "form": "Heat",
-        "watts": 39.48,
+        "watts": 19.49,
         "useful": false,
         "label": "internal losses"
       }
     ],
     "sources": [
-      "https://radiomuseum.org/r/klh_stereo_phonograph_model_eleven_11.html",
-      "https://radiomuseum.org/r/klh_eleven.html"
+      "https://radiomuseum.org/r/klh_eleven.html",
+      "https://www.manualslib.com/manual/1156154/Garrard-401.html?page=6",
+      "https://hifinews.com/content/garrard-301-advanced-lab-report"
     ],
-    "notes": "No measured wall draw found for this model. The Model Eleven's all-transistor amplifier is rated 30 W peak output, but at living-room volume it delivers about 1 W into the speakers. Estimate: about 12 W for the four-speed changer's induction motor, 28 W for the amplifier and power supply at moderate volume. Speakers of the period convert about 1-2% of their electrical input to sound. The platter needs well under 1 W to turn against stylus drag and bearing friction.",
+    "notes": "No measured wall draw found for this model; Radiomuseum lists only a 30 W peak all-transistor amplifier, a Garrard AT-6 changer and 105-125 V AC. Estimate: about 12 W for the changer's induction motor, by analogy with the Garrard 401 (about 12 W, manual) and 301 (16 W max). The class-B transistor amplifier delivers about 1 W at living-room volume and draws about 8 W with idle current and transformer losses. Total about 20 W, revised from 40 W, which assumed the amplifier drew 28 W at moderate volume; that is too much for a class-B transistor set putting out 1 W. Matches an independent blind estimate (data/verify). Small speakers of the period convert about 1% of their input to sound (0.01 W). Turning the platter against stylus drag and bearing friction takes well under 1 W, which ends as heat; it is counted as waste because the machine's job is sound.",
     "estimate": true
   },
   "day": {
@@ -55,8 +56,8 @@
         "end": "22:00",
         "on_min": 20,
         "off_min": 2,
-        "on_watts": 40,
-        "off_watts": 28
+        "on_watts": 20,
+        "off_watts": 8
       }
     ],
     "produces": false,
@@ -65,7 +66,7 @@
     ],
     "notes": "An LP side runs about 20 minutes. Between sides the changer drops the next record or the listener flips it; the motor stops but the amplifier stays on. The set has a plain on/off switch with no standby draw. Listening hours are an assumption."
   },
-  "peak_watts": 40,
+  "peak_watts": 20,
   "materials": {
     "split": [
       [
@@ -113,7 +114,8 @@
     "what": "One new portable model",
     "sources": [
       "https://radiomuseum.org/r/klh_eleven.html",
-      "https://www.soundandvision.com/content/another-side-klh-model-nineteen"
+      "https://www.soundandvision.com/content/another-side-klh-model-nineteen",
+      "https://www.psaudio.com/copper/article/nostalgia-aint-what-it-used-to-be/"
     ]
   },
   "patent": {
@@ -127,7 +129,7 @@
   },
   "how_it_works": "A record carries one long spiral groove whose walls wiggle in the shape of the sound wave. As the motor spins the platter, a needle rides the groove and wiggles with it. A stereo cartridge turns the wiggles of each groove wall into a small voltage, one per channel. The amplifier boosts those voltages enough to push the speaker cones, which move the air.",
   "clue_notes": [
-    "A few tens of watts in, nearly all lost as heat, with a sliver of sound and a little motion, fits a motor-driven machine whose real job is making sound.",
+    "About 20 watts in, nearly all lost as heat, with a sliver of sound, fits a plug-in machine whose real job is making sound.",
     "Power that only appears for a few evening hours, in 20-minute blocks with short dips between them, matches playing one record side after another.",
     "A box made mostly of wood with steel mechanics and some copper points to a piece of home furniture or luggage holding a motor and speakers.",
     "About two thousand of today's dollars puts it in the range of a serious home entertainment purchase.",

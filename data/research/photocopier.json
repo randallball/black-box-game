@@ -2,14 +2,14 @@
   "name": "Photocopier",
   "unit": "Xerox 914 plain-paper office copier (1959-1977)",
   "first_built": {
-    "year": 1938,
-    "what": "Chester Carlson's first xerographic copy, made in Astoria, Queens",
-    "source": "https://en.wikipedia.org/wiki/Xerography"
+    "year": 1949,
+    "what": "Haloid Xerox Model A, the first xerographic copier, worked by hand in several steps",
+    "source": "https://en.wikipedia.org/wiki/Xerox"
   },
   "setting": "Office",
   "setting_detail": "In the corner of a busy office",
   "energy": {
-    "mode": "Running a job",
+    "mode": "Warmed up and copying, about 7 copies a minute",
     "ins": [
       {
         "form": "Electricity",
@@ -20,13 +20,13 @@
     "outs": [
       {
         "form": "Heat",
-        "watts": 50,
+        "watts": 115,
         "useful": true,
         "label": "heat the process needs"
       },
       {
         "form": "Light",
-        "watts": 30,
+        "watts": 5,
         "useful": true,
         "label": "light the process needs"
       },
@@ -37,17 +37,25 @@
         "label": "moving parts"
       },
       {
+        "form": "Light",
+        "watts": 15,
+        "useful": false,
+        "label": "stray light"
+      },
+      {
         "form": "Heat",
-        "watts": 1400,
+        "watts": 1345,
         "useful": false,
         "label": "warm air"
       }
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Xerox_914",
-      "https://www.manualsdir.com/manuals/227749/xerox-5765-5760.html?page=5"
+      "https://www.manualsdir.com/manuals/227749/xerox-5765-5760.html?page=5",
+      "https://support.xerox.com/en-us/article/KB0220517"
     ],
-    "notes": "No published power rating for the 914 was found. Estimate: a large 115 V machine with a radiant fuser, a bank of exposure lamps and several motors, scaled from later Xerox copiers (the Xerox 5765 manual lists 1,400 VA warm-up and 960 VA run peak). Almost all input ends as room heat; the 914 ran hot enough to catch fire, which supports a high heater load. The useful split is a rough estimate."
+    "notes": "No published power rating for the 914 was found; input 1,500 W is an estimate. Later Xerox copiers on 115 V, 15-20 A circuits draw 1,000-1,550 W running (Xerox 5765 manual: 1,400 VA warm-up, 960 VA run; Xerox 5865: about 1,550 W average), and the 914's radiant fuser ran hot enough to start fires. Useful split revised to an independent blind estimate (data/verify) that shows its working: fuser heat taken up by paper and toner, 7 sheets a minute x 4.5 g x 1.3 J/g-K x 170 K rise = about 115 W; exposure lamps about 200 W electrical at about 10% light, a quarter of it reaching the drum (5 W useful, 15 W stray); motors about 20 W of mechanical work on the drum and paper. Everything else ends as room heat.",
+    "estimate": true
   },
   "day": {
     "scenario": "An office copier switched on at 8am, warmed up, then used in bursts until 5:30pm and switched off",
@@ -132,8 +140,8 @@
   "price": {
     "year": 1959,
     "nominal_usd": 27500,
-    "today_usd": 296000,
-    "cpi_note": "BLS CPI-U annual average, 1959 (29.1) -> 2024 (313.689)",
+    "today_usd": 304000,
+    "cpi_note": "BLS CPI-U annual average, 1959 (29.1) -> 2025 (about 322)",
     "what": "One bought outright, though most were leased",
     "sources": [
       "https://en.wikipedia.org/wiki/Xerox_914"
@@ -153,7 +161,7 @@
     "About 1.5 kW in, nearly all lost as heat, with small useful shares of light, motion and heat, fits a machine that lights something, moves paper and fuses with heat.",
     "On from morning to evening, a warm-up bump, then short bursts on top of a steady standby, matches a shared office machine used in batches.",
     "A cabinet of several hundred pounds, mostly steel, with glass and rubber rollers suggests office equipment that handles paper.",
-    "Costing as much as a house when new, and usually rented, marks it as a business machine rather than a home appliance.",
+    "Costing more than a typical house of its day, and usually rented, marks it as a business machine rather than a home appliance.",
     "Found in an office, a corner of a busy workplace where people line up.",
     "The patent drawing shows a coated plate being rubbed with cloth to charge it, the first step of copying with static electricity."
   ],

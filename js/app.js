@@ -53,8 +53,11 @@ function sig2(n) { const p = Math.pow(10, Math.floor(Math.log10(n)) - 1); return
 function fmtUSD(n) {
  if (n >= 1e9) return '$' + (sig2(n) / 1e9).toLocaleString('en-US', {maximumFractionDigits: 1}) + ' billion';
  if (n >= 1e6) return '$' + (sig2(n) / 1e6).toLocaleString('en-US', {maximumFractionDigits: 1}) + ' million';
+ if (n < 1) return Math.round(n * 100) + '¢';
+ if (n < 10) return '$' + n.toFixed(2);
  return '$' + sig2(n).toLocaleString('en-US');
 }
+const fmtY = y => y < 0 ? -y + ' BC' : y < 1000 ? y + ' AD' : String(y);
 const fmtT = m => { const h = Math.floor(m / 60), mm = m % 60; return (h % 12 === 0 ? 12 : h % 12) + ':' + String(mm).padStart(2, '0') + (h < 12 ? ' AM' : ' PM'); };
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } };
 
@@ -166,7 +169,8 @@ function drawPower(svg) {
   const r = svg.getBoundingClientRect(), m = Math.max(0, Math.min(1439, Math.round((e.clientX - r.left - mL) / (W - mL - mR) * 1440))), v = d[m], xh = svg.querySelector('#xh');
   xh.setAttribute('x1', x(m)); xh.setAttribute('x2', x(m)); xh.setAttribute('opacity', '.5');
   tip.style.display = 'block'; tip.style.left = Math.max(70, Math.min(W - 70, x(m))) + 'px'; tip.style.top = Math.max(26, y(v)) + 'px';
-  tip.textContent = fmtT(m) + ' · ' + fmtW(v) + (v < 0 ? ' produced' : '');
+  const pu = (Z().day.pulses || []).find(q => q[0] === v);
+  tip.textContent = fmtT(m) + ' · ' + fmtW(v) + (v < 0 ? ' produced' : '') + (pu ? ', for about ' + pu[1] + ' s' : '');
  };
  svg.onpointerleave = hide;
 }
@@ -182,7 +186,7 @@ function clueHTML(i) {
  }
  if (i === 1) {
   const d = trace(), mx = Math.max(...d.map(Math.abs));
-  return '<p class="cap">' + esc(z.day.measure) + ' over a typical day' + (z.day.produces ? ', drawn below the line because it produces power' : '') + '. Dashed lines mark familiar things for scale. Hover or tap for exact values.</p>' +
+  return '<p class="cap">Power draw over a typical day' + (z.day.produces ? '. Below zero means it puts power out' : '') + '. Dashed lines mark familiar things for scale. Hover or tap for exact values.</p>' +
    '<div class="fig pw"><svg id="cv" role="img" aria-label="Power over a day, peaking at ' + fmtW(mx) + '"></svg><div class="tip" id="pwT"></div></div>';
  }
  if (i === 2) {
@@ -224,7 +228,7 @@ function renderHist() {
   const s = byName(n);
   if (n === Z().name) return '<div class="g win' + fr + '"><div class="nm">' + esc(n) + '</div><div class="all">That’s it.</div></div>';
   const c = cmp(s);
-  return '<div class="g' + fr + '"><div class="nm">' + esc(n) + '</div><div class="' + c.wt + '" data-l="Weight">' + WEIGHT[s.wt] + c.wa + '</div><div class="' + c.year + '" data-l="First built">' + s.year + c.ya + '</div></div>';
+  return '<div class="g' + fr + '"><div class="nm">' + esc(n) + '</div><div class="' + c.wt + '" data-l="Weight">' + WEIGHT[s.wt] + c.wa + '</div><div class="' + c.year + '" data-l="First built">' + fmtY(s.year) + c.ya + '</div></div>';
  }).reverse();
  $('hist').innerHTML = '<div class="legend" aria-hidden="true"><span>Guess</span><span>Weight</span><span>First built</span></div>' + rows.join('');
  freshRow = false;

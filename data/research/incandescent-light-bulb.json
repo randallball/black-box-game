@@ -101,12 +101,14 @@
   "price": {
     "year": 2014,
     "nominal_usd": 0.37,
-    "today_usd": 0.49,
-    "cpi_note": "BLS CPI-U annual average, 2014 (236.736) -> 2024 (313.689)",
+    "today_usd": 0.5,
+    "cpi_note": "BLS CPI-U annual averages: 2014 = 236.736; 2025 = 322.1 (mean of BLS 2025 half-year indexes 320.229 and 324.000; October 2025 was not collected)",
     "what": "One, sold in a four-pack",
     "sources": [
-      "https://www.dallasnews.com/business/technology/2014/04/04/the-cost-savings-analysis-of-different-light-bulbs/"
-    ]
+      "https://www.dallasnews.com/business/technology/2014/04/04/the-cost-savings-analysis-of-different-light-bulbs/",
+      "https://data.bls.gov/timeseries/CUUR0000SA0?years_option=all_years"
+    ],
+    "notes": "Home Depot sold a four-pack of 60 W incandescents for $1.47 in April 2014 (Dallas Morning News, as shown in its search excerpt; the page itself is paywalled), about $0.37 each. The store pack may not be the GE brand; GE packs sold at a similar price."
   },
   "patent": {
     "number": "US 223,898",

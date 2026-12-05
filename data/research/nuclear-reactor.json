@@ -80,8 +80,8 @@
   "price": {
     "year": 1984,
     "nominal_usd": 3000000000,
-    "today_usd": 9060000000,
-    "cpi_note": "BLS CPI-U annual average, 1984 (103.9) -> 2024 (313.689)",
+    "today_usd": 9300000000,
+    "cpi_note": "BLS CPI-U annual average, 1984 (103.9) -> 2025 (about 322)",
     "what": "Cost to build one, finished and running",
     "sources": [
       "https://www.ameren.com/-/media/missouri-site/files/callaway/callaway-fact-sheet.pdf",

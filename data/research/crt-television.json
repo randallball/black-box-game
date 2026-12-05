@@ -20,7 +20,7 @@
     "outs": [
       {
         "form": "Light",
-        "watts": 2,
+        "watts": 0.2,
         "useful": true,
         "label": "light you look at"
       },
@@ -32,7 +32,7 @@
       },
       {
         "form": "Heat",
-        "watts": 197.9,
+        "watts": 199.7,
         "useful": false,
         "label": "internal losses"
       }
@@ -40,7 +40,7 @@
     "sources": [
       "https://www.earlytelevision.org/Etzold/portacolor-e.html"
     ],
-    "notes": "Total power consumption of 200 W is from the Early Television Museum's documentation of the set. The 14 vacuum tubes each burn a heater, and the 16 kV picture tube needs strong deflection currents, so most input becomes heat. Light and sound outputs are estimates: a color picture tube of the period gives on the order of 1% of input as visible light, and a small TV speaker gets well under 1 W at normal volume.",
+    "notes": "Total power consumption of 200 W is from the Early Television Museum's documentation of the set. The 14 tubes each burn a heater, and the 16 kV picture tube needs strong deflection currents, so most input becomes heat. Light and sound are estimates. Light: beam power on the order of 16 kV x 0.5 mA = 8 W; the shadow mask stops roughly 80% of it and the phosphors convert about 15% of the rest, giving about 0.2-0.25 W of visible light (an earlier 2 W figure was about ten times too high). Cross-check: 0.2 W at about 300 lm/W is about 60 lm from a 0.04 m2 screen, a plausible brightness for the period. Sound: a small speaker at room volume gives about 0.1 W or less.",
     "estimate": false
   },
   "day": {

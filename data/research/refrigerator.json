@@ -37,11 +37,11 @@
       }
     ],
     "sources": [
-      "https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2344566/export/pdf",
+      "https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2344549",
       "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16932",
       "https://www.solar.com/learn/how-many-watts-does-a-refrigerator-use/"
     ],
-    "notes": "Running draw of about 90 W is an estimate near the 100-150 W range published for top-freezer compressors, set so the day trace reproduces the ENERGY STAR rating of 359 kWh/yr (0.98 kWh/day). Heat moved (140 W) assumes a coefficient of performance of about 1.55, typical of small household compressors; this is an estimate. All 230 W ends up as heat in the kitchen.",
+    "notes": "Running draw of about 90 W is an estimate near the 100-150 W range published for top-freezer compressors, set so the day trace (with its defrost heater) reproduces the ENERGY STAR rating of 359 kWh/yr (0.98 kWh/day) for the no-ice-maker GTE18GTN**** record; the blind check estimated 100 W and a COP of 1.3. Heat moved (140 W) assumes a coefficient of performance of about 1.55, typical of small household compressors; this is an estimate. All 230 W ends up as heat in the kitchen.",
     "estimate": true
   },
   "day": {
@@ -67,26 +67,26 @@
       {
         "start": "00:00",
         "end": "17:30",
-        "on_min": 24,
-        "off_min": 36,
+        "on_min": 19,
+        "off_min": 41,
         "on_watts": 90,
         "off_watts": 2
       },
       {
         "start": "19:00",
         "end": "24:00",
-        "on_min": 26,
-        "off_min": 34,
+        "on_min": 20,
+        "off_min": 40,
         "on_watts": 90,
         "off_watts": 2
       }
     ],
     "produces": false,
     "sources": [
-      "https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2344566/export/pdf",
+      "https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2344549",
       "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16932"
     ],
-    "notes": "Duty cycle of about 40-43% and 90 W running draw give about 0.99 kWh/day, matching the 359 kWh/yr ENERGY STAR figure. Off draw of 2 W for the control board is an estimate. A real unit also runs a defrost heater (a few hundred watts for about 20 minutes once or twice a day); it is left out so the trace peak matches the energy-flow clue. Add it back if a defrost spike is wanted, and raise peak_watts to match. Defrost heater added back: about 450 W for 25 minutes once a day (typical for frost-free top-freezer units)."
+    "notes": "Running draw 90 W (estimate). Off draw 2 W for the control board (estimate). A frost-free top-freezer also runs a defrost heater, about 450 W for 25 minutes once a day (typical, estimate). Compressor duty about 32% outside the dinner hours, plus 90 minutes of nonstop running while the door is opened at dinner, gives about 0.98 kWh/day including defrost, matching the ENERGY STAR rating of 359 kWh/yr (record 2344549, GTE18GTN****, no ice maker). Review 2026-12-04: the earlier 40-43% duty gave 1.17 kWh/day (427 kWh/yr), 19% over the rating once the defrost heater was added; duty cut to match."
   },
   "peak_watts": 450,
   "materials": {
@@ -130,7 +130,7 @@
       "https://orbi.uliege.be/bitstream/2268/102036/2/Poster_SB.pdf",
       "https://api.environdec.com/api/v1/EPDLibrary/Files/f4036441-d00a-44c1-7508-08dba3f6d3f1/Data"
     ],
-    "notes": "Blend of an average-fridge recycling breakdown (iron/steel about 42%, plastics about 17%, polyurethane foam about 11%, plus a separate compressor) and a manufacturer EPD (ferrous about 26%, plastics about 39%, glass about 30% for a glass-door design). Adjusted for a plain steel-door top-freezer: steel cabinet and compressor shell, plastic liners, foam walls, glass shelves, copper and aluminum tubing, cast-iron compressor parts.",
+    "notes": "Blend of an average-fridge recycling breakdown (iron/steel about 42%, plastics about 17%, polyurethane foam about 11%, plus a separate compressor) and a manufacturer EPD (ferrous about 26%, plastics about 39%, glass about 30% for a glass-door design). Adjusted for a plain steel-door top-freezer: steel cabinet and compressor shell, plastic liners, foam walls, glass shelves, copper and aluminum tubing, cast-iron compressor parts. Weight: GE lists 173 lb for the sibling GTE18GTHBB; retailer listings for the sibling GTE18DTNRWW give 159 lb. The GE page for this model lists no weight.",
     "estimate": true,
     "weight_lb": 173
   },
@@ -162,6 +162,6 @@
     "It lives in the kitchen and stays plugged in around the clock.",
     "The patent drawing shows a pump, a coil in a water tank, and a box where a liquid boils to make ice: the cycle every fridge still uses."
   ],
-  "fun_fact": "A typical new US refrigerator uses about a quarter of the energy of a 1973 model, while holding about 20% more food and costing about half as much.",
-  "fun_fact_source": "https://www.energy.gov/cmei/buildings/articles/refrigerator-standards-save-consumers-billions"
+  "fun_fact": "Refrigerators sold in 2014 used about a quarter of the energy of 1972 models, while offering up to 30 percent more storage space.",
+  "fun_fact_source": "https://pirg.org/edfund/articles/can-refrigerators-be-more-efficient/"
 }

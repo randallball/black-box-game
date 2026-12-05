@@ -1,17 +1,16 @@
-<svg class="patent" viewBox="0 0 380 300" role="img" aria-label="Patent-style drawing: a round glass bulb with a long arm on one side and a narrow neck on the other. A flat plate on a rod faces a small wire coil inside a short cylinder. Wires run out to a battery, an adjustable resistor and a separate power source." xmlns="http://www.w3.org/2000/svg">
+<svg class="patent" viewBox="0 0 380 300" role="img" aria-label="Patent-style drawing: a round glass bulb with a long arm on one side and a narrow neck on the other. A flat plate on a rod, set at a slant, faces a small wire coil inside a short cylinder. Wires run out to a battery, an adjustable resistor and a separate power source drawn as a small box." xmlns="http://www.w3.org/2000/svg">
 <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
 <path d="M123 118 A68 68 0 0 1 257.5 122 L330 122 L330 138 L257.5 138 A68 68 0 0 1 123 142 L40 142 L40 118 Z"/>
 <rect x="44" y="126" width="122" height="8"/>
-<rect x="166" y="108" width="12" height="44"/>
+<rect x="166" y="108" width="8" height="44" transform="rotate(-35 170 130)"/>
 <rect x="200" y="116" width="26" height="28"/>
 <path d="M205 130 q2 -7 4 0 q2 7 4 0 q2 -7 4 0 q2 7 4 0"/>
 <path d="M226 127 H352 V196 M226 133 H316"/>
 <path d="M342 196 h20 M347 202 h10 M342 208 h20 M347 214 h10" stroke-width="2"/>
 <path d="M352 214 V240 H316 L316 240 l6 -4 l-12 -6 l12 -6 l-12 -6 l12 -6 l-12 -6 l6 -4 V133"/>
 <path d="M298 234 L334 200 M334 200 l-9 1 M334 200 l-2 8"/>
-<path d="M40 130 H20 V240 H72 M108 240 H316"/>
-<circle cx="90" cy="240" r="18"/>
-<path d="M79 240 q5.5 -10 11 0 q5.5 10 11 0"/>
+<path d="M40 130 H20 V262 H250 M282 262 H330 V240"/>
+<rect x="250" y="252" width="32" height="20"/>
 </g>
 <g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
 <text x="200" y="40">1</text><line x1="203" y1="44" x2="208" y2="63" stroke="currentColor"/>
@@ -19,7 +18,7 @@
 <text x="206" y="94">5</text><line x1="210" y1="98" x2="212" y2="127" stroke="currentColor"/>
 <text x="240" y="178">11</text><line x1="240" y1="168" x2="224" y2="145" stroke="currentColor"/>
 <text x="366" y="210">9</text>
-<text x="52" y="210">22</text><line x1="64" y1="213" x2="78" y2="226" stroke="currentColor"/>
+<text x="232" y="246">22</text><line x1="246" y1="246" x2="254" y2="252" stroke="currentColor"/>
 <text x="150" y="288" font-size="15" font-weight="600">FIG. 1</text>
 </g>
 </svg>

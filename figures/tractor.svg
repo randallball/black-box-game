@@ -1,24 +1,60 @@
-<svg class="patent" viewBox="0 0 420 270" role="img" aria-label="Patent-style side view of a three-wheeled machine facing left, drawn in dashed lines: a long narrow body over a small front wheel in a short fork and a large rear wheel with lugs. Drawn solid, a cross frame behind the front wheel carries long beams that slope down and back to small curved blades touching the ground." xmlns="http://www.w3.org/2000/svg">
-<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
-<g stroke-dasharray="6 4">
-<path d="M70 120 H300 V160 H70 Z M120 120 V96 H150 V120 M270 120 V80 H320 V120"/>
-<path d="M90 160 V204 M102 160 V204"/>
-<circle cx="96" cy="222" r="22"/><circle cx="322" cy="196" r="50"/>
+<svg class="patent" viewBox="20 40 780 450" role="img" aria-label="Patent-style side view of a machine facing right, drawn in dashed lines: a large spoked rear wheel, a small spoked front wheel, a long low body with an engine on it, and a steering wheel on a slanted post. Drawn solid: a hand lever with a toothed quadrant by the seat, a long rod running forward to a gear, spring and crank over the front, and a link down to a bar under the body from which three shanks hang to small curved shovels at the ground." xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<g stroke-dasharray="9 6" stroke-width="1.8">
+<circle cx="160" cy="342" r="118"/><circle cx="160" cy="342" r="104"/><circle cx="160" cy="342" r="18"/>
+<path d="M178 342 L264 342"/>
+<path d="M176 351 L250 394"/>
+<path d="M169 358 L212 432"/>
+<path d="M160 360 L160 446"/>
+<path d="M151 358 L108 432"/>
+<path d="M144 351 L70 394"/>
+<path d="M142 342 L56 342"/>
+<path d="M144 333 L70 290"/>
+<path d="M151 326 L108 252"/>
+<path d="M160 324 L160 238"/>
+<path d="M169 326 L212 252"/>
+<path d="M176 333 L250 290"/>
+<circle cx="566" cy="392" r="68"/><circle cx="566" cy="392" r="12"/>
+<path d="M578 392 L630 392"/>
+<path d="M574 400 L611 437"/>
+<path d="M566 404 L566 456"/>
+<path d="M558 400 L521 437"/>
+<path d="M554 392 L502 392"/>
+<path d="M558 384 L521 347"/>
+<path d="M566 380 L566 328"/>
+<path d="M574 384 L611 347"/>
+<path d="M90 262 H560 V325 H90 Z"/>
+<path d="M330 262 V200 H460 V262 M380 200 V176 H425 V200"/>
+<path d="M560 262 H600 V325 H560 M566 325 V380"/>
+<path d="M195 262 L205 105"/><ellipse cx="205" cy="98" rx="48" ry="9"/>
+<path d="M95 185 H150 L160 215 H105 Z"/>
 </g>
-<path d="M96.0 222.0 L114.0 222.0 M96.0 222.0 L108.7 234.7 M96.0 222.0 L96.0 240.0 M96.0 222.0 L83.3 234.7 M96.0 222.0 L78.0 222.0 M96.0 222.0 L83.3 209.3 M96.0 222.0 L96.0 204.0 M96.0 222.0 L108.7 209.3  M322.0 196.0 L368.0 196.0 M322.0 196.0 L361.8 219.0 M322.0 196.0 L345.0 235.8 M322.0 196.0 L322.0 242.0 M322.0 196.0 L299.0 235.8 M322.0 196.0 L282.2 219.0 M322.0 196.0 L276.0 196.0 M322.0 196.0 L282.2 173.0 M322.0 196.0 L299.0 156.2 M322.0 196.0 L322.0 150.0 M322.0 196.0 L345.0 156.2 M322.0 196.0 L361.8 173.0 " stroke-width="1" stroke-dasharray="4 4"/>
-<path d="M322 146 v-8 M372 196 h8 M322 246 v8 M272 196 h-8 M357 161 l6 -6 M357 231 l6 6 M287 231 l-6 6 M287 161 l-6 -6" stroke-width="3"/>
-<path d="M132 150 H156 V176 H132 Z"/>
-<path d="M150 170 L232 236 M138 172 L208 236"/>
-<path d="M232 236 q10 0 12 8 L226 244 Z M208 236 q10 0 12 8 L202 244 Z"/>
-<path d="M20 246 H400"/>
+<path d="M66 82 L170 248" stroke-width="5"/>
+<path d="M120 240 A50 50 0 0 1 215 225" />
+<path d="M121 231 L113 228 M124 224 L117 220 M129 217 L122 212 M134 211 L128 206 M140 207 L136 200 M147 203 L143 195 M154 200 L152 192 M162 198 L161 190 M170 198 L170 190 M178 199 L179 191 M185 201 L188 193 M192 204 L196 197 M199 209 L204 202" stroke-width="1.6"/>
+<circle cx="168" cy="248" r="7"/><path d="M150 262 L168 248 L190 262"/>
+<path d="M140 200 L548 252 M140 208 L548 258"/>
+<rect x="530" y="222" width="110" height="12"/>
+<path d="M536 222 V216 M543 222 V216 M550 222 V216 M557 222 V216 M564 222 V216 M571 222 V216 M578 222 V216 M585 222 V216 M592 222 V216 M599 222 V216 M606 222 V216 M613 222 V216 M620 222 V216 M627 222 V216 M634 222 V216" stroke-width="1.4"/>
+<path d="M580 234 V258"/>
+<rect x="545" y="258" width="190" height="30"/>
+<path d="M556 262 l4 22 M564 262 l4 22 M572 262 l4 22 M580 262 l4 22 M588 262 l4 22 M596 262 l4 22 M604 262 l4 22 M612 262 l4 22 M620 262 l4 22 M628 262 l4 22 M636 262 l4 22 M644 262 l4 22 M652 262 l4 22 M660 262 l4 22 M668 262 l4 22 M676 262 l4 22 M684 262 l4 22 M692 262 l4 22 M700 262 l4 22 M708 262 l4 22 " stroke-width="1.3"/>
+<circle cx="745" cy="282" r="9"/><path d="M745 291 L712 398"/>
+<path d="M560 290 L430 400"/>
+<rect x="420" y="398" width="290" height="10"/>
+<path d="M445 408 V444 Q445 460 457 466 M445 444 Q437 458 457 466"/>
+<path d="M495 408 V444 Q495 460 507 466 M495 444 Q487 458 507 466"/>
+<path d="M545 408 V444 Q545 460 557 466 M545 444 Q537 458 557 466"/>
+<path d="M40 462 H790" stroke-width="1.6"/>
 </g>
-<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="currentColor">
-<text x="186" y="112">10</text><line x1="192" y1="114" x2="192" y2="122" stroke="currentColor"/>
-<text x="380" y="140">11</text><line x1="378" y1="144" x2="360" y2="160" stroke="currentColor"/>
-<text x="50" y="186">12</text><line x1="64" y1="182" x2="88" y2="182" stroke="currentColor"/>
-<text x="54" y="232">13</text><line x1="66" y1="228" x2="74" y2="226" stroke="currentColor"/>
-<text x="128" y="200">23</text><line x1="136" y1="190" x2="140" y2="178" stroke="currentColor"/>
-<text x="230" y="208">36</text><line x1="230" y1="210" x2="206" y2="214" stroke="currentColor"/>
-<text x="20" y="268" font-size="15" font-weight="600">FIG. 1</text>
+<g font-family="IBM Plex Sans,Arial,sans-serif" font-size="19" fill="currentColor">
+<text x="290" y="440">11</text><line x1="288" y1="432" x2="262" y2="410" stroke="currentColor" stroke-width="1.2"/>
+<text x="640" y="470">13</text><line x1="640" y1="456" x2="620" y2="430" stroke="currentColor" stroke-width="1.2"/>
+<text x="360" y="380">10</text><line x1="372" y1="362" x2="372" y2="326" stroke="currentColor" stroke-width="1.2"/>
+<text x="260" y="96">19</text><line x1="258" y1="92" x2="254" y2="98" stroke="currentColor" stroke-width="1.2"/>
+<text x="330" y="212">37</text><line x1="338" y1="216" x2="340" y2="228" stroke="currentColor" stroke-width="1.2"/>
+<text x="590" y="200">16</text><line x1="596" y1="204" x2="590" y2="216" stroke="currentColor" stroke-width="1.2"/>
+<text x="640" y="440">36</text><line x1="646" y1="424" x2="640" y2="408" stroke="currentColor" stroke-width="1.2"/>
+<text x="620" y="110" font-size="22" font-weight="600">FIG. 1</text>
 </g>
 </svg>

@@ -59,7 +59,8 @@
         "on_min": 1,
         "off_min": 14,
         "on_watts": 34000,
-        "off_watts": 1200
+        "off_watts": 1200,
+        "pulse_seconds": 0.05
       },
       {
         "start": "21:00",
@@ -67,7 +68,8 @@
         "on_min": 1,
         "off_min": 59,
         "on_watts": 34000,
-        "off_watts": 900
+        "off_watts": 900,
+        "pulse_seconds": 0.05
       },
       {
         "start": "00:00",
@@ -75,7 +77,8 @@
         "on_min": 1,
         "off_min": 59,
         "on_watts": 34000,
-        "off_watts": 900
+        "off_watts": 900,
+        "pulse_seconds": 0.05
       }
     ],
     "produces": false,
@@ -84,7 +87,7 @@
       "https://dev.cocir.org/wp-content/uploads/COCIR_Guidelines_for_users_for_saving_energy_-_X-ray_Sept2015.pdf",
       "https://marketing.webassets.siemens-healthineers.com/dba4d98aa6c229a5/e594d39ed3ef/siemens-healthineers-insights-series-55-radiology-energy-saving.pdf"
     ],
-    "notes": "NREL puts average X-ray unit use at 9,500 kWh a year, about 1.1 kW around the clock; Siemens says about two thirds of a system's energy goes to idling. The idle and standby levels (1.2 kW day, 0.9 kW night) are set to match that average (estimate). Each exposure really lasts 0.01 to 0.5 seconds; it is drawn as a one-minute spike so it shows on a minute-by-minute trace. Exam rate is an estimate for a busy general room."
+    "notes": "NREL puts average X-ray unit use at 9,500 kWh a year, about 1.1 kW around the clock; Siemens says about two thirds of a system's energy goes to idling. The idle and standby levels (1.2 kW day, 0.9 kW night) are set to match that average (estimate). Each exposure really lasts 0.01 to 0.5 seconds; it is drawn as a one-minute spike so it shows on a minute-by-minute trace. Exam rate is an estimate for a busy general room. Review 2026-12-04: integrating the trace as drawn gives about 62 kWh a day, against NREL's 26 kWh; the idle levels alone give 26 kWh. The gap is the one-minute spikes: a real 50 ms exposure at 34 kW uses about 0.5 Wh, not 570 Wh. Each exposure (pulse_seconds 0.05) is drawn one minute wide so it shows; hover gives its real length."
   },
   "peak_watts": 34000,
   "materials": {
@@ -129,15 +132,16 @@
     "weight_lb": 3000
   },
   "price": {
-    "year": 2024,
+    "year": 2025,
     "nominal_usd": 175000,
     "today_usd": 175000,
-    "cpi_note": "Price is in 2024 dollars; BLS CPI-U 2024 annual (313.689) used as today, so no conversion",
+    "cpi_note": "Price is a 2025 figure, so no conversion",
     "what": "One new fixed installation, before room shielding work",
     "sources": [
-      "https://blockimaging.com/x-ray-machine-cost-price-guide",
-      "https://www.blockimaging.com/bid/72486/3-price-points-for-digital-x-ray-equipment-options"
-    ]
+      "https://www.blockimaging.com/bid/72486/3-price-points-for-digital-x-ray-equipment-options",
+      "https://blockimaging.com/x-ray-machine-cost-price-guide"
+    ],
+    "notes": "Block Imaging (updated April 2025): new factory-built DR room $160,000 to $300,000; its 2026 guide puts fully digital rooms at $90,000 to $190,000 including install and first-year service. $175,000 is toward the low end for a new room."
   },
   "patent": {
     "number": "US 1,203,495",
@@ -145,13 +149,13 @@
     "inventor": "William D. Coolidge",
     "title": "Vacuum-tube",
     "figure": "Fig. 1",
-    "drawing_description": "A side view of a hot-cathode X-ray tube with its two circuits drawn as simple schematics. The glass envelope (1) is a large round bulb with a long tubular arm (2) on one side and a narrower neck on the other. A flat plate-shaped tungsten anode (3), which is also the target, sits near the center of the bulb on a stem (4) that runs out through the tubular arm. Facing it from the other side is the cathode (5), a small tight spiral of tungsten wire, held on a glass support (8) that carries two lead-in wires (6, 7) out through the neck. Around the cathode spiral is a short hollow metal cylinder (11), held by small springs (12), which focuses the electrons onto a small spot on the anode. Outside the tube, wires 6 and 7 run to a battery (9) drawn as stacked short and long lines, through an adjustable resistor (10) drawn as a zigzag with a slider, to heat the filament. A separate high-voltage source (22) connects by conductors (23, 24) across anode and cathode. Label 1 (glass bulb), 3 (anode target), 5 (filament cathode), 11 (focusing cylinder), 9 (heating battery) and 22 (high-voltage source).",
+    "drawing_description": "A side view of a hot-cathode X-ray tube with its two circuits drawn as simple schematics. The glass envelope (1) is a large round bulb with a long tubular arm (2) on one side and a narrower neck on the other. A flat plate-shaped tungsten anode (3), which is also the target, sits near the center of the bulb, tilted about 45 degrees to the tube's axis, on a stem (4) that runs out through the tubular arm. Facing it from the other side is the cathode (5), a small tight spiral of tungsten wire, held on a glass support (8) that carries two lead-in wires (6, 7) out through the neck. Around the cathode spiral is a short hollow metal cylinder (11), held by small springs (12), which focuses the electrons onto a small spot on the anode. Outside the tube, wires 6 and 7 run to a battery (9) drawn as stacked short and long lines, through an adjustable resistor (10) drawn as a zigzag with a slider, to heat the filament. A separate high-voltage source (22), drawn as a small box at the lower right, connects by conductors (23, 24) across anode and cathode. Label 1 (glass bulb), 3 (anode target), 5 (filament cathode), 11 (focusing cylinder), 9 (heating battery) and 22 (high-voltage source).",
     "url": "https://patents.google.com/patent/US1203495"
   },
   "how_it_works": "A heated wire filament boils off electrons inside a glass or metal tube with no air in it. A voltage of around 100,000 volts flings those electrons into a tungsten target. When they slam to a stop, under 1% of their energy comes out as X-rays and the rest becomes heat, which is why the target spins and the tube sits in oil. The X-rays pass through soft tissue more easily than bone, so a detector behind the patient records a shadow picture.",
   "clue_notes": [
     "A machine that draws over 30 kW but turns less than 1% of it into its useful output, as invisible light, should point to an X-ray tube.",
-    "A trace that idles near 1 kW all day with brief tall spikes every few minutes, all hours of the day and night, fits a machine used in quick shots on a hospital schedule.",
+    "A trace that idles near 1 kW all day with tall brief spikes every quarter hour by day and every hour at night fits a machine used in quick shots on a hospital schedule.",
     "Mostly steel with a measurable share of lead hints at radiation shielding.",
     "A price in the low hundreds of thousands of dollars places it as institutional medical equipment, not something a household buys.",
     "Found in a hospital or lab, in a shielded room, narrows it to imaging.",

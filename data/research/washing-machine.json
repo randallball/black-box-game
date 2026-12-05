@@ -9,36 +9,30 @@
   "setting": "Home",
   "setting_detail": "In the basement or a utility room",
   "energy": {
-    "mode": "At its highest-power stage, fully loaded",
+    "mode": "Averaged over one full wash cycle",
     "ins": [
       {
         "form": "Electricity",
-        "watts": 500,
+        "watts": 220,
         "label": "wall outlet"
       }
     ],
     "outs": [
       {
         "form": "Motion",
-        "watts": 300,
+        "watts": 125,
         "useful": true,
-        "label": "spinning a heavy load"
-      },
-      {
-        "form": "Motion",
-        "watts": 40,
-        "useful": true,
-        "label": "pumping water out"
+        "label": "churning and spinning the load"
       },
       {
         "form": "Heat",
-        "watts": 158,
+        "watts": 94.9999,
         "useful": false,
         "label": "motor and gearbox losses"
       },
       {
         "form": "Sound",
-        "watts": 2,
+        "watts": 0.0001,
         "useful": false,
         "label": "noise"
       }
@@ -46,9 +40,10 @@
     "sources": [
       "https://forum.solar-electric.com/discussion/comment/222157",
       "https://forum.solar-electric.com/discussion/comment/279831",
-      "https://courses.ems.psu.edu/egee102/node/2404"
+      "https://courses.ems.psu.edu/egee102/node/2404",
+      "https://pdf.lowes.com/productdocuments/52eb81ac-c4cd-4af9-ac51-693225cf8083/44123723.pdf"
     ],
-    "notes": "No lab-published power trace found. Owner measurements show spin ramping to 400-800 W and easing back, drain pumps near 90 W, fill near 10-16 W. 500 W for a top-load final spin and a 68% motor-and-drive efficiency are estimates. Sound power is far below 1 W; 2 W is a rounding placeholder. The washer does not heat water itself; the home water heater does, and that is 85-90% of a washer's energy footprint.",
+    "notes": "Average over the 47-minute cycle in the day trace: fill 12 W, agitate 250 W, drain 90 W, spin 300-500 W, about 0.17 kWh, so 220 W. The blind check put the machine-only energy at about 0.11 kWh per load from the EnergyGuide label (290 kWh/yr, 85-90% of it water heating), 130 W; owner meter readings run higher, so 220 W is kept. Motor and drive efficiency about 57% (estimate; small appliance motor). The washer does not heat water itself. Review 2026-12-04: sound was 1 W, about 120 dB of sound power; washers are labeled near 50-75 dB(A) sound power (wash to spin), 0.0001 W or less. Set to 0.0001 W (estimate); heat 95 W.",
     "estimate": true
   },
   "day": {
@@ -143,9 +138,10 @@
     ],
     "total_weight": "about 120 lb",
     "sources": [
-      "https://www.bigsandysuperstore.com/product/whirlpool-47-cu-ft-white-removable-agitator-top-load-washer-wtw5057lw-816719"
+      "https://www.bigsandysuperstore.com/product/whirlpool-47-cu-ft-white-removable-agitator-top-load-washer-wtw5057lw-816719",
+      "https://www.pcrichard.com/whirlpool-27.75-in-4.8-cu-ft-top-load-washer-with-2-in-1-removable-agitator-white/WTW5057LW.html"
     ],
-    "notes": "No top-load bill of materials found. Estimate: painted steel cabinet and lid plus stainless wash basket and motor steel; plastic outer tub, agitator, console and pump housing; aluminum in the gear case and motor; copper motor windings and wiring; rubber hoses and seals; Other = electronics and glass lid. US top-loaders carry no concrete counterweight, unlike front-loaders.",
+    "notes": "No top-load bill of materials found. Estimate: painted steel cabinet and lid plus stainless wash basket and motor steel; plastic outer tub, agitator, console and pump housing; aluminum in the gear case and motor; copper motor windings and wiring; rubber hoses and seals; Other = electronics and glass lid. US top-loaders carry no concrete counterweight, unlike front-loaders. Retailers list 120 lb net, 150 lb shipping.",
     "estimate": true,
     "weight_lb": 120
   },
@@ -156,8 +152,10 @@
     "cpi_note": "Current 2026 retail price; no conversion needed",
     "what": "One new unit, retail",
     "sources": [
-      "https://www.standardtvandappliance.com/laundry/washers/top-load-washers/wtw5057lw/"
-    ]
+      "https://www.pcrichard.com/whirlpool-27.75-in-4.8-cu-ft-top-load-washer-with-2-in-1-removable-agitator-white/WTW5057LW.html",
+      "https://greentoe.com/product/Whirlpool_WTW5057LW"
+    ],
+    "notes": "Regular retail runs $899 to $998 (P.C. Richard regular $932.97, sale $798.97; Greentoe MSRP $998.12; checked 2026-12-04); $899 kept as a typical regular price. The old source page (standardtvandappliance.com) now returns 404."
   },
   "patent": {
     "number": "US 966,677",
@@ -165,17 +163,17 @@
     "inventor": "Alva J. Fisher",
     "title": "Drive mechanism for washing-machines",
     "figure": "Fig. 1",
-    "drawing_description": "A side elevation of the whole machine. A tub sits high on legs (16) joined near the floor by brace bars. Inside the tub (dashed lines) is a perforated drum (17) with lifting blades that tumbles the clothes. A clothes wringer, two stacked rollers in a frame, stands on top. Below the tub, a small electric motor (50) rests on a cross brace between the legs. A belt (51) runs from the motor's small pulley to a larger drive wheel (52) on a stub shaft (53) fixed to one leg; a second belt (56) runs from a small pulley (55) on that shaft up to a pulley on the tub that turns the drum. A slanted shifting rod (60) runs up beside the leg, used to engage or release the drive. Key numerals: 17 = clothes drum; 50 = electric motor; 51/56 = drive belts; 52 = drive wheel; 60 = shifting rod. Note: built from the specification text; check the drawing image before redrawing.",
+    "drawing_description": "An end elevation of the machine on its stand (the wringer named in the caption is not visible in this view). Two splayed legs (16), riveted plates with rows of rivet holes, taper outward to the floor and are joined by a cross brace (16') near the bottom. Behind the top of the stand the tub end wall (15) shows as a wide stepped rectangle. A large four-spoked wheel (30), the pulley on the drum shaft, sits at the top, overlapping the top of the tub, with its hub (32) in bearings. Below and overlapping it is a large gear ring (91) with teeth around its rim, centered lower on its own hub. Near the floor at the lower right sits a small electric motor (50) on the brace with a small pulley; a belt (51) runs from it to a large four-spoked pulley (52) at the lower left. A second belt (56) runs from a small pulley (55) on that wheel's hub up to the big top wheel (30). A shifting rod (60) runs diagonally from the hub at the lower left up past the right leg to a handle with a ball knob (63), with a coil spring (72) near the handle. Label 16 legs, 30 top drive wheel, 50 motor, 51 and 56 belts, 52 large pulley, 60 shifting rod.",
     "url": "https://patents.google.com/patent/US966677A/en"
   },
   "how_it_works": "The washer fills its tub with water and detergent through electric valves. A motor turns a post called an agitator back and forth, which rubs and churns the clothes so the soapy water carries dirt away. The water drains, clean water rinses the load, and then the motor spins the basket fast so the water flies out through holes in its wall. A circuit board runs each step in order.",
   "clue_notes": [
-    "Electricity goes in and most comes out as motion: something heavy being turned and shaken.",
+    "Electricity goes in and over a whole cycle about half comes out as motion: something heavy being turned and shaken.",
     "Flat for most of the day, then about 45 minutes of steps: a low draw, a long middle stretch, and a sharp jump near the end.",
-    "Mostly steel and plastic, about the weight of a large child.",
+    "Mostly steel and plastic, about the weight of a small adult.",
     "Several hundred dollars: a major home appliance.",
     "Kept in a laundry room or basement, near water pipes and a drain.",
-    "The patent shows a tub on legs with a small electric motor driving it through belts, and a wringer on top."
+    "The patent shows an end view of a stand on splayed legs, with a big spoked wheel and a large toothed gear at the top, driven by belts from a small motor near the floor."
   ],
   "fun_fact": "About 85-90% of the energy a clothes washer accounts for goes to heating the water, not to running the machine.",
   "fun_fact_source": "https://courses.ems.psu.edu/egee102/node/2404"

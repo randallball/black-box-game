@@ -19,16 +19,16 @@
     ],
     "outs": [
       {
-        "form": "Motion",
-        "watts": 0.03,
-        "useful": true,
-        "label": "a small, steady motor"
-      },
-      {
         "form": "Sound",
         "watts": 0.0001,
         "useful": true,
         "label": "sound for one listener"
+      },
+      {
+        "form": "Motion",
+        "watts": 0.03,
+        "useful": false,
+        "label": "a small, steady motor"
       },
       {
         "form": "Heat",
@@ -44,7 +44,7 @@
       "https://www.obsoletesony.com/walkman/tps-l2/",
       "https://data.energizer.com/pdfs/E91_Max_NA.pdf"
     ],
-    "notes": "The TPS-L2 runs on two 1.5 V AA cells (3 V). No published current draw was found. Estimate: about 150 mA while playing (cassette players of the period drew roughly 100-200 mA, most of it for the capstan motor), giving 0.45 W. Tape motion and headphone sound outputs are estimates; most of the battery's energy ends as heat in the motor and electronics. Input revised to 0.6 W: Sony manual gives about 8 hours on alkaline AA cells, about 4.8 Wh / 8 h. Tape drive about 0.02-0.05 W; sound at the ears about 0.1 mW. Independent blind check, 2026-12-04.",
+    "notes": "The TPS-L2 runs on two 1.5 V AA cells (3 V). Sony's manual gives about 8 hours of continuous play on alkaline AA cells; two cells hold about 4.8 Wh at this drain (Energizer E91 data), so the average draw is about 0.6 W (about 200 mA). Tape drive work about 0.02-0.05 W (estimate), which ends as friction heat, so it is counted as waste: the machine's job is sound. Headphone drive at normal volume about 1 mW electrical; at 1-10% headphone efficiency that is about 0.1 mW of sound (estimate). The manual rates the amplifier at 15 mW per channel at full volume. Matches an independent blind estimate (data/verify).",
     "estimate": true
   },
   "day": {
@@ -112,24 +112,26 @@
         21
       ]
     ],
-    "total_weight": "about 0.9 lb (0.4 kg) without batteries and headphones",
+    "total_weight": "about 0.86 lb (390 g)",
     "sources": [
+      "https://www.obsoletesony.com/walkman/tps-l2/",
       "https://radiomuseum.org/r/sony_soundabout_orig_walkman_t.html",
       "https://en.wikipedia.org/wiki/TPS-L2"
     ],
-    "notes": "Weight and the full metal case are from Radiomuseum; Wikipedia describes a metal-cased blue-and-silver body. Split is an estimate: aluminum case; steel flywheel, chassis and screws; plastic buttons, cassette door window and internal parts; copper in the motor and wiring; rubber drive belt and pinch roller; circuit board, magnets, tape head and electronic parts in Other.",
+    "notes": "Weight 390 g from Obsolete Sony's spec table (it does not say whether batteries are included). Wikipedia describes a metal-cased blue-and-silver body. Split is an estimate: aluminum case; steel flywheel, chassis and screws; plastic buttons, cassette door window and internal parts; copper in the motor and wiring; rubber drive belt and pinch roller; circuit board, magnets, tape head and electronic parts in Other.",
     "estimate": true,
-    "weight_lb": 0.9
+    "weight_lb": 0.86
   },
   "price": {
     "year": 1980,
     "nominal_usd": 200,
     "today_usd": 780,
     "cpi_note": "BLS CPI-U annual average, 1980 (82.4) -> 2025 (about 322; October 2025 data missing, 11-month average 321.9)",
-    "what": "One new unit",
+    "what": "One new unit, US list price at launch",
     "sources": [
       "https://www.computerworld.com/article/1601672/happy-birthday-the-walkman-turns-30.html",
-      "https://engadget.com/2318873/how-much-sony-walkman-cost-1980-vs-2026"
+      "https://engadget.com/2318873/how-much-sony-walkman-cost-1980-vs-2026",
+      "https://en.wikipedia.org/wiki/Walkman"
     ]
   },
   "patent": {
@@ -143,11 +145,11 @@
   },
   "how_it_works": "A small motor spins a heavy flywheel and a thin steel shaft called the capstan, which pinches the tape against a rubber roller and pulls it past the playback head at a steady 4.76 cm per second. The tape's coating holds a magnetic pattern; as it slides past the head it induces a tiny voltage that follows the music. A battery-powered amplifier boosts that voltage just enough to drive a pair of lightweight headphones. There is no speaker, which is why it can run for hours on two AA cells.",
   "clue_notes": [
-    "Under a watt drawn from batteries, with a little motion and a trace of sound, points to a small battery-powered device that moves something while making sound for one listener.",
+    "Under a watt drawn from batteries, nearly all lost as heat with a trace of sound, points to a small battery-powered device that plays music for one listener.",
     "Short blocks of use spread across the commute, lunch and an evening jog say it travels with its owner through the day.",
     "A light machine whose biggest material is aluminum suggests a compact metal-cased gadget, not a household appliance.",
     "Several hundred of today's dollars made it a pricey personal gadget, more than a typical radio.",
-    "Clipped to a belt with headphones on narrows it to personal, portable music.",
+    "Carried on a belt during the walk to work narrows it to personal, portable music.",
     "The patent drawing shows a player, amplifiers and batteries mounted on a belt to feed headphones: music you wear."
   ],
   "fun_fact": "Sony expected to sell about 5,000 a month and sold more than 30,000 in the first two months.",

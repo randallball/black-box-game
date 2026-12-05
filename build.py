@@ -129,8 +129,8 @@ for i, slug in enumerate(ORDER):
         'year': int(r['first_built']['year']), 'yearWhat': clean(r['first_built']['what']),
         'setting': r['setting'], 'settingDetail': clean(r['setting_detail']),
         'energy': {'mode': clean(e['mode']), 'ins': merge(ins), 'outs': merge(outs)},
-        'day': {'measure': 'Power produced' if r['day'].get('produces') else 'Power going in',  # same words for all: the research caption named the source (wall, battery, grid)
-                 'produces': bool(r['day'].get('produces')), 'runs': runs},
+        'day': {'produces': bool(r['day'].get('produces')), 'runs': runs,
+                'pulses': sorted({(float(c['on_watts']), float(c['pulse_seconds'])) for c in r['day'].get('cycles', []) if c.get('pulse_seconds')})},
         'peak': peak,
         'weightLb': float(r['materials']['weight_lb']),
         'materials': mats,

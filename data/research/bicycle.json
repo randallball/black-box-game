@@ -13,20 +13,20 @@
     "ins": [
       {
         "form": "Motion",
-        "watts": 118,
+        "watts": 110,
         "label": "pushed by a person"
       }
     ],
     "outs": [
       {
         "form": "Motion",
-        "watts": 112,
+        "watts": 105,
         "useful": true,
         "label": "moving the rider forward"
       },
       {
         "form": "Heat",
-        "watts": 6,
+        "watts": 5,
         "useful": false,
         "label": "friction in moving parts"
       }
@@ -35,7 +35,7 @@
       "https://en.wikipedia.org/wiki/Bicycle_performance",
       "https://www.sciencedaily.com/releases/1999/08/990819180058.htm"
     ],
-    "notes": "Physics estimate. Rider 80 kg plus 18 kg bike on a flat road at 6 m/s (about 13 mph). Power at the wheel: rolling resistance 0.006 x 98 x 9.81 x 6 = 35 W plus air drag 0.5 x 1.2 x 0.6 m2 x 6^3 = 78 W, about 112 W. Drivetrain loss 5% (Wikipedia: derailleur systems lose 1-7%; Johns Hopkins chain tests) gives 118 W from the rider. The useful output is the motion that carries the rider; at steady speed it is spent against air and tires.",
+    "notes": "Physics estimate, set to the 110 W the day trace shows for flat riding. Rider 80 kg plus 18 kg bike on a flat road. Power at the wheel = rolling resistance 0.006 x 98 x 9.81 x v plus air drag 0.5 x 1.2 x 0.6 m2 x v^3; 105 W at the wheel gives v of about 5.8 m/s (21 km/h, 13 mph): rolling 34 W plus air 71 W. Drivetrain efficiency about 95.5% (Wikipedia: derailleur systems lose 1-7%; Johns Hopkins chain tests found 81-98.6%, lower at moderate power), so 5 W of the rider's 110 W is lost as friction heat. An independent blind check got 100 W in and 96% efficiency. The useful output is the motion that carries the rider; at steady speed it is spent against air and tires.",
     "estimate": true
   },
   "day": {

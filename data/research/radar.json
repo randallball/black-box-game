@@ -27,7 +27,7 @@
       {
         "form": "Motion",
         "watts": 2000,
-        "useful": true,
+        "useful": false,
         "label": "turning a large part"
       },
       {
@@ -88,8 +88,8 @@
   "price": {
     "year": 1995,
     "nominal_usd": 5400000,
-    "today_usd": 11100000,
-    "cpi_note": "BLS CPI-U annual average, 1995 (152.4) -> 2024 (313.689)",
+    "today_usd": 11400000,
+    "cpi_note": "BLS CPI-U annual average, 1995 (152.4) -> 2025 (about 322.1)",
     "what": "One complete system, bought by an air cargo company",
     "sources": [
       "https://aviationweek.com/westinghouse-wins-first-commercial-atc-radar-contract"
@@ -106,7 +106,7 @@
   },
   "how_it_works": "A tube called a klystron fires short, powerful bursts of microwaves, about a thousand times a second. A large curved antenna, turning every few seconds, aims them in a narrow beam and listens for echoes between bursts. The time an echo takes to come back gives the distance to an aircraft, and the antenna's direction gives its bearing. A computer filters out echoes from buildings and hills, and a second channel maps rain.",
   "clue_notes": [
-    "Electricity in and invisible radio waves out, sent as short bursts whose peak is a thousand times the average, points to a pulsed transmitter.",
+    "About 30 kilowatts of electricity in, with only a few percent leaving as invisible radio waves and a little more turning something large, while the rest becomes heat, points to a big electronic transmitter that works around the clock.",
     "A flat, steady draw around the clock fits equipment that can never switch off because people depend on it all the time.",
     "Mostly steel and aluminum, with copper in the power gear, fits a large turning metal antenna and an equipment shelter.",
     "Over ten million of today's dollars for one unit marks it as government or industrial infrastructure.",

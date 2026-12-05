@@ -71,6 +71,66 @@
         "label": "ready track, coupling to the train"
       },
       {
+        "start": "06:00",
+        "end": "07:15",
+        "watts": 22400000,
+        "label": "running on level track"
+      },
+      {
+        "start": "07:15",
+        "end": "07:45",
+        "watts": 25500000,
+        "label": "pulling hard up a grade"
+      },
+      {
+        "start": "07:45",
+        "end": "08:45",
+        "watts": 1900000,
+        "label": "in a siding, waiting for other trains to pass"
+      },
+      {
+        "start": "08:45",
+        "end": "09:45",
+        "watts": 22400000,
+        "label": "running on level track"
+      },
+      {
+        "start": "09:45",
+        "end": "10:15",
+        "watts": 1900000,
+        "label": "stopped for water"
+      },
+      {
+        "start": "10:15",
+        "end": "11:15",
+        "watts": 22400000,
+        "label": "running on level track"
+      },
+      {
+        "start": "11:15",
+        "end": "11:45",
+        "watts": 25500000,
+        "label": "pulling hard up a grade"
+      },
+      {
+        "start": "11:45",
+        "end": "12:45",
+        "watts": 1900000,
+        "label": "in a siding, waiting for other trains to pass"
+      },
+      {
+        "start": "12:45",
+        "end": "13:30",
+        "watts": 22400000,
+        "label": "running on level track"
+      },
+      {
+        "start": "13:30",
+        "end": "14:00",
+        "watts": 1900000,
+        "label": "drifting down into the terminal"
+      },
+      {
         "start": "14:00",
         "end": "15:00",
         "watts": 1900000,
@@ -83,22 +143,13 @@
         "label": "fire cleaned and dumped at the ash pit"
       }
     ],
-    "cycles": [
-      {
-        "start": "06:00",
-        "end": "14:00",
-        "on_min": 20,
-        "off_min": 40,
-        "on_watts": 25500000,
-        "off_watts": 6000000
-      }
-    ],
+    "cycles": [],
     "produces": false,
     "sources": [
       "https://en.wikipedia.org/wiki/USRA_Light_Mikado",
       "https://forum.trains.com/t/the-units-and-measure-of-steam-locomotive-thermal-efficiency/317259"
     ],
-    "notes": "Estimate. Banked fire about 200 lb coal/hr, fire-up about 1,000 lb/hr, standing about 500 lb/hr, level running and waiting in sidings about 1,575 lb/hr (6 MW), hard pulling on grades 6,700 lb/hr. The eight road hours burn about 26,000 lb (13 short tons), inside the tender's 16-tonne coal capacity.",
+    "notes": "Estimate. Coal at about 13,000 Btu/lb: banked fire about 200 lb/hr (0.76 MW), fire-up about 1,000 lb/hr (3.8 MW), standing in sidings or at stops about 500 lb/hr (1.9 MW), level running at about 1,500 drawbar hp about 5,900 lb/hr (22.4 MW, the energy-flow case), hard pulling on grades about 6,700 lb/hr (25.5 MW). Eight road hours with only about five of them moving, since freight trains of the period spent long spells in sidings. The road hours burn about 30,000 lb (15 short tons), inside the tender's 16-tonne (17.6 short ton) coal capacity. Review 2026-12-04: the earlier trace drew level running at 6 MW, a quarter of the 22.4 MW level-track energy flow; rebuilt so the two agree.",
     "estimate": true
   },
   "peak_watts": 25500000,
@@ -139,7 +190,7 @@
       "https://www.asterhobby.com/pdf/railwayhistory/2017_18_USRA_Mikado.pdf",
       "https://data.bls.gov/timeseries/CUUR0000SA0?years_option=all_years"
     ],
-    "notes": "The $53,600 figure comes from a model maker's history sheet and has no primary citation; I could not confirm it in USRA records. Year taken as 1919, mid-production of the original USRA orders.",
+    "notes": "The $53,600 original cost is stated in the Aster Hobby USRA Mikado history sheet ('originally cost $53,600'), a secondary source; I could not confirm it in USRA records. Year taken as 1919, mid-production of the original USRA orders.",
     "estimate": true
   },
   "patent": {
@@ -151,7 +202,7 @@
     "drawing_description": "Side view of an early locomotive, long and low, facing left. A horizontal boiler barrel runs most of the length with a tall smokestack at the front and a raised firebox and footplate at the rear. Underneath, a row of wheels: two fore driving wheels near the front and one larger hind driving wheel toward the rear, all drawn as plain circles with spokes. The steam cylinder M sits low and slanted at the front, drawn as a long rectangle with flanges. From it the piston rod N runs back to a crosshead slide O on guide bars. A long connecting rod K runs from the slide back to a crank pin on the hind wheel. Two coupling rods L, L run forward from the hind wheel to the two fore wheels. Above the fore wheels, a short horizontal vibrating bar C spans their axle boxes and is hung from the frame by a pivot pin A at its middle (point B), so the two wheels can rise and fall like a seesaw. Callouts: M cylinder, N piston rod, O slide, K connecting rod, L coupling rods, A pivot pin, C vibrating bar. The patent text was read in OCR form; wheel count and boiler details should be checked against the drawing sheet.",
     "url": "https://patents.google.com/patent/US2759A/en"
   },
-  "how_it_works": "A fire of coal heats water in a long boiler until it becomes high-pressure steam. The steam pushes pistons back and forth inside two cylinders, and rods turn that push into the rotation of the big driving wheels. Spent steam blasts up the smokestack, which pulls air through the fire and keeps it burning hot. Only about one part in sixteen of the coal's energy ends up pulling the train; the rest leaves as hot smoke and steam.",
+  "how_it_works": "A fire of coal heats water in a long boiler until it becomes high-pressure steam. The steam pushes pistons back and forth inside two cylinders, and rods turn that push into the rotation of the big driving wheels. Spent steam blasts up the smokestack, which pulls air through the fire and keeps it burning hot. Only about one part in twenty of the coal's energy ends up pulling the train; the rest leaves as hot smoke and steam.",
   "clue_notes": [
     "Tens of megawatts of fuel go in, and only about five percent comes out as motion, a sign of an old, hot, inefficient heat engine.",
     "The trace starts before dawn with a slow warm-up and ends with the fire being dumped, a machine that needs hours of tending and burns fuel even while standing.",
