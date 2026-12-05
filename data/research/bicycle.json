@@ -9,36 +9,24 @@
   "setting": "Home",
   "setting_detail": "Kept in the garage or hallway, ridden on the commute",
   "energy": {
-    "mode": "Climbing a steady hill",
+    "mode": "Riding steadily on a flat road",
     "ins": [
       {
         "form": "Motion",
-        "watts": 250,
+        "watts": 118,
         "label": "pushed by a person"
       }
     ],
     "outs": [
       {
-        "form": "Potential",
-        "watts": 209,
-        "useful": true,
-        "label": "climbing the hill"
-      },
-      {
         "form": "Motion",
-        "watts": 11,
-        "useful": false,
-        "label": "pushing air aside"
+        "watts": 112,
+        "useful": true,
+        "label": "moving the rider forward"
       },
       {
         "form": "Heat",
-        "watts": 18,
-        "useful": false,
-        "label": "rolling friction"
-      },
-      {
-        "form": "Heat",
-        "watts": 12,
+        "watts": 6,
         "useful": false,
         "label": "friction in moving parts"
       }
@@ -47,7 +35,7 @@
       "https://en.wikipedia.org/wiki/Bicycle_performance",
       "https://www.sciencedaily.com/releases/1999/08/990819180058.htm"
     ],
-    "notes": "Physics estimate. Rider 80 kg plus 18 kg bike on a 7% grade. Drivetrain loss 5% (Wikipedia: derailleur systems lose 1-7%; Johns Hopkins chain tests). 237.5 W at the wheel balances gravity 98 x 9.81 x 0.07 x v, rolling resistance with Crr 0.006, and air drag with CdA 0.6 m2 at v = 3.1 m/s: gravity 209 W, rolling 18 W, air 11 W.",
+    "notes": "Physics estimate. Rider 80 kg plus 18 kg bike on a flat road at 6 m/s (about 13 mph). Power at the wheel: rolling resistance 0.006 x 98 x 9.81 x 6 = 35 W plus air drag 0.5 x 1.2 x 0.6 m2 x 6^3 = 78 W, about 112 W. Drivetrain loss 5% (Wikipedia: derailleur systems lose 1-7%; Johns Hopkins chain tests) gives 118 W from the rider. The useful output is the motion that carries the rider; at steady speed it is spent against air and tires.",
     "estimate": true
   },
   "day": {
@@ -166,9 +154,9 @@
     "drawing_description": "Side view of a pedal velocipede facing left, on a ground line. Two spoked wheels of nearly equal size, the forward wheel A slightly larger, sit one in front of the other, each drawn as a circle with a thick tire and about twelve straight spokes. A single bar C, like a long flattened arch, runs over the top of both wheels and connects them, with short downward arms at each end reaching the wheel axles. On top of bar C, near its middle, a saddle-seat H rests on a flat spring I that curves up from the bar. At the front, the forward wheel turns in a fork whose top carries a crosswise handlebar D, D with a grip at each end. On the hub of the forward wheel, short crank arms E carry small rocking treadles F (pedals). Callouts: A front drive wheel, B rear wheel, C connecting bar, D handles, E cranks, F treadles, H seat, I spring. Wheel spokes and proportions are inferred; check against the drawing sheet.",
     "url": "https://patents.google.com/patent/US59915A/en"
   },
-  "how_it_works": "The rider pushes pedals around on cranks, and a chain carries that turning to a sprocket on the rear wheel. A derailleur shifts the chain between sprockets of different sizes so the rider can trade speed for easier pedaling on hills. Steel tubes hold the rider up over two narrow wheels, and the bike stays upright through steering and forward motion. About 95 percent of the rider's effort reaches the rear wheel; most of it then goes into climbing hills, pushing air aside and flexing the tires.",
+  "how_it_works": "The rider pushes pedals around on cranks, and a chain carries that turning to a sprocket on the rear wheel. A derailleur shifts the chain between sprockets of different sizes so the rider can trade speed for easier pedaling on hills. Steel tubes hold the rider up over two narrow wheels, and the bike stays upright through steering and forward motion. About 95 percent of the rider's effort reaches the rear wheel; on a flat road most of it goes into pushing air aside, and the rest into flexing the tires.",
   "clue_notes": [
-    "The only input is human effort as motion, a few hundred watts at most, and most of it goes into lifting weight up a hill.",
+    "The only input is human effort as motion, about a hundred watts, and nearly all of it comes back out as motion that carries the rider forward.",
     "Two short bursts near 8 in the morning and 5:30 in the evening, a pattern that matches a trip to work and back.",
     "Almost all steel, with some rubber, and light enough to lift with one hand.",
     "A few hundred of today's dollars.",
