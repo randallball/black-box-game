@@ -20,13 +20,13 @@
     "outs": [
       {
         "form": "Light",
-        "watts": 1200,
+        "watts": 890,
         "useful": true,
         "label": "radio waves absorbed by what's inside"
       },
       {
         "form": "Heat",
-        "watts": 248,
+        "watts": 558,
         "useful": false,
         "label": "electronics losses"
       },
@@ -45,9 +45,10 @@
     ],
     "sources": [
       "https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-sn686sazh/",
-      "https://shop.panasonic.com/products/1-2-cu-ft-inverter-microwave-1200w-nn-sn686sr"
+      "https://shop.panasonic.com/products/1-2-cu-ft-inverter-microwave-1200w-nn-sn686sr",
+      "https://www.govinfo.gov/content/pkg/FR-2010-07-22/html/2010-17773.htm"
     ],
-    "notes": "Input 1,480 W and rated output 1,200 W are Panasonic specs (81% on paper). The 1,200 W rating comes from the IEC water-heating test, which is generous; a DOE-style test on smaller loads gives about 40% oven efficiency. The split of the remaining 280 W between heat, fan and lamp is an estimate.",
+    "notes": "Input 1,480 W and rated output 1,200 W are Panasonic specs (81% on paper). The 1,200 W rating comes from the IEC water-heating test, which is generous; a DOE-style test on smaller loads gives about 40% oven efficiency. The split of the remaining 280 W between heat, fan and lamp is an estimate. Useful output set to 60% of input, from DOE tests of 53 ovens with a water load (55 to 62%, Federal Register 2010-07-22), rather than the 1,200 W cooking-power label. Independent blind check, 2026-12-04.",
     "estimate": true
   },
   "day": {
@@ -153,7 +154,7 @@
   },
   "how_it_works": "A tube called a magnetron turns electricity into microwaves, radio waves about 12 cm long. A metal box keeps the waves inside, and the mesh in the door blocks them while letting you see through. The waves make water molecules in the food twist back and forth billions of times a second, and that motion becomes heat. A turntable moves the food so it heats more evenly.",
   "clue_notes": [
-    "Electricity goes in and most comes out as invisible light, here microwaves, that the food soaks up.",
+    "Electricity goes in and more than half comes out as invisible light, here microwaves, that the food soaks up.",
     "Long flat at almost nothing, then short bursts of about 1,500 W lasting a few minutes at meal times.",
     "Mostly a steel box with a glass plate inside and some plastic.",
     "A couple of hundred dollars: a small, cheap appliance.",

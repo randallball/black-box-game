@@ -1,0 +1,14 @@
+{"slug": "phonograph", "unit": "KLH Model Eleven portable stereo phonograph (1964), Garrard changer, transistor amplifier, detachable speakers",
+ "mode": "Playing an LP at 33 1/3 rpm at living-room volume, about 0.5 W average electrical audio per channel.",
+ "ins": [{"form": "Electricity", "watts": 20}],
+ "outs": [
+  {"form": "Sound", "watts": 0.01, "useful": true, "what": "music from the two 4.5-inch speakers"},
+  {"form": "Motion", "watts": 1, "useful": false, "what": "turning the platter and record against bearing and stylus drag"},
+  {"form": "Heat", "watts": 18.99, "useful": false, "what": "changer motor losses, amplifier transistors and power transformer, speaker voice coils"}
+ ],
+ "efficiency": 0.0005,
+ "efficiency_source": "No published efficiency or line draw found for the Model Eleven. Radiomuseum (https://radiomuseum.org/r/klh_eleven.html) lists a 30 W (peak) all-transistor amplifier, Garrard AT-6 changer, 105-125 V AC. Speaker efficiency ~1% is a typical figure for small direct-radiator speakers, not a cited test.",
+ "rated_input_watts": null,
+ "sources": ["https://radiomuseum.org/r/klh_eleven.html", "https://www.manualslib.com/manual/1156154/Garrard-401.html?page=6", "https://hifinews.com/content/garrard-301-advanced-lab-report"],
+ "notes": "Estimate. Changer motor ~12 W by analogy with Garrard 401 (approx 12 W) and 301 (16 W max); AT-6 figure not found. Class-B germanium amplifier at ~1 W total audio out draws ~6-8 W including idle current and transformer losses. Total ~20 W. Sound = 1 W electrical x ~1% speaker efficiency = 0.01 W. Platter mechanical work ~1 W ends as friction heat. Sum 20.0 W.",
+ "confidence": "low"}

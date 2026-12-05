@@ -1,0 +1,16 @@
+{"slug": "microwave-oven", "unit": "Panasonic NN-SN686S 1.2 cu ft countertop inverter microwave, 1,200 W cooking power",
+ "mode": "Reheating a plate of food or a mug of water at full power (P10) for a few minutes; magnetron running continuously.",
+ "ins": [{"form": "Electricity", "watts": 1480}],
+ "outs": [
+  {"form": "Heat", "watts": 890, "useful": true, "what": "microwaves absorbed by the food, warming it"},
+  {"form": "Heat", "watts": 565, "useful": false, "what": "magnetron anode and inverter losses, blown out the vents; cavity walls"},
+  {"form": "Motion", "watts": 20, "useful": false, "what": "cooling fan air and turntable motor"},
+  {"form": "Light", "watts": 4, "useful": false, "what": "oven interior lamp"},
+  {"form": "Sound", "watts": 1, "useful": false, "what": "fan and transformer hum"}
+ ],
+ "efficiency": 0.60,
+ "efficiency_source": "https://www.govinfo.gov/content/pkg/FR-2010-07-22/html/2010-17773.htm - DOE tested 53 microwave ovens with a water load and found cooking efficiency from 55 to 62 percent (DOE later dropped the test as unrepeatable).",
+ "rated_input_watts": 1480,
+ "sources": ["https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-sn686sazh/", "https://www.govinfo.gov/content/pkg/FR-2010-07-22/html/2010-17773.htm"],
+ "notes": "Panasonic spec page: power consumption 1480 W, cooking power 1200 W. Taken literally that is 1200/1480 = 0.81, but the 1200 W is an IEC water-load rating under favorable conditions (cold water, ideal load). Used DOE's measured 55-62% range, midpoint ~0.60: 0.60*1480 = 888, rounded 890 W into food. Remainder 590 W split: fan+turntable ~20 W, lamp ~4 W (LED or small bulb; its power ends as light then heat), sound ~1 W, rest 565 W heat. Sum 1480. If you accept the nameplate, useful out = 1200 W and waste heat ~255 W.",
+ "confidence": "medium"}

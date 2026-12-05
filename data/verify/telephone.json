@@ -1,0 +1,14 @@
+{"slug": "telephone", "unit": "Western Electric Model 500 rotary dial desk telephone",
+ "mode": "Off-hook during a conversation on a typical loop: ~40 mA DC loop current through a ~200 ohm set",
+ "ins": [{"form": "Electricity", "watts": 0.32}, {"form": "Sound", "watts": 0.00001}],
+ "outs": [
+  {"form": "Electricity", "watts": 0.001, "useful": true, "what": "outgoing voice signal sent down the line by the carbon transmitter"},
+  {"form": "Sound", "watts": 0.00001, "useful": true, "what": "far-end voice from the receiver at the ear"},
+  {"form": "Heat", "watts": 0.31899, "useful": false, "what": "DC loop current heating the carbon transmitter, network and coils"}
+ ],
+ "efficiency": 0.0032,
+ "efficiency_source": "No measured end-to-end figure found. Loop current 20-120 mA and set DC resistance 100-400 ohm from UBC ELEC 4550 lecture notes (https://people.ece.ubc.ca/~edc/4550.jan2014/lectures/lec3.pdf). Bell Labs: 500 set gave ~10 dB better transmit+receive than earlier sets (https://nokia.com/bell-labs/publications-and-media/publications/an-improved-circuit-for-the-telephone-set).",
+ "rated_input_watts": null,
+ "sources": ["https://people.ece.ubc.ca/~edc/4550.jan2014/lectures/lec3.pdf", "https://nokia.com/bell-labs/publications-and-media/publications/an-improved-circuit-for-the-telephone-set", "https://mirror.tipsy.coffee/packages/cios-dhitechnical/TheTelecomArchive_Mirror/852-220-100_I1.pdf"],
+ "notes": "DC power in set = I^2 R = 0.04^2 x 200 = 0.32 W from the 48 V central-office battery. Talker voice into mouthpiece ~10 uW (conversational speech power, Fletcher-era figure; no URL checked). Carbon transmitter acts as an amplifier: it modulates the DC to send ~1 mW of voice signal (estimate). Incoming voice signal (~uW-mW) is inside the electricity input; receiver sound ~10 uW (estimate). Efficiency = (0.001+0.00001)/0.32001 = 0.32%. Nearly all input becomes heat. Sum matches input.",
+ "confidence": "low"}

@@ -16,6 +16,14 @@ ORDER = [  # puzzle number = position + 1
 FORMS = {'Electricity', 'Chemical', 'Heat', 'Light', 'Motion', 'Potential', 'Sound', 'Nuclear'}
 MATS = {'Steel', 'Iron', 'Aluminum', 'Copper', 'Lead', 'Plastic', 'Rubber', 'Glass', 'Wood', 'Concrete', 'Silicon', 'Foam', 'Other'}
 SETTINGS = {'Home', 'Office', 'Factory', 'Farm', 'Carried', 'Hospital or lab', 'Infrastructure'}
+# The energy form of each machine's job. Its useful outputs must include this form.
+JOB = {
+    'bicycle': 'Motion', 'crt-television': 'Light', 'elevator': 'Potential', 'incandescent-light-bulb': 'Light',
+    'jet-engine': 'Motion', 'microwave-oven': 'Light', 'nuclear-reactor': 'Electricity', 'phonograph': 'Sound',
+    'photocopier': 'Heat', 'portable-cassette-player': 'Sound', 'radar': 'Light', 'refrigerator': 'Heat',
+    'solar-panel': 'Electricity', 'steam-locomotive': 'Motion', 'telephone': 'Electricity', 'tractor': 'Motion',
+    'typewriter': 'Motion', 'washing-machine': 'Motion', 'wind-turbine': 'Electricity', 'x-ray-machine': 'Light',
+}
 BANNED = ['—', 'revolutionary', 'iconic', 'seamless', 'game-changing', 'game changer', 'amazing', 'incredible', 'delve', 'testament to']
 
 errors, warns = [], []
@@ -53,6 +61,15 @@ def runs_from_day(slug, day):
             runs.append([s, m, round(d[s], 4)]); s = m
     return runs, max(abs(v) for v in d)
 
+def merge(rows):
+    """Join flows that share a form (and useful/wasted status): the clue shows no labels, so twin bands look like a mistake."""
+    out = {}
+    for r in rows:
+        k = (r[0], r[2] if len(r) == 4 else None)
+        if k in out: out[k][1] = round(out[k][1] + r[1], 6); out[k][-1] = ''
+        else: out[k] = list(r)
+    return list(out.values())
+
 def clean(s):
     return re.sub(r'\s+', ' ', str(s)).strip().rstrip('.')
 
@@ -80,10 +97,14 @@ for i, slug in enumerate(ORDER):
     ti, to = sum(x[1] for x in ins), sum(x[1] for x in outs)
     if abs(ti - to) > 0.03 * ti: err(slug, f'energy in {ti:g} W != out {to:g} W')
     if not any(x[2] for x in outs): err(slug, 'no useful output')
+    if slug not in JOB: err(slug, 'add its job energy form to JOB')
+    elif not any(x[2] and x[0] == JOB[slug] for x in outs): err(slug, f'no useful {JOB[slug]} output')
 
     runs, trace_peak = runs_from_day(slug, r['day'])
     peak = float(r['peak_watts'])
     if not (0.5 <= trace_peak / peak <= 2): warn(slug, f'trace peak {trace_peak:g} vs peak_watts {peak:g}')
+    if not r['day'].get('produces') and not (0.25 * peak <= ti <= 1.05 * peak):
+        err(slug, f'energy-flow input {ti:g} W does not fit the day trace peak {peak:g} W')
 
     mats = [[m, int(p)] for m, p in r['materials']['split'] if int(p) > 0]
     for m, _ in mats:
@@ -107,7 +128,7 @@ for i, slug in enumerate(ORDER):
         'id': slug, 'name': r['name'], 'unit': clean(r['unit']),
         'year': int(r['first_built']['year']), 'yearWhat': clean(r['first_built']['what']),
         'setting': r['setting'], 'settingDetail': clean(r['setting_detail']),
-        'energy': {'mode': clean(e['mode']), 'ins': ins, 'outs': outs},
+        'energy': {'mode': clean(e['mode']), 'ins': merge(ins), 'outs': merge(outs)},
         'day': {'measure': clean(r['day']['measure']), 'produces': bool(r['day'].get('produces')), 'runs': runs},
         'peak': peak,
         'weightLb': float(r['materials']['weight_lb']),

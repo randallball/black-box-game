@@ -1,0 +1,14 @@
+{"slug": "portable-cassette-player", "unit": "Sony Walkman TPS-L2 (1979-1981), on headphones",
+ "mode": "Playing a cassette at normal listening volume on the supplied MDR-3L2 headphones, fresh alkaline AA cells.",
+ "ins": [{"form": "Chemical", "watts": 0.6}],
+ "outs": [
+  {"form": "Sound", "watts": 0.0001, "useful": true, "what": "music at the ears from the headphones"},
+  {"form": "Motion", "watts": 0.02, "useful": false, "what": "pulling tape past the head and turning the reels and flywheel"},
+  {"form": "Heat", "watts": 0.5799, "useful": false, "what": "motor losses, belt and capstan friction, amplifier, battery internal resistance"}
+ ],
+ "efficiency": 0.0002,
+ "efficiency_source": "Sony TPS-L2 operating instructions (https://www.manualslib.com/manual/4373821/Sony-Tps-L2.html): about 8 hours continuous play on alkaline AM3 (AA) cells; output 15 mW x 2 at 10% distortion. No efficiency figure published; computed.",
+ "rated_input_watts": null,
+ "sources": ["https://www.manualslib.com/manual/4373821/Sony-Tps-L2.html", "https://www.obsoletesony.com/walkman/tps-l2/", "https://data.energizer.com/pdfs/E91_Max_NA.pdf"],
+ "notes": "Two alkaline AA cells hold ~2.4 Wh each at a ~250 mA drain (Energizer E91 chart; exact value at 250 mA not read), ~4.8 Wh total / 8 h = 0.6 W average. Headphone drive at normal volume ~1 mW electrical; headphone acoustic efficiency ~1-10% gives 0.00001-0.0001 W sound, used 0.0001. Tape transport mechanical work ~0.02 W, all ends as friction heat. Most energy goes to the motor and its speed regulation. Sum 0.6 W.",
+ "confidence": "medium"}

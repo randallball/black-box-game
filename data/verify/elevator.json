@@ -1,0 +1,14 @@
+{"slug": "elevator", "unit": "Gearless electric traction passenger elevator, 3,500 lb capacity, 350 ft/min, 10-story office building (typical current US unit)",
+ "mode": "Car carrying its full rated load (3,500 lb) upward at rated speed 350 ft/min, steady running (not accelerating). Counterweight = car + 40% of rated load.",
+ "ins": [{"form": "Electricity", "watts": 20500}],
+ "outs": [
+  {"form": "Potential", "watts": 16600, "useful": true, "what": "raising the unbalanced load (60% of 3,500 lb) against gravity"},
+  {"form": "Heat", "watts": 3890, "useful": false, "what": "motor and drive losses, sheave/rope bending and guide friction"},
+  {"form": "Sound", "watts": 10, "useful": false, "what": "machine and hoistway noise"}
+ ],
+ "efficiency": 0.81,
+ "efficiency_source": "https://vacriteria.tpub.com/dmathosp/dmathosp0020.htm - VA elevator design criteria: HP = capacity x FPM / (33,000 x eff), 'GEARLESS EFFICIENCY - 90%', counterbalance = cage + 40% of rated load (net load 60%). Motor ~93% and drive ~97% added by me (Meidensha reports >=94% motor efficiency at rated output).",
+ "rated_input_watts": null,
+ "sources": ["https://vacriteria.tpub.com/dmathosp/dmathosp0020.htm", "https://vantageelevation.com/wp-content/uploads/2025/03/25620-Vantage-GL-171X-Flyer_02142025.pdf", "https://www.meidensha.co.jp/rd/rd_02/rd_02_02/rd_02_02_01/rd_02_02_01_01/pdf/article-201202-0008.pdf"],
+ "notes": "Net load 0.6 x 3,500 = 2,100 lb = 9,341 N; 350 fpm = 1.778 m/s; lift power = 16.6 kW (22.3 hp). Mechanical 90% -> 18.45 kW at motor shaft; motor 93% -> 19.84 kW; drive 97% -> 20.45 kW, rounded 20.5 kW. Cross-check: Vantage GL171X flyer (via search summary; PDF returned 403 to fetch) lists 3,500 lb @ 350 fpm at ~18.9 hp, 480 V, 25.3 A (~21 kVA), consistent. With 50% counterweight the net load is 1,750 lb and lift power 13.8 kW. Light cars or downward full-load trips regenerate or draw far less; this is the rated-load operating point.",
+ "confidence": "medium"}

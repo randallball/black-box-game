@@ -1,0 +1,14 @@
+{"slug": "nuclear-reactor", "unit": "Callaway Unit 1, Missouri: Westinghouse four-loop pressurized water reactor, about 1,190 MWe",
+ "mode": "Steady full power: reactor at licensed 3,565 MWt, turbine-generator at full load, cooling tower rejecting waste heat.",
+ "ins": [{"form": "Nuclear", "watts": 3565000000}],
+ "outs": [
+  {"form": "Electricity", "watts": 1215000000, "useful": true, "what": "net power sent to the grid"},
+  {"form": "Heat", "watts": 2290000000, "useful": false, "what": "condenser heat rejected through the cooling tower"},
+  {"form": "Electricity", "watts": 60000000, "useful": false, "what": "station's own loads (reactor coolant pumps, feedwater pumps, fans); ends as heat in the plant"}
+ ],
+ "efficiency": 0.341,
+ "efficiency_source": "https://world-nuclear.org/nuclear-reactor-database/details/CALLAWAY-1 - World Nuclear Association: thermal capacity 3565 MWt, net 1215 MWe, gross 1275 MWe. 1215/3565 = 0.341 net.",
+ "rated_input_watts": 3565000000,
+ "sources": ["https://world-nuclear.org/nuclear-reactor-database/details/CALLAWAY-1", "https://www.nukeworker.com/maps/facility/callaway.html", "https://www.nrc.gov/docs/ML2608/ML26089A069.pdf"],
+ "notes": "Gross 1275 MWe - net 1215 MWe = 60 MW house load. Heat = 3565 - 1275 = 2290 MW. Sum 1215+2290+60 = 3565. Net rating differs by source: NukeWorker lists 1190 MWe (gives 0.334), NRC pages list up to 1236 MWe; Wikipedia's 1279 MWe conflicts with its own infobox. Range of efficiency 0.33-0.35. Sound and light negligible at this scale. Reactor coolant pump heat added to the primary loop (~20 MW) ignored.",
+ "confidence": "high"}

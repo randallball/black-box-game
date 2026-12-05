@@ -1,0 +1,16 @@
+{"slug": "photocopier", "unit": "Xerox 914 plain-paper office copier (1959-1977)",
+ "mode": "Warmed up and copying continuously, about 7 letter-size copies per minute.",
+ "ins": [{"form": "Electricity", "watts": 1500}],
+ "outs": [
+  {"form": "Heat", "watts": 115, "useful": true, "what": "heat absorbed by paper and toner in the radiant fuser, melting toner onto the page"},
+  {"form": "Light", "watts": 5, "useful": true, "what": "exposure lamp light reflected off the original onto the drum"},
+  {"form": "Motion", "watts": 20, "useful": true, "what": "turning the selenium drum and feeding paper"},
+  {"form": "Light", "watts": 15, "useful": false, "what": "lamp light not reaching the drum"},
+  {"form": "Heat", "watts": 1345, "useful": false, "what": "fuser heater warming the machine and room, lamp heat, motor and corona supply losses"}
+ ],
+ "efficiency": 0.093,
+ "efficiency_source": "No measured efficiency or power rating for the 914 found. Wikipedia (https://en.wikipedia.org/wiki/Xerox_914) gives 7 copies per minute and the fire-prone radiant fuser; Xerox shipped a 'scorch eliminator' extinguisher. Efficiency is my estimate.",
+ "rated_input_watts": null,
+ "sources": ["https://en.wikipedia.org/wiki/Xerox_914", "https://www.copytechnet.com/forum/technical-forums/copier-technical-discussion/xerox/106570-xerox-914-keeps-catching-paper-on-fire-in-the-fuser-area", "https://support.xerox.com/en-us/article/KB0220517"],
+ "notes": "Input 1500 W is an estimate, not sourced: later Xerox desk copiers draw ~700-1550 W running (Xerox 5845/5865 averages 1150/1550 W); an eBay listing describes a Xerox 20 A 125 V outlet for the 914 (could not open), which caps draw near 2.4 kW. Fuser useful heat: 7 sheets/min x 4.5 g x 1.3 J/gK x ~170 K rise / 60 s = ~116 W, rounded 115. Exposure lamps assumed ~200 W electrical, ~10% light (20 W), a quarter reaching drum (5 W). Motors ~150 W in, ~20 W mechanical work on drum and paper. Sound (~0.01 W acoustic) omitted. Sum 1500.",
+ "confidence": "low"}

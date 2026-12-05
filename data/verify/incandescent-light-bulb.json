@@ -1,0 +1,13 @@
+{"slug": "incandescent-light-bulb", "unit": "GE 60-watt soft white A19 incandescent bulb (about 840 lumens)",
+ "mode": "Lit at rated 120 V, steady state.",
+ "ins": [{"form": "Electricity", "watts": 60}],
+ "outs": [
+  {"form": "Light", "watts": 3, "useful": true, "what": "visible light, about 840 lm"},
+  {"form": "Heat", "watts": 57, "useful": false, "what": "infrared radiation plus conduction and convection from the hot glass and base"}
+ ],
+ "efficiency": 0.05,
+ "efficiency_source": "https://en.wikipedia.org/wiki/Incandescent_light_bulb - 'Less than 5% of the energy they consume is converted into visible light; the rest is released as heat'; efficiency table gives 60 W 120 V bulb ~14.5 lm/W, 2.1% luminous efficiency.",
+ "rated_input_watts": 60,
+ "sources": ["https://en.wikipedia.org/wiki/Incandescent_light_bulb"],
+ "notes": "840 lm / 60 W = 14 lm/W. Visible radiant power: a ~2,700 K tungsten spectrum's visible band has ~280 lm per visible watt, so 840/280 = 3.0 W = 5%. The 2.1% figure is luminous efficiency (lm/W divided by 683), which weights by eye sensitivity and is not an energy fraction; do not use it as the watts of light. Infrared counted as Heat per the form definitions (Light covers radio, microwave, X-ray, but IR from a hot filament is heat radiation in common usage). If IR were counted as Light, radiant output would be ~80-90% of input.",
+ "confidence": "high"}

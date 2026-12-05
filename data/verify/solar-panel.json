@@ -1,0 +1,14 @@
+{"slug": "solar-panel", "unit": "Qcells Q.PEAK DUO BLK ML-G10+ 400 W residential module",
+ "mode": "Sunny day on a roof at NMOT conditions: 800 W/m2 irradiance, 20 C air, 1 m/s wind, cells ~43 C",
+ "ins": [{"form": "Light", "watts": 1571}],
+ "outs": [
+  {"form": "Electricity", "watts": 300, "useful": true, "what": "DC power at max power point"},
+  {"form": "Light", "watts": 80, "useful": false, "what": "sunlight reflected off glass and cells (~5%)"},
+  {"form": "Heat", "watts": 1191, "useful": false, "what": "absorbed sunlight not converted; module runs ~20 C above air"}
+ ],
+ "efficiency": 0.191,
+ "efficiency_source": "https://www.greentechrenewables.com/product/qcells-400w-132-half-cell-blkblk-solar-panel-qpeak-duo-blk-ml-g10-400 : 400 W STC, 20.4% efficiency, 1879 x 1045 mm, PTC 300.1 W; Qcells datasheet family lists NMOT 43+/-3 C and NMOT power 300.1 W for the 400 W class (third-party summary of the 395-415 W sheet).",
+ "rated_input_watts": null,
+ "sources": ["https://www.greentechrenewables.com/product/qcells-400w-132-half-cell-blkblk-solar-panel-qpeak-duo-blk-ml-g10-400", "https://store.solarcellzusa.com/Item Documents/Q.PEAK DUO BLK ML G10+ 405_Specification Sheet.pdf"],
+ "notes": "Area = 1.879 x 1.045 = 1.964 m2. STC check: 400 / (1.964 x 1000) = 20.4%. NMOT input = 1.964 x 800 = 1571 W; output 300.1 W -> 19.1%. Reflection ~5% assumed (AR-coated glass ~2-4% plus cell/frame losses). Rest is heat. Sum 300+80+1191=1571. Rated output 400 W at STC (1000 W/m2, 25 C cell). NMOT 300.1 W mapping is from a summary of the official sheet, not read directly.",
+ "confidence": "high"}

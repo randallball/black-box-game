@@ -1,0 +1,15 @@
+{"slug": "wind-turbine", "unit": "Vestas V47-660 kW three-blade utility turbine",
+ "mode": "Running at rated output, 660 kW, at rated wind speed 15 m/s (sea-level air 1.225 kg/m3)",
+ "ins": [{"form": "Motion", "watts": 3586000}],
+ "outs": [
+  {"form": "Electricity", "watts": 660000, "useful": true, "what": "grid power from the generator"},
+  {"form": "Heat", "watts": 55000, "useful": false, "what": "gearbox, generator, bearing and converter losses"},
+  {"form": "Motion", "watts": 2871000, "useful": false, "what": "wind passing through the rotor disc, wake turbulence, blade pitched to shed power"},
+  {"form": "Sound", "watts": 0.016, "useful": false, "what": "aerodynamic swish and gearbox noise (~102 dB(A) sound power, estimate)"}
+ ],
+ "efficiency": 0.184,
+ "efficiency_source": "https://natlabrockies.github.io/turbine-models/VestasV47_660kW_47.html : NREL turbine model, rated power 660 kW, rated wind speed 15 m/s, rotor diameter 47 m, cut-in 4 m/s, cut-out 25 m/s (data from Tripod Wind Energy power performance test). Efficiency = 660 kW / wind power through swept area.",
+ "rated_input_watts": null,
+ "sources": ["https://natlabrockies.github.io/turbine-models/VestasV47_660kW_47.html", "https://www.thewindpower.net/turbine_power_curve_en_176_vestas_v47-660.php"],
+ "notes": "Swept area pi x 23.5^2 = 1,735 m2. Wind power = 0.5 x 1.225 x 1735 x 15^3 = 3.586 MW. Electrical 660 kW -> Cp_electrical 0.184. Drivetrain assumed ~92% (gearbox ~97%, generator ~96%, ~1% other), so rotor shaft ~715 kW and losses ~55 kW. The rest stays in the air. At rated wind the blades pitch to cap output, so the ratio is far below peak; near 8-9 m/s these turbines reach Cp ~0.4+ (Betz limit 0.593). No public tabulated power curve found to give a mid-wind operating point. Rated wind speed is 14 m/s on thewindpower.net; at 14 m/s wind power is 2.92 MW and ratio 0.23.",
+ "confidence": "medium"}

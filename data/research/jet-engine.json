@@ -9,45 +9,47 @@
   "setting": "Infrastructure",
   "setting_detail": "On a short-haul passenger flight",
   "energy": {
-    "mode": "At full power",
+    "mode": "Cruising at altitude",
     "ins": [
       {
         "form": "Chemical",
-        "watts": 46570000,
+        "watts": 15250000,
         "label": "fuel burned"
       }
     ],
     "outs": [
       {
         "form": "Motion",
-        "watts": 4280000,
+        "watts": 3430000,
         "useful": true,
         "label": "forward push"
       },
       {
         "form": "Motion",
-        "watts": 10670000,
+        "watts": 2480000,
         "useful": false,
         "label": "fast air left behind"
       },
       {
         "form": "Heat",
-        "watts": 31590000,
+        "watts": 9330000,
         "useful": false,
         "label": "hot exhaust"
       },
       {
         "form": "Sound",
-        "watts": 30000,
+        "watts": 10000,
         "useful": false,
         "label": "roar"
       }
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_JT8D",
-      "https://en.wikipedia.org/wiki/Thrust-specific_fuel_consumption"
+      "https://en.wikipedia.org/wiki/Thrust-specific_fuel_consumption",
+      "https://www.fzt.haw-hamburg.de/pers/Scholz/links/Data_for_some_Civil_Gas_Turbine_Engines.html",
+      "https://www.grc.nasa.gov/www/K-12/airplane/sfc.html"
     ],
-    "notes": "JT8D-9 takeoff thrust 14,500 lbf and airflow 144.7 kg/s (Wikipedia). Takeoff TSFC 0.59 lb/lbf/hr is an estimate for a 1960s low-bypass engine (Wikipedia's TSFC table gives 0.519 sea-level static for a later JT8D). Fuel flow 8,555 lb/hr = 1.078 kg/s; at 43.2 MJ/kg (Jet A lower heating value) that is 46.57 MW. At lift-off (77 m/s) thrust taken as about 12,500 lbf (55.6 kN), so useful thrust power = 55.6 kN x 77 m/s = 4.28 MW. Wasted jet kinetic energy = 0.5 x 144.7 kg/s x (55.6 kN / 144.7 kg/s)^2 = 10.67 MW. Sound power about 30 kW (about 165 dB sound power level, estimate). Heat is the remainder.",
+    "notes": "Cruise at about Mach 0.73 and 33,000 ft, about 3,500 lbf thrust per engine. Fuel flow from TSFC 0.80 lb/(lbf h) (sister JT8D-15A lists 0.779 at cruise) at 43 MJ/kg gives 15.25 MW. Useful power = thrust x airspeed (about 220 m/s) = 3.43 MW, 22.5%. Waste split assumes thermal efficiency about 0.39. Independent blind check, 2026-12-04; replaced a takeoff-power case.",
     "estimate": true
   },
   "day": {
@@ -365,7 +367,7 @@
   },
   "how_it_works": "A large fan and a series of compressor blades at the front squeeze incoming air. Fuel is sprayed into the squeezed air and burned, and the hot gas spins turbines that drive the fan and compressors. The gas then rushes out the back, and some of the fan's air bypasses the core and leaves alongside it. Throwing that mass of air backward at high speed pushes the engine, and the airplane, forward.",
   "clue_notes": [
-    "Almost fifty megawatts of fuel go in at full power, and the largest waste is hot, fast exhaust, a sign of something that pushes by throwing gas backward.",
+    "About fifteen megawatts of fuel go in at cruise, and the largest waste is hot, fast exhaust, a sign of something that pushes by throwing gas backward.",
     "Six short bursts of very high power, each followed by a long taper and a gap of zero, like a machine that runs only on trips with stops in between.",
     "Mostly exotic metals in the Other column (titanium and nickel alloys), with steel and a little aluminum, all in a package of about one and a half tons.",
     "A few million of today's dollars for one unit.",

@@ -1,0 +1,15 @@
+{"slug": "steam-locomotive", "unit": "USRA Light Mikado 2-8-2 freight locomotive (1918-1929), coal-fired",
+ "mode": "Pulling a freight train at ~30-35 mph on level track, working steadily at ~1500 drawbar hp",
+ "ins": [{"form": "Chemical", "watts": 22400000}],
+ "outs": [
+  {"form": "Motion", "watts": 1120000, "useful": true, "what": "drawbar pull moving the train"},
+  {"form": "Heat", "watts": 21250000, "useful": false, "what": "exhaust steam up the stack, hot flue gas, unburned coal and ash, boiler radiation, friction"},
+  {"form": "Sound", "watts": 20000, "useful": false, "what": "exhaust chuff, rods, wheels (rough order)"},
+  {"form": "Light", "watts": 10000, "useful": false, "what": "glow from firebox and headlight (rough order)"}
+ ],
+ "efficiency": 0.05,
+ "efficiency_source": "US patent 4425763 (https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4425763): overall efficiency of reciprocating steam locomotives never more than about 8%, averaging about 5%. Trains.com forum threads cite ~6% at the drawbar for late-era US steam (secondary).",
+ "rated_input_watts": null,
+ "sources": ["https://en.wikipedia.org/wiki/USRA_Light_Mikado", "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4425763", "https://forum.trains.com/t/the-units-and-measure-of-steam-locomotive-thermal-efficiency/317259", "https://cs.trains.com/trn/f/740/t/189535.aspx"],
+ "notes": "Tractive effort 54,724 lbf (Wikipedia). Max ~2580 ihp at 37 mph (Trains forum, unsourced). Working point 1500 dhp = 1.12 MW. At 5% overall (1918 design, below late-era 6%), coal energy in = 22.4 MW. Check: coal 13,000 Btu/lb (30.2 MJ/kg) -> 0.74 kg/s, ~5,900 lb/h, ~3.9 lb/dhp-h, in line with period practice. Sound and light are guesses and under 0.2% of input. Sum 1.12+21.25+0.02+0.01 = 22.40 MW.",
+ "confidence": "medium"}

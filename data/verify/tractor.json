@@ -1,0 +1,14 @@
+{"slug": "tractor", "unit": "Farmall H row-crop tractor, gasoline (1939-1953)",
+ "mode": "Engine at full working load on the belt pulley (Nebraska Test 333, Oct 1939, gasoline): 26.2 hp at the belt, 2.3 gal/h gasoline",
+ "ins": [{"form": "Chemical", "watts": 78250}],
+ "outs": [
+  {"form": "Motion", "watts": 19537, "useful": true, "what": "shaft/belt work, 26.2 hp"},
+  {"form": "Heat", "watts": 58713, "useful": false, "what": "exhaust, radiator coolant, engine block, friction"},
+  {"form": "Sound", "watts": 0.03, "useful": false, "what": "engine and exhaust noise (~105 dB(A) sound power, estimate)"}
+ ],
+ "efficiency": 0.25,
+ "efficiency_source": "https://www.tractordata.com/farm-tractors/000/2/9/290-farmall-h-tests.html : Nebraska test (gasoline, Oct 1939) belt power max 26.20 hp, belt fuel use max 2.3 gal/hour. Efficiency computed from these with AFDC gasoline LHV.",
+ "rated_input_watts": null,
+ "sources": ["https://www.tractordata.com/farm-tractors/000/2/9/290-farmall-h-tests.html", "https://afdc.energy.gov/fuels/properties", "https://webarchive.library.unt.edu/web/20120915084148/http://www.eere.energy.gov/afdc/pdfs/fueltable.pdf"],
+ "notes": "Fuel: 2.3 gal/h x 116,090 Btu/gal (gasoline LHV, DOE/AFDC; E0 upper end of AFDC 112,114-116,090 range) x 1055.06 J/Btu / 3600 s = 78,250 W. Output 26.2 hp x 745.7 = 19,537 W. Efficiency 19,537/78,250 = 0.250 (= 11.4 hp-h/gal). Drawbar max 24.17 hp in gear 2; drawbar delivery would be lower than belt because of tire slip and rolling resistance. A forum transcription of the same test reports 14.2 hp at 1.56 gal/h (9.06 hp-h/gal, ~20%) at part load, so 20-25% is the working range. Heat split not resolved (roughly a third exhaust, a third coolant typical for SI engines). Sound is an order-of-magnitude estimate, negligible.",
+ "confidence": "medium"}

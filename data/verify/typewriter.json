@@ -1,0 +1,14 @@
+{"slug": "typewriter", "unit": "Underwood No. 5 manual typewriter, skilled typist",
+ "mode": "Skilled typist at ~60 wpm (5 keystrokes/s), with a carriage return every ~65 characters",
+ "ins": [{"form": "Motion", "watts": 0.42}],
+ "outs": [
+  {"form": "Motion", "watts": 0.12, "useful": true, "what": "typebar strike on ribbon and paper (prints the letter), then carriage step"},
+  {"form": "Heat", "watts": 0.2998, "useful": false, "what": "friction in key levers, linkages, springs, escapement; impact losses"},
+  {"form": "Sound", "watts": 0.0002, "useful": false, "what": "clatter of typebar strikes and bell"}
+ ],
+ "efficiency": 0.29,
+ "efficiency_source": "No measured source found. Estimate from assumed key force and travel; see notes.",
+ "rated_input_watts": null,
+ "sources": ["https://site.xavier.edu/POLT/TYPEWRITERS/underwood5.html", "https://typewriter.boardhost.com/viewtopic.php?pid=24016", "https://www.geocities.ws/practic_2000/repair_quick.htm"],
+ "notes": "No published key-force or key-dip figures for the Underwood No. 5 were found. Assumed ~3 N average force over ~20 mm key travel = 0.06 J per keystroke; 5 strokes/s = 0.30 W. Carriage return lever plus line feed, which also rewinds the carriage mainspring that later drives the escapement, ~1.5 J per line every ~13 s = 0.12 W. Total input ~0.42 W of finger work. Assumed ~30% of input reaches the type face as strike energy. Sound: ~80 dB SPL at 0.5 m radiated over a hemisphere ~0.0002 W. All strike energy ends as heat in paper, ribbon and platen. Order-of-magnitude only.",
+ "confidence": "low"}

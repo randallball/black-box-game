@@ -1,0 +1,14 @@
+{"slug": "refrigerator", "unit": "GE GTE18GTNRWW 17.5 cu ft top-freezer refrigerator (ENERGY STAR, no ice maker)",
+ "mode": "Holding temperature in a ~21 C kitchen, compressor running (on-cycle)",
+ "ins": [{"form": "Electricity", "watts": 100}, {"form": "Heat", "watts": 130}],
+ "outs": [
+  {"form": "Heat", "watts": 130, "useful": true, "what": "heat pulled out of the food compartments and dumped to the kitchen"},
+  {"form": "Heat", "watts": 99.9, "useful": false, "what": "compressor and fan electrical input rejected at condenser"},
+  {"form": "Sound", "watts": 0.1, "useful": false, "what": "compressor hum and fan noise (order 0.1 W or less)"}
+ ],
+ "efficiency": 0.57,
+ "efficiency_source": "Efficiency here = heat removed / total energy in (130/230). Equivalent COP = 130/100 = 1.3 (assumed typical for small hermetic refrigerator compressors at freezer evaporator temps; no model-specific COP published). Annual use from ENERGY STAR: GE GTE18GTN**** top-freezer, auto defrost, no ice maker, 17.5 cu ft, 359 kWh/yr vs federal standard 400 kWh/yr.",
+ "rated_input_watts": null,
+ "sources": ["https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2344566"],
+ "notes": "359 kWh/yr / 8760 h = 41 W average. Assumed compressor duty ~40% -> ~100 W while running (fan included; defrost heater excluded). Heat pumped = COP 1.3 x 100 W = 130 W. Total out to kitchen = 230 W heat. The ENERGY STAR record is for the GTE18GTN**** family, which covers the RWW suffix; exact record ID not confirmed from page text (page did not render). If you prefer COP as the figure, use 1.3.",
+ "confidence": "medium"}

@@ -1,0 +1,14 @@
+{"slug": "washing-machine", "unit": "Whirlpool WTW5057LW 4.7 cu ft top-load washer",
+ "mode": "Normal cycle, cold water, average draw of the machine itself over a ~50 min cycle (fill, agitate, drain, spin)",
+ "ins": [{"form": "Electricity", "watts": 130}],
+ "outs": [
+  {"form": "Motion", "watts": 70, "useful": true, "what": "agitator churning water and clothes; basket spinning water out"},
+  {"form": "Heat", "watts": 59.99, "useful": false, "what": "motor, drive and control-board losses"},
+  {"form": "Sound", "watts": 0.00001, "useful": false, "what": "motor hum, sloshing, spin noise"}
+ ],
+ "efficiency": 0.54,
+ "efficiency_source": "No measured motor efficiency found for this model. Machine-only energy derived from the EnergyGuide label (https://pdf.lowes.com/productdocuments/52eb81ac-c4cd-4af9-ac51-693225cf8083/44123723.pdf : 290 kWh/yr incl. water heating, 6 loads/week) and the common estimate that motor and controls are 10-15% of washer energy, the rest water heating.",
+ "rated_input_watts": null,
+ "sources": ["https://pdf.lowes.com/productdocuments/52eb81ac-c4cd-4af9-ac51-693225cf8083/44123723.pdf", "https://manuals.plus/m/140c33ea363f14ac8ef3be9cb520b83a8d9e46180f7e1e0241f8a5d4e594f76f", "https://www.whirlpool.com/content/whirlpoolv2/en_us/compare.WTW5057LW.html", "https://www1.eere.energy.gov/buildings/appliance_standards/product.aspx/productid/39"],
+ "notes": "Label: 290 kWh/yr with electric water heater, 312 loads/yr -> 0.93 kWh/load total. Machine share 12% -> ~0.11 kWh/load; over ~50 min cycle -> ~130 W average (motor draws several hundred W while agitating/spinning, near zero while filling). Whirlpool lists 120 V / 15 A, which is the circuit requirement, not the nameplate draw, so rated_input left null. Motor+drive efficiency ~55% assumed (small induction/BLDC appliance motor). Motion output ends as heat in the wash water. If hot-water heating is counted as part of the machine, input rises to ~1 kW per cycle average and Heat-in-water dominates.",
+ "confidence": "low"}

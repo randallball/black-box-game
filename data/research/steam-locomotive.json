@@ -9,34 +9,42 @@
   "setting": "Infrastructure",
   "setting_detail": "On a mainline freight run",
   "energy": {
-    "mode": "Working hard up a grade",
+    "mode": "Pulling a freight train on level track",
     "ins": [
       {
         "form": "Chemical",
-        "watts": 25500000,
+        "watts": 22400000,
         "label": "fuel burned"
       }
     ],
     "outs": [
       {
         "form": "Motion",
-        "watts": 1530000,
+        "watts": 1120000,
         "useful": true,
         "label": "pulling a heavy load"
       },
       {
         "form": "Heat",
-        "watts": 23970000,
+        "watts": 21260000,
         "useful": false,
         "label": "smoke, exhaust and friction"
+      },
+      {
+        "form": "Sound",
+        "watts": 20000,
+        "useful": false,
+        "label": "exhaust chuff"
       }
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/USRA_Light_Mikado",
       "https://forum.trains.com/t/the-units-and-measure-of-steam-locomotive-thermal-efficiency/317259",
-      "https://patents.google.com/patent/US4425763A/en"
+      "https://patents.google.com/patent/US4425763A/en",
+      "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4425763",
+      "https://cs.trains.com/trn/f/740/t/189535.aspx"
     ],
-    "notes": "Grate area 67 sq ft (Wikipedia). Firing rate assumed 100 lb coal per sq ft of grate per hour, inside the 50-200 lb/sq ft/hr range from Bruce's chart cited on the Trains forum: 6,700 lb/hr. Bituminous coal at 13,000 BTU/lb (1 lb/hr = 3,810 W) gives 25.5 MW. Drawbar thermal efficiency 6%, the usual figure for American steam (Trains forum; US patent 4,425,763 says reciprocating steam locomotives averaged about 5% and never beat about 8%): 1.53 MW, about 2,050 drawbar hp, below the 2,991 hp cylinder rating Wikipedia lists. Firing rate and coal heating value are estimates.",
+    "notes": "Steady haul at about 30-35 mph, about 1,500 drawbar hp (1.12 MW). Overall efficiency about 5%, the average for reciprocating steam locomotives (US patent 4425763; late-era steam about 6%). Coal rate about 5,900 lb/h. Sound is a rough order of magnitude. Independent blind check, 2026-12-04; replaced a hill-climb case.",
     "estimate": true
   },
   "day": {
@@ -145,7 +153,7 @@
   },
   "how_it_works": "A fire of coal heats water in a long boiler until it becomes high-pressure steam. The steam pushes pistons back and forth inside two cylinders, and rods turn that push into the rotation of the big driving wheels. Spent steam blasts up the smokestack, which pulls air through the fire and keeps it burning hot. Only about one part in sixteen of the coal's energy ends up pulling the train; the rest leaves as hot smoke and steam.",
   "clue_notes": [
-    "Tens of megawatts of fuel go in, and only about six percent comes out as motion, a sign of an old, hot, inefficient heat engine.",
+    "Tens of megawatts of fuel go in, and only about five percent comes out as motion, a sign of an old, hot, inefficient heat engine.",
     "The trace starts before dawn with a slow warm-up and ends with the fire being dumped, a machine that needs hours of tending and burns fuel even while standing.",
     "Almost all steel and cast iron, and it weighs over two hundred tons.",
     "About a million of today's dollars for one unit.",

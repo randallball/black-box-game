@@ -77,6 +77,8 @@ Write one JSON file per machine to
 ```
 
 Rules:
+- Energy flow scenario: show the machine doing its main job in ordinary use, at a normal setting (a bike on a flat road, a fridge holding temperature, a bulb switched on, an engine at its rated working load). Never pick a dramatic edge case such as a steep hill. The useful output must be the energy form of the machine's job (motion for a vehicle, light for a lamp, sound for a speaker).
+- Efficiency (useful out / in) must come from a cited test, handbook or government figure where one exists; say which in notes.
 - Numbers must be internally consistent: energy outs sum to the ins (within 2%); peak_watts matches the day trace's peak and the energy flow's input.
 - Prefer a patent that actually covers this kind of machine and has a clear Fig. 1 (an early landmark patent is ideal). Read the patent page to describe the figure accurately.
 - Day traces: a realistic 24-hour pattern for that unit in its typical setting, with real duty cycles or usage studies when available.

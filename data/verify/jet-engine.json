@@ -1,0 +1,15 @@
+{"slug": "jet-engine", "unit": "Pratt & Whitney JT8D-9 turbofan, one engine on a Boeing 737-200",
+ "mode": "Steady cruise, about Mach 0.73 at 33,000 ft (true airspeed ~220 m/s), thrust ~3,500 lbf per engine.",
+ "ins": [{"form": "Chemical", "watts": 15250000}],
+ "outs": [
+  {"form": "Motion", "watts": 3430000, "useful": true, "what": "thrust power pushing the airplane (thrust x airspeed)"},
+  {"form": "Motion", "watts": 2480000, "useful": false, "what": "kinetic energy left in the exhaust jet and wake"},
+  {"form": "Heat", "watts": 9330000, "useful": false, "what": "hot exhaust gas and component losses"},
+  {"form": "Sound", "watts": 10000, "useful": false, "what": "fan and jet noise"}
+ ],
+ "efficiency": 0.225,
+ "efficiency_source": "https://www.fzt.haw-hamburg.de/pers/Scholz/links/Data_for_some_Civil_Gas_Turbine_Engines.html - lists sister JT8D-15A cruise TSFC 0.779 lb/(lbf h) at 30,000 ft, Mach 0.80, cruise thrust 4,920 lbf, bypass ratio 1.04. JT8D-9 cruise TSFC not found; I used 0.80. Overall efficiency = V / (TSFC x LHV).",
+ "rated_input_watts": null,
+ "sources": ["https://www.fzt.haw-hamburg.de/pers/Scholz/links/Data_for_some_Civil_Gas_Turbine_Engines.html", "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_JT8D", "https://www.grc.nasa.gov/www/K-12/airplane/sfc.html"],
+ "notes": "TSFC 0.80 lb/(lbf h) = 2.266e-5 kg/(N s). Thrust 3,500 lbf = 15,570 N -> fuel 0.353 kg/s (2,800 lb/h per engine, ~5,600 lb/h for the airplane) x 43.2 MJ/kg = 15.25 MW. Thrust power 15,570 N x 220 m/s = 3.43 MW. Overall efficiency = 220/(2.266e-5 x 43.2e6) = 0.225. Split of losses: assumed thermal efficiency ~0.39, giving propulsive efficiency 0.225/0.39 = 0.58 (consistent with bypass ratio ~1); wasted jet KE = 3.43 x (1/0.58 - 1) = 2.48 MW; Heat = remainder 9.33 MW. Sound is a rough order of magnitude (acoustic efficiency ~1e-3 of jet power). Rated takeoff thrust 14,500 lbf; at takeoff fuel input is ~3x higher but useful thrust power at low speed is small.",
+ "confidence": "medium"}

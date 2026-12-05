@@ -1,0 +1,15 @@
+{"slug": "crt-television", "unit": "General Electric Porta-Color portable color TV, model M21THW-1 (1966-1967), 11-inch screen",
+ "mode": "Switched on showing an ordinary color broadcast at normal brightness and room volume.",
+ "ins": [{"form": "Electricity", "watts": 200}, {"form": "Light", "watts": 0.000001, "what": "broadcast radio waves picked up by the antenna (microwatt level or less)"}],
+ "outs": [
+  {"form": "Light", "watts": 0.2, "useful": true, "what": "visible light from the phosphor screen"},
+  {"form": "Sound", "watts": 0.05, "useful": true, "what": "sound from the speaker"},
+  {"form": "Heat", "watts": 199.75, "useful": false, "what": "tube heaters, power supply, deflection and high-voltage circuits, shadow mask"},
+  {"form": "Light", "watts": 0.000001, "useful": false, "what": "trace X-rays from the 20+ kV CRT"}
+ ],
+ "efficiency": 0.00125,
+ "efficiency_source": "No published efficiency found. Input from https://earlytelevision.org/Etzold/portacolor-e.html - 'The total power consumption is noted with 200 watts' for the Portacolor M21THW-1 (14 tubes incl. CRT). Outputs estimated by arithmetic (see notes).",
+ "rated_input_watts": 200,
+ "sources": ["https://earlytelevision.org/Etzold/portacolor-e.html", "https://www.radiomuseum.org/r/general_el_porta_color_m21thw_1.html"],
+ "notes": "Light estimate: beam ~20 kV x ~0.5 mA = ~10 W; shadow mask intercepts ~80-85%, leaving ~1.5-2 W on the phosphor; phosphors ~15% energy efficient -> ~0.25 W radiant, less with average picture content -> 0.2 W. Cross-check: 0.2 W x ~300 lm/W ~ 60 lm from ~0.04 m2 screen -> ~480 cd/m2 peak-region luminance, plausible for a 1960s set. Sound: ~1-2 W audio amp, speaker ~2-3% acoustic efficiency -> ~0.05 W. Efficiency = (0.2+0.05)/200 = 0.125%. Earlytelevision.org page calls the CRT 12-inch; GE marketed it as 11-inch viewable. The radio-wave input and X-ray output are negligible and could be dropped.",
+ "confidence": "low"}

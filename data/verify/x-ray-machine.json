@@ -1,0 +1,14 @@
+{"slug": "x-ray-machine", "unit": "Fixed digital radiography room with a 50 kW high-frequency generator (typical current US hospital unit), taking an exposure",
+ "mode": "During one AP abdomen exposure: 80 kVp, 400 mA, ~50 ms (20 mAs); tube power 32 kW",
+ "ins": [{"form": "Electricity", "watts": 34000}],
+ "outs": [
+  {"form": "Light", "watts": 190, "useful": true, "what": "X-rays produced at the tungsten anode (only part exits the collimated beam)"},
+  {"form": "Heat", "watts": 31810, "useful": false, "what": "heat in the rotating tungsten anode and tube housing"},
+  {"form": "Heat", "watts": 2000, "useful": false, "what": "high-voltage generator and inverter losses"}
+ ],
+ "efficiency": 0.0056,
+ "efficiency_source": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Source : most electron energy deposited in the anode becomes heat, with less than 1% producing X-rays. Value from the standard estimate efficiency ~ 1e-9 x Z x V (Z=74, V=80 kV) = 0.6%.",
+ "rated_input_watts": 50000,
+ "sources": ["https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Source", "https://radiopaedia.org/articles/tube-rating?lang=gb", "https://Www.Wikipedia.org/wiki/X-Ray_tube"],
+ "notes": "Tube power 80 kV x 0.400 A = 32,000 W. Generator efficiency assumed ~94% (high-frequency inverter; not sourced) -> 34,000 W from mains, 2,000 W generator loss. X-ray yield 0.6% of 32,000 = ~190 W; anode heat 31,810 W. Of the X-rays produced, most are absorbed in the anode, housing, filtration and collimator; the beam reaching the patient is a small fraction, so useful efficiency is lower than 0.56% if defined as the clinical beam. 50 kW is the generator rating (e.g. 500 mA at 100 kV); exposures last tens of ms, so average power is far lower. Exposure technique is a typical textbook value, not from a cited protocol. Collimator light is off during exposure; anode rotor noise ignored.",
+ "confidence": "medium"}

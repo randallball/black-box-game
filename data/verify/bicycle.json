@@ -1,0 +1,13 @@
+{"slug": "bicycle", "unit": "Schwinn Varsity 10-speed (1973), adult rider",
+ "mode": "Adult rider pedaling steadily at about 100 W on a flat road, about 21 km/h (13 mph), mid-range gear. The machine is the bicycle; its input is the rider's leg work at the pedals.",
+ "ins": [{"form": "Motion", "watts": 100}],
+ "outs": [
+  {"form": "Motion", "watts": 96, "useful": true, "what": "drive power at the rear wheel moving bike and rider forward (pushes air aside and rolls the tires)"},
+  {"form": "Heat", "watts": 4, "useful": false, "what": "friction in chain, sprockets, derailleur and bearings"}
+ ],
+ "efficiency": 0.96,
+ "efficiency_source": "https://www.sciencedaily.com/releases/1999/08/990819180058.htm - Johns Hopkins (Spicer) lab tests: chain drive efficiency up to 98.6%, worst case 81%; lower at small sprockets and low chain tension.",
+ "rated_input_watts": null,
+ "sources": ["https://www.sciencedaily.com/releases/1999/08/990819180058.htm", "https://engineering.purdue.edu/Engr/Ewry/controls/Publications/chain_efficiency_ISEA15"],
+ "notes": "Chose 96% (not 98.6%) because the 1973 Varsity has a steel derailleur drivetrain and the 98.6% was a best case; 100 W is moderate, where Spicer found lower efficiency than at high power. Check of speed: 100 kg bike+rider (Varsity ~17 kg), Crr 0.007, CdA 0.5 m2, rho 1.2: at 5.8 m/s rolling 0.007*981*5.8=40 W, air 0.5*1.2*0.5*5.8^3=59 W, total 99 W ~ 96 W at wheel. Tire rolling loss (~40 W) ends as heat but is counted inside the useful wheel power here. If the figure includes the rider as part of the machine: food Chemical in ~420 W at ~24% gross human efficiency, Heat ~320 W from the body.",
+ "confidence": "medium"}

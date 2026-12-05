@@ -9,30 +9,30 @@
   "setting": "Hospital or lab",
   "setting_detail": "In a shielded room at a hospital",
   "energy": {
-    "mode": "During a split-second pulse at full rating",
+    "mode": "During one routine exposure",
     "ins": [
       {
         "form": "Electricity",
-        "watts": 55500,
+        "watts": 34000,
         "label": "three-phase wall power"
       }
     ],
     "outs": [
       {
         "form": "Light",
-        "watts": 330,
+        "watts": 190,
         "useful": true,
         "label": "a narrow beam"
       },
       {
         "form": "Heat",
-        "watts": 49670,
+        "watts": 31810,
         "useful": false,
         "label": "heat in a metal target"
       },
       {
         "form": "Heat",
-        "watts": 5500,
+        "watts": 2000,
         "useful": false,
         "label": "power supply losses"
       }
@@ -40,9 +40,12 @@
     "sources": [
       "https://www.spellmanhv.com/Products/HFe",
       "https://en.wikipedia.org/wiki/X-ray_tube",
-      "https://ehs.stanford.edu/manual/radiation-safety-manual/electronic-sources-ionizing-radiation"
+      "https://ehs.stanford.edu/manual/radiation-safety-manual/electronic-sources-ionizing-radiation",
+      "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Source",
+      "https://radiopaedia.org/articles/tube-rating?lang=gb",
+      "https://Www.Wikipedia.org/wiki/X-Ray_tube"
     ],
-    "notes": "Radiographic generators are sold at 40, 50, 65 and 80 kW output (Spellman HFe); 50 kW is a common hospital rating. Input assumes about 90% generator efficiency (55.5 kW in for 50 kW to the tube; estimate). X-ray yield uses the textbook rule efficiency = 0.9e-9 x Z x V: tungsten Z = 74 at 100 kV gives about 0.67%, so about 330 W of X-rays. Wikipedia and Stanford EHS confirm under 1% becomes X-rays and the rest heats the anode. Only part of that 330 W leaves the tube window as the usable beam; the rest is absorbed in the housing."
+    "notes": "A routine abdomen exposure: 80 kVp at 400 mA (32 kW tube power) for about 50 ms; generator about 94% efficient, so 34 kW from the wall. X-ray yield about 0.6% (less than 1% per Wikibooks). Independent blind check, 2026-12-04; replaced the 50 kW full-rating case."
   },
   "day": {
     "scenario": "A general X-ray room in a hospital that takes patients around the clock: about four exams an hour from 7am to 9pm, about one an hour overnight",
@@ -55,7 +58,7 @@
         "end": "21:00",
         "on_min": 1,
         "off_min": 14,
-        "on_watts": 55500,
+        "on_watts": 34000,
         "off_watts": 1200
       },
       {
@@ -63,7 +66,7 @@
         "end": "23:59",
         "on_min": 1,
         "off_min": 59,
-        "on_watts": 55500,
+        "on_watts": 34000,
         "off_watts": 900
       },
       {
@@ -71,7 +74,7 @@
         "end": "07:00",
         "on_min": 1,
         "off_min": 59,
-        "on_watts": 55500,
+        "on_watts": 34000,
         "off_watts": 900
       }
     ],
@@ -83,7 +86,7 @@
     ],
     "notes": "NREL puts average X-ray unit use at 9,500 kWh a year, about 1.1 kW around the clock; Siemens says about two thirds of a system's energy goes to idling. The idle and standby levels (1.2 kW day, 0.9 kW night) are set to match that average (estimate). Each exposure really lasts 0.01 to 0.5 seconds; it is drawn as a one-minute spike so it shows on a minute-by-minute trace. Exam rate is an estimate for a busy general room."
   },
-  "peak_watts": 55500,
+  "peak_watts": 34000,
   "materials": {
     "split": [
       [
@@ -147,7 +150,7 @@
   },
   "how_it_works": "A heated wire filament boils off electrons inside a glass or metal tube with no air in it. A voltage of around 100,000 volts flings those electrons into a tungsten target. When they slam to a stop, under 1% of their energy comes out as X-rays and the rest becomes heat, which is why the target spins and the tube sits in oil. The X-rays pass through soft tissue more easily than bone, so a detector behind the patient records a shadow picture.",
   "clue_notes": [
-    "A machine that draws over 50 kW but turns less than 1% of it into its useful output, as invisible light, should point to an X-ray tube.",
+    "A machine that draws over 30 kW but turns less than 1% of it into its useful output, as invisible light, should point to an X-ray tube.",
     "A trace that idles near 1 kW all day with brief tall spikes every few minutes, all hours of the day and night, fits a machine used in quick shots on a hospital schedule.",
     "Mostly steel with a measurable share of lead hints at radiation shielding.",
     "A price in the low hundreds of thousands of dollars places it as institutional medical equipment, not something a household buys.",
