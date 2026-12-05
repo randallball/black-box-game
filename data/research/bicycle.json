@@ -142,7 +142,8 @@
       "https://www.sheldonbrown.com/varsity.html"
     ],
     "notes": "Weight from the 1973 catalog figures on bikehistory.org. Split is an estimate: frame, fork, steel rims, one-piece crank, chain, derailleurs, spokes and fenders are steel; tires and tubes about 1.3 kg; saddle cover, grips and pedal blocks are plastic; brake levers and some fittings aluminum; Other is padding, cable housings and paint.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 40
   },
   "price": {
     "year": 1973,

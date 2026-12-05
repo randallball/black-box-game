@@ -118,7 +118,8 @@
       "https://en.wikipedia.org/wiki/USRA_Light_Mikado"
     ],
     "notes": "Weights from Wikipedia. Split is an estimate: boiler, firebox, frames (cast steel), wheels, rods and the tender tank are steel; cylinders, saddle, grates and some castings are cast iron; brass and bronze bearings, piping and fittings count as Copper; Other covers babbitt, asbestos lagging, firebrick arch, glass and paint.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 477400
   },
   "price": {
     "year": 1919,

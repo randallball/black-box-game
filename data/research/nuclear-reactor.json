@@ -74,7 +74,8 @@
       "https://fhr.nuc.berkeley.edu/wp-content/uploads/2014/10/05-001-A_Material_input.pdf"
     ],
     "notes": "Based on the ORNL 1000 MWe PWR model plant (Bryan and Dudley, ORNL-TM-4515, 1974) as summarized by NRC Regulatory Guide 4.10 and a UC Berkeley study. Berkeley gives 40 t steel and 90 m3 concrete per average MW for 1970s PWRs; at 900 MW average that is about 36,000 t steel and 81,000 m3 (about 194,000 t) concrete. NRC lists 726 t copper, 47 t lead and 18 t aluminum, all under 1%, so in Other with the uranium fuel (about 100 t). Applying the model plant to Callaway is an estimate.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 507000000.0
   },
   "price": {
     "year": 1984,

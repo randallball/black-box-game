@@ -95,7 +95,8 @@
       "https://satco.com/products/S3938"
     ],
     "notes": "Weight from a SATCO 60 W A19 spec (0.07 lb). Split is an estimate: thin glass envelope plus glass stem and black glass insulator in the base; aluminum screw shell; copper-clad lead-in wires; Other = basing cement, solder, nickel and molybdenum supports and a tungsten filament weighing a few hundredths of a gram.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 0.07
   },
   "price": {
     "year": 2014,

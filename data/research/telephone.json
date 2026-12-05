@@ -131,7 +131,8 @@
       "https://collectorsweekly.com/stories/196840-western-electric-model-500-telephone"
     ],
     "notes": "No official weight found; collectors put it near 5 lb. Wikipedia describes a molded plastic housing over a steel chassis with nylon dial parts; The Henry Ford lists plastic, metal and rubber. Split is an estimate: steel base plate, ringer frame and dial; plastic housing and handset; copper in the ringer coils, induction coil and cords; rubber feet; brass gongs, carbon granules, the capacitor and paper in Other.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 5
   },
   "price": {
     "year": 1987,

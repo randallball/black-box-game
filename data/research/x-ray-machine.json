@@ -129,7 +129,8 @@
     "total_weight": "about 3,000 lb for table, ceiling tube mount, wall stand and generator cabinet (estimate)",
     "sources": [],
     "notes": "No published material breakdown found. Estimate: steel frames, rails and table base dominate; aluminum in the ceiling carriage and detector trays; copper in the high-voltage transformer; lead lines the tube housing and collimator; Other covers transformer oil, tungsten, electronics and the flat-panel detector.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 3000
   },
   "price": {
     "year": 2024,

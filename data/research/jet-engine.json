@@ -338,7 +338,8 @@
       "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_JT8D"
     ],
     "notes": "Weight from Wikipedia's range for the -1/-7/-9 group (3,205-3,402 lb). Split is an estimate: titanium fan and front compressor stages and nickel and cobalt superalloys in the combustors and turbines (Other, since titanium and nickel are not on the list); steel in the rear compressor, shafts, cases and bearings; aluminum in the intake and accessory housings. No published material breakdown found.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 3300
   },
   "price": {
     "year": 1968,

@@ -129,7 +129,8 @@
       "https://ocnjdaily.com/news/2025/jun/18/recycling-a-microwave-7-surprising-environmental-benefits-you-cant-ignore"
     ],
     "notes": "No published bill of materials found. Sources agree steel is the main material (cabinet, cavity, door frame) and glass second (turntable tray). Estimate: steel case and cavity, glass tray about 1.2 kg, plastic door panel and controls, aluminum magnetron fins and heat sink, copper in wiring and the fan motor (an inverter model has no heavy copper transformer), Other = circuit boards, ferrite magnets, ceramic.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 25.5
   },
   "price": {
     "year": 2026,

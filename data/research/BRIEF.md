@@ -60,7 +60,7 @@ Write one JSON file per machine to
     "produces": false,                                    // true if it generates power (draw below the line)
     "sources": ["url"], "notes": "assumptions"
   },
-  "peak_watts": 15000000,                                 // peak power in, for scoring
+  "peak_watts": 15000000,                                 // peak power in
   "materials": {"split": [["Steel", 60], ["Iron", 30], ["Copper", 3], ["Other", 7]],  // integers summing to 100
                 "total_weight": "about 290,000 lb with tender", "sources": ["url"], "notes": "", "estimate": false},
   "price": {"year": 1920, "nominal_usd": 60000, "today_usd": 950000, "cpi_note": "BLS CPI-U, 1920 -> 2025 annual",

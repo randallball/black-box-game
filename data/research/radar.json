@@ -82,7 +82,8 @@
     "total_weight": "roughly 20 tons for antenna, pedestal, and equipment shelter, excluding the tower (estimate)",
     "sources": [],
     "notes": "No published weight or material breakdown found. Estimate: steel in the pedestal, gearing, cabinets and shelter frame; aluminum in the large reflector antenna and shelter skin; copper in the klystron magnet, transformers and cabling; Other covers electronics, oil and the klystron itself.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 40000
   },
   "price": {
     "year": 1995,

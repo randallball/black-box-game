@@ -130,7 +130,8 @@
       "https://api.environdec.com/api/v1/EPDLibrary/Files/f4036441-d00a-44c1-7508-08dba3f6d3f1/Data"
     ],
     "notes": "Blend of an average-fridge recycling breakdown (iron/steel about 42%, plastics about 17%, polyurethane foam about 11%, plus a separate compressor) and a manufacturer EPD (ferrous about 26%, plastics about 39%, glass about 30% for a glass-door design). Adjusted for a plain steel-door top-freezer: steel cabinet and compressor shell, plastic liners, foam walls, glass shelves, copper and aluminum tubing, cast-iron compressor parts.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 173
   },
   "price": {
     "year": 2026,

@@ -102,7 +102,8 @@
       "https://radiomuseum.org/r/klh_eleven.html"
     ],
     "notes": "Weight from Radiomuseum. Split is an estimate: wood or fiberboard case and speaker boxes under a vinyl luggage covering; a steel record changer chassis and platter; copper in the power transformer, motor and speaker coils; rubber drive wheel and mat; speaker magnets, paper cones and the circuit board in Other.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 21
   },
   "price": {
     "year": 1964,

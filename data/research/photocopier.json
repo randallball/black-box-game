@@ -126,7 +126,8 @@
       "https://xeroxnostalgia.com/copiers/xerox-914"
     ],
     "notes": "Weight is sourced (Wikipedia: about 650 lb; Xerox Nostalgia: 648 lb in text, 720 lb in its table). The split is an estimate: steel cabinet and frame; an aluminum drum and castings; copper in motors, wiring and transformers; a glass platen; rubber rollers; Other covers selenium, toner and paper-path parts.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 650
   },
   "price": {
     "year": 1959,

@@ -106,7 +106,8 @@
       "https://www.radiomuseum.org/r/general_el_porta_color_m21thw_1.html"
     ],
     "notes": "ClickAmericana gives about 25 lb; Radiomuseum lists about 22 lb. Split is an estimate: the picture tube's thick glass dominates; the funnel glass carries lead oxide for X-ray shielding (counted as Lead); a plastic cabinet; a steel chassis and shadow mask; copper in the power transformer, flyback and deflection yoke; tubes, ferrite and circuit boards in Other.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 24
   },
   "price": {
     "year": 1966,

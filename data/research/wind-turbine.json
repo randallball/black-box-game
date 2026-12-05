@@ -133,7 +133,8 @@
       "https://en.wind-turbine-models.com/turbines/13-vestas-v47"
     ],
     "notes": "Component weights are sourced from turbine databases (tower weight is for the tallest tower option). The split is an estimate: the tubular tower is steel; nacelle bedplate, gearbox and shaft are steel with a cast-iron hub and housings; the three blades (about 1.9 t each) are glass fiber in epoxy or polyester resin, counted as Plastic; copper is in the generator and cables. The foundation adds several hundred tons of concrete and rebar not counted here.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 207000
   },
   "price": {
     "year": 2001,

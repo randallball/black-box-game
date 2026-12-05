@@ -115,7 +115,8 @@
       "https://en.wikipedia.org/wiki/TPS-L2"
     ],
     "notes": "Weight and the full metal case are from Radiomuseum; Wikipedia describes a metal-cased blue-and-silver body. Split is an estimate: aluminum case; steel flywheel, chassis and screws; plastic buttons, cassette door window and internal parts; copper in the motor and wiring; rubber drive belt and pinch roller; circuit board, magnets, tape head and electronic parts in Other.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 0.9
   },
   "price": {
     "year": 1980,

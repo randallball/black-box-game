@@ -132,7 +132,8 @@
       "https://www.tractordata.com/farm-tractors/000/2/9/290-farmall-h.html"
     ],
     "notes": "Weight from tractordata (Wikipedia lists 2,845 lb). Split is an estimate: engine block, transmission case, rear axle housings and front bolster are cast iron; frame rails, wheels, axles, gears, sheet metal and fuel tank are steel; four rubber tires weigh about 270 lb; brass radiator core counts as Copper; Other covers babbitt, paint, glass gauges and gaskets.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 3875
   },
   "price": {
     "year": 1940,

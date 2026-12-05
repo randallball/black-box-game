@@ -146,7 +146,8 @@
       "https://www.bigsandysuperstore.com/product/whirlpool-47-cu-ft-white-removable-agitator-top-load-washer-wtw5057lw-816719"
     ],
     "notes": "No top-load bill of materials found. Estimate: painted steel cabinet and lid plus stainless wash basket and motor steel; plastic outer tub, agitator, console and pump housing; aluminum in the gear case and motor; copper motor windings and wiring; rubber hoses and seals; Other = electronics and glass lid. US top-loaders carry no concrete counterweight, unlike front-loaders.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 120
   },
   "price": {
     "year": 2026,

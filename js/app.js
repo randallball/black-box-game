@@ -7,10 +7,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const LAUNCH = [2026, 11, 7];                 // Monday Dec 7, 2026 is puzzle 1 (months are 0-based)
 const MAX = 6;
 const CLUES = ['Energy flow', 'Power over a day', 'What it’s made of', 'Price', 'Where you’d find it', 'Patent drawing'];
-const PRICE = ['Under $100', '$100–1k', '$1k–10k', '$10k–100k', '$100k–1M', '$1M–100M', 'Over $100M'];
-const PRICE_T = [100, 1e3, 1e4, 1e5, 1e6, 1e8];
-const POWER = ['Under 10 W', '10–100 W', '100 W–1 kW', '1–10 kW', '10–100 kW', '100 kW–1 MW', '1–100 MW', 'Over 100 MW'];
-const POWER_T = [10, 100, 1e3, 1e4, 1e5, 1e6, 1e8];
+const WEIGHT = ['Under 1 lb', '1–10 lb', '10–100 lb', '100–1,000 lb', '½–5 tons', '5–50 tons', '50–500 tons', 'Over 500 tons'];
+const WEIGHT_T = [1, 10, 100, 1e3, 1e4, 1e5, 1e6];
 const band = (v, t) => t.filter(x => v >= x).length;
 const SETTINGS = [
  ['Home', 'In a house or apartment'], ['Office', 'Offices, shops and schools'], ['Factory', 'Plants, workshops and mines'],
@@ -30,11 +28,11 @@ const LADDER = [
 
 /* ---------- data ---------- */
 const PZ = window.PUZZLES;
-const SYS = window.MACHINES.map(([name, set, price, power, year, al]) => ({name, set, price, power, year, al}));
+const SYS = window.MACHINES.map(([name, lb, year, al]) => ({name, wt: band(lb, WEIGHT_T), year, al}));
 for (const p of PZ) {   // the answer's scoring must match its clues
  let m = SYS.find(s => s.name === p.name);
  if (!m) { m = {name: p.name, al: []}; SYS.push(m); }
- Object.assign(m, {set: p.setting, price: band(p.price.today, PRICE_T), power: band(p.peak, POWER_T), year: p.year});
+ Object.assign(m, {wt: band(p.weightLb, WEIGHT_T), year: p.year});
 }
 SYS.sort((a, b) => a.name.localeCompare(b.name));
 const byName = n => SYS.find(s => s.name === n);
@@ -185,8 +183,7 @@ function clueHTML(i) {
  if (i === 1) {
   const d = trace(), mx = Math.max(...d.map(Math.abs));
   return '<p class="cap">' + esc(z.day.measure) + ' over a typical day' + (z.day.produces ? ', drawn below the line because it produces power' : '') + '. Dashed lines mark familiar things for scale. Hover or tap for exact values.</p>' +
-   '<div class="fig pw"><svg id="cv" role="img" aria-label="Power over a day, peaking at ' + fmtW(mx) + '"></svg><div class="tip" id="pwT"></div></div>' +
-   chips('Peak power bands used to score guesses. The solid box is this machine.', POWER.map((p, q) => [p, q === a.power]));
+   '<div class="fig pw"><svg id="cv" role="img" aria-label="Power over a day, peaking at ' + fmtW(mx) + '"></svg><div class="tip" id="pwT"></div></div>';
  }
  if (i === 2) {
   const m = [...z.materials].sort((x, y) => MATS.indexOf(x[0]) - MATS.indexOf(y[0]));
@@ -195,8 +192,7 @@ function clueHTML(i) {
    '<ul class="leg">' + m.map(([k, v]) => '<li><i style="background:var(--m-' + k.toLowerCase() + ')"></i>' + k + '<b>' + v + '%</b></li>').join('') + '</ul>' +
    chips('Every material the game tracks. Solid boxes appear in this one.', MATS.map(k => [k, m.some(x => x[0] === k), 'm-' + k.toLowerCase()]));
  }
- if (i === 3) return '<p class="cap">What one cost new, converted to today’s US dollars.</p><p class="big">About ' + fmtUSD(z.price.today) + '</p><p class="sub2">' + esc(z.price.what) + '</p>' +
-  chips('Price bands used to score guesses. The solid box is this machine.', PRICE.map((p, q) => [p, q === a.price]));
+ if (i === 3) return '<p class="cap">What one cost new, converted to today’s US dollars.</p><p class="big">About ' + fmtUSD(z.price.today) + '</p><p class="sub2">' + esc(z.price.what) + '</p>';
  if (i === 4) return '<p class="cap">Where most of them are found.</p><p class="big">' + esc(z.setting) + '</p><p class="sub2">' + esc(z.settingDetail) + '</p>' +
   '<div class="settings">' + SETTINGS.map(([c, dd]) => '<div class="set' + (c === z.setting ? ' on' : '') + '"><b>' + c + '</b><span>' + dd + '</span></div>').join('') + '</div>';
  return '<p class="cap">Redrawn from a patent figure, with the title and numbers removed. The numbers point to parts.</p>' + z.patent.svg;
@@ -216,10 +212,9 @@ function renderTabs() {
 
 /* ---------- guesses ---------- */
 function cmp(g) {
- const a = ANS(), dp = a.price - g.price, dw = a.power - g.power, dy = a.year - g.year;
- const b = d => d === 0 ? 'hit' : Math.abs(d) === 1 ? 'near' : 'miss';
- return {set: g.set === a.set ? 'hit' : 'miss', price: b(dp), power: b(dw), year: dy === 0 ? 'hit' : Math.abs(dy) <= 25 ? 'near' : 'miss',
-  pa: dp > 0 ? ' ↑' : dp < 0 ? ' ↓' : '', wa: dw > 0 ? ' ↑' : dw < 0 ? ' ↓' : '', ya: dy > 0 ? ' ↑' : dy < 0 ? ' ↓' : ''};
+ const a = ANS(), dw = a.wt - g.wt, dy = a.year - g.year;
+ return {wt: dw === 0 ? 'hit' : Math.abs(dw) === 1 ? 'near' : 'miss', year: dy === 0 ? 'hit' : Math.abs(dy) <= 25 ? 'near' : 'miss',
+  wa: dw > 0 ? ' ↑' : dw < 0 ? ' ↓' : '', ya: dy > 0 ? ' ↑' : dy < 0 ? ' ↓' : ''};
 }
 function renderHist() {
  const g = G().g; if (!g.length) { $('hist').innerHTML = ''; return; }
@@ -229,16 +224,16 @@ function renderHist() {
   const s = byName(n);
   if (n === Z().name) return '<div class="g win' + fr + '"><div class="nm">' + esc(n) + '</div><div class="all">That’s it.</div></div>';
   const c = cmp(s);
-  return '<div class="g' + fr + '"><div class="nm">' + esc(n) + '</div><div class="' + c.set + '" data-l="Where found">' + s.set + '</div><div class="' + c.price + '" data-l="Price">' + PRICE[s.price] + c.pa + '</div><div class="' + c.power + '" data-l="Peak power">' + POWER[s.power] + c.wa + '</div><div class="' + c.year + '" data-l="First built">' + s.year + c.ya + '</div></div>';
+  return '<div class="g' + fr + '"><div class="nm">' + esc(n) + '</div><div class="' + c.wt + '" data-l="Weight">' + WEIGHT[s.wt] + c.wa + '</div><div class="' + c.year + '" data-l="First built">' + s.year + c.ya + '</div></div>';
  }).reverse();
- $('hist').innerHTML = '<div class="legend" aria-hidden="true"><span>Guess</span><span>Where found</span><span>Price</span><span>Peak power</span><span>First built</span></div>' + rows.join('');
+ $('hist').innerHTML = '<div class="legend" aria-hidden="true"><span>Guess</span><span>Weight</span><span>First built</span></div>' + rows.join('');
  freshRow = false;
 }
 const shareURL = () => location.origin + location.pathname + '#' + (P + 1);
 function shareText() {
  const q = {hit: '🟩', near: '🟨', miss: '⬛'};
  const g = G().g;
- return 'Black Box ' + (P + 1) + '  ' + (solved() ? g.length : 'X') + '/6\n' + g.map(n => n === null ? '⏭️' : n === Z().name ? '🟩🟩🟩🟩 ✔️' : (c => q[c.set] + q[c.price] + q[c.power] + q[c.year])(cmp(byName(n)))).join('\n') + '\n' + shareURL();
+ return 'Black Box ' + (P + 1) + '  ' + (solved() ? g.length : 'X') + '/6\n' + g.map(n => n === null ? '⏭️' : n === Z().name ? '🟩🟩 ✔️' : (c => q[c.wt] + q[c.year])(cmp(byName(n)))).join('\n') + '\n' + shareURL();
 }
 function renderEnd() {
  const e = $('end');

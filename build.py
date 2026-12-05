@@ -107,6 +107,7 @@ for i, slug in enumerate(ORDER):
         'energy': {'mode': clean(e['mode']), 'ins': ins, 'outs': outs},
         'day': {'measure': clean(r['day']['measure']), 'produces': bool(r['day'].get('produces')), 'runs': runs},
         'peak': peak,
+        'weightLb': float(r['materials']['weight_lb']),
         'materials': mats,
         'price': {'today': float(r['price']['today_usd']), 'what': clean(r['price']['what']) + '.'},
         'patent': {'number': p['number'], 'year': int(p['year']), 'inventor': p['inventor'], 'url': p['url'], 'svg': svg},

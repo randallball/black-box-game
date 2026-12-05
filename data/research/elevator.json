@@ -147,7 +147,8 @@
       "https://www.kone.com/en/Images/KONE_MonoSpace_700_EPD_2205_tcm17-115859.pdf"
     ],
     "notes": "KONE MonoSpace 700 EPD (2019), as quoted in search excerpts: total mass 6,953 kg; ferrous metals (zinc-coated, stainless and cold-rolled steel plus cast iron) 72.11%; aluminum and copper 1.10%. The steel/iron split, the plastic and rubber shares, and the Other remainder (inorganic counterweight filler, electronics, cab finishes) are my estimates; I did not open the PDF.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 15300
   },
   "price": {
     "year": 2025,

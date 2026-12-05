@@ -119,7 +119,8 @@
       "https://en.wikipedia.org/wiki/IBM_Selectric"
     ],
     "notes": "IBM lists the original Selectric at 31 lb (11-inch carriage) and 37 lb (15-inch). The Selectric II, with a full-width 15-inch platen, is taken as about 37-40 lb. The machine has about 2,800 parts, mostly steel levers, cams, springs and tapes; the cover and typeball are plastic; the motor holds the copper; the platen is rubber. Split is an estimate.",
-    "estimate": true
+    "estimate": true,
+    "weight_lb": 38
   },
   "price": {
     "year": 1971,
