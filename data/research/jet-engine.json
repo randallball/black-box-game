@@ -6,7 +6,7 @@
     "what": "Frank Whittle's Power Jets WU, the first jet engine designed for aircraft to run",
     "source": "https://en.wikipedia.org/wiki/Power_Jets_WU"
   },
-  "setting": "Vehicle",
+  "setting": "Infrastructure",
   "setting_detail": "On a short-haul passenger flight",
   "energy": {
     "mode": "At full power",

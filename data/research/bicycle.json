@@ -6,8 +6,8 @@
     "what": "Karl Drais's running machine (draisine), the first two-wheeled, steerable rider-powered vehicle",
     "source": "https://en.wikipedia.org/wiki/Dandy_horse"
   },
-  "setting": "Vehicle",
-  "setting_detail": "Out on the road during the commute",
+  "setting": "Home",
+  "setting_detail": "Kept in the garage or hallway, ridden on the commute",
   "energy": {
     "mode": "Climbing a steady hill",
     "ins": [

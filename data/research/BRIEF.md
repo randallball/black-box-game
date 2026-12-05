@@ -28,8 +28,8 @@ Energy forms: Electricity, Chemical, Heat, Light, Motion, Potential, Sound, Nucl
 Materials: Steel, Iron, Aluminum, Copper, Lead, Plastic, Rubber, Glass, Wood, Concrete, Silicon, Foam, Other.
 (Steel includes stainless. Iron is cast or wrought iron. Plastic includes Bakelite and other resins. Put anything under ~1% or unlisted in Other.)
 
-Settings: Home, Office, Factory, Farm, Vehicle, Carried, Hospital or lab, Infrastructure.
-(Office includes shops, schools and commercial buildings. Vehicle means it is a vehicle or is built into one. Carried means pocket, bag or worn. Infrastructure means power, transport and city systems.)
+Settings: Home, Office, Factory, Farm, Carried, Hospital or lab, Infrastructure.
+(Office includes shops, schools and commercial buildings. Every category is a place: vehicles go where they are kept or work (car: Home, tractor: Farm, train or airliner: Infrastructure). Carried means pocket, bag or worn. Infrastructure means power, public transport and city systems.)
 
 ## Output
 
@@ -42,7 +42,7 @@ Write one JSON file per machine to
   "name": "Steam locomotive",
   "unit": "USRA Light Mikado 2-8-2 (1918-1930s)",
   "first_built": {"year": 1804, "what": "Trevithick's Penydarren locomotive", "source": "url"},
-  "setting": "Vehicle",
+  "setting": "Infrastructure",
   "setting_detail": "Pulling a freight train",          // short, lowercase-able, no year, no name
   "energy": {
     "mode": "At full power, climbing a grade",          // the operating point the numbers describe

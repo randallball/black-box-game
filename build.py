@@ -15,7 +15,7 @@ ORDER = [  # puzzle number = position + 1
 ]
 FORMS = {'Electricity', 'Chemical', 'Heat', 'Light', 'Motion', 'Potential', 'Sound', 'Nuclear'}
 MATS = {'Steel', 'Iron', 'Aluminum', 'Copper', 'Lead', 'Plastic', 'Rubber', 'Glass', 'Wood', 'Concrete', 'Silicon', 'Foam', 'Other'}
-SETTINGS = {'Home', 'Office', 'Factory', 'Farm', 'Vehicle', 'Carried', 'Hospital or lab', 'Infrastructure'}
+SETTINGS = {'Home', 'Office', 'Factory', 'Farm', 'Carried', 'Hospital or lab', 'Infrastructure'}
 BANNED = ['—', 'revolutionary', 'iconic', 'seamless', 'game-changing', 'game changer', 'amazing', 'incredible', 'delve', 'testament to']
 
 errors, warns = [], []

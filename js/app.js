@@ -12,8 +12,8 @@ const WEIGHT_T = [1, 10, 100, 1e3, 1e4, 1e5, 1e6];
 const band = (v, t) => t.filter(x => v >= x).length;
 const SETTINGS = [
  ['Home', 'In a house or apartment'], ['Office', 'Offices, shops and schools'], ['Factory', 'Plants, workshops and mines'],
- ['Farm', 'Fields, barns and orchards'], ['Vehicle', 'Is a vehicle or is built into one'], ['Carried', 'In a pocket or bag, or worn'],
- ['Hospital or lab', 'Clinics and research labs'], ['Infrastructure', 'Power, transport and city systems']];
+ ['Farm', 'Fields, barns and orchards'], ['Carried', 'In a pocket or bag, or worn'],
+ ['Hospital or lab', 'Clinics and research labs'], ['Infrastructure', 'Power, public transport and city systems']];
 const FORMS = [
  ['Electricity', 'elec', 'Electrical'], ['Chemical', 'chem', 'Chemical (fuel, food, batteries)'], ['Heat', 'heat', 'Heat'],
  ['Light', 'light', 'Light (incl. radio, microwaves, X-rays)'], ['Motion', 'motion', 'Motion'], ['Potential', 'pot', 'Stored (height, springs, pressure)'],
