@@ -59,7 +59,8 @@
         "start": "02:10",
         "end": "02:35",
         "watts": 450,
-        "label": "defrost heater"
+        "label": "defrost heater",
+        "replaces_cycles": true
       }
     ],
     "cycles": [

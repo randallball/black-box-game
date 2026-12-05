@@ -38,8 +38,11 @@ def runs_from_day(slug, day):
             for m in range(t, min(t + on, e, 1440)): d[m] = float(c['on_watts'])
             for m in range(t + on, min(t + on + off, e, 1440)): d[m] = float(c.get('off_watts', day.get('base_watts', 0)))
             t += on + off
+    peaks = {m for m in range(1440) if any(c['start'] <= f'{m // 60:02d}:{m % 60:02d}' < c['end'] for c in day.get('cycles', [])) and d[m] == max(float(c['on_watts']) for c in day.get('cycles', []))}
     for sg in day.get('segments', []):
         s, e = mins(sg['start']), mins(sg['end'])
+        if not sg.get('replaces_cycles') and any(s <= m < e for m in peaks):
+            err(slug, f'segment {sg["start"]}-{sg["end"]} hides cycle peaks; trim it or set replaces_cycles')
         if e <= s: err(slug, f'segment {sg} ends before it starts'); continue
         for m in range(s, min(e, 1440)): d[m] = float(sg['watts'])
     if day.get('produces'):

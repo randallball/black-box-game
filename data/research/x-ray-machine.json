@@ -48,14 +48,7 @@
     "scenario": "A general X-ray room in a hospital that takes patients around the clock: about four exams an hour from 7am to 9pm, about one an hour overnight",
     "measure": "Power from the wall",
     "base_watts": 900,
-    "segments": [
-      {
-        "start": "07:00",
-        "end": "21:00",
-        "watts": 1200,
-        "label": "room on, detector and workstation ready"
-      }
-    ],
+    "segments": [],
     "cycles": [
       {
         "start": "07:00",

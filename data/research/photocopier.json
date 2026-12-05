@@ -62,7 +62,7 @@
       },
       {
         "start": "08:15",
-        "end": "17:30",
+        "end": "08:30",
         "watts": 700,
         "label": "ready, heaters holding temperature"
       }
