@@ -255,7 +255,8 @@ function renderEnd() {
   '<dl class="facts"><dt>First built</dt><dd>' + z.year + ', ' + esc(z.yearWhat) + '</dd><dt>Patent</dt><dd><a href="' + esc(z.patent.url) + '" target="_blank" rel="noopener">' + esc(z.patent.number) + '</a>, ' + esc(z.patent.inventor) + ', ' + z.patent.year + '</dd></dl>' +
   (z.fact ? '<h3>One more thing</h3><p>' + esc(z.fact) + '</p>' : '') +
   '<h3>What each clue told you</h3><ol>' + z.told.map(t => '<li>' + esc(t) + '</li>').join('') + '</ol>' +
-  '<details class="src"><summary>Sources</summary>' + srcList.map(([k, v]) => '<p class="lbl">' + esc(k) + '</p><ul>' + v.map(u => '<li><a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(host(u)) + '</a></li>').join('') + '</ul>').join('') + '</details>';
+  '<details class="src"><summary>Sources</summary>' + srcList.map(([k, v]) => '<p class="lbl">' + esc(k) + '</p><ul>' + v.map(u => '<li><a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(host(u)) + '</a></li>').join('') + '</ul>').join('') + '</details>' +
+  '<p class="note"><a href="https://github.com/randallball/black-box-game/issues/new?title=' + encodeURIComponent('Puzzle ' + (P + 1) + ': ') + '" target="_blank" rel="noopener">Spot a wrong number? Tell us</a></p>';
  $('shareTxt').textContent = shareText();
  $('bShare').onclick = async () => {
   const t = shareText(), msg = $('cmsg');
@@ -296,6 +297,7 @@ function showSugg() {
 }
 function highlight() { [...$('sugg').children].forEach((li, i) => li.setAttribute('aria-selected', String(i === sel))); const c = $('o' + sel); if (c) { c.scrollIntoView({block: 'nearest'}); $('q').setAttribute('aria-activedescendant', c.id); } }
 function closeSugg() { $('sugg').hidden = true; $('q').setAttribute('aria-expanded', 'false'); }
+function countEnd() { if (over() && window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: (solved() ? 'solved-' : 'out-of-guesses-') + (P + 1), title: solved() ? 'Solved' : 'Out of guesses', event: true}); }
 function submit(name) {
  if (over()) return;
  const n = norm(name || $('q').value);
@@ -307,6 +309,7 @@ function submit(name) {
  G().g.push(hit.name); freshRow = true; save();
  view = over() ? (solved() ? view : MAX - 1) : shown() - 1;
  render();
+ countEnd();
  if (over()) $('end').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
 }
 $('q').addEventListener('input', () => { $('msg').textContent = ''; showSugg(); });
@@ -318,7 +321,7 @@ $('q').addEventListener('keydown', e => {
 $('guessBox').addEventListener('submit', e => { e.preventDefault(); submit(!$('sugg').hidden && sel >= 0 ? matches[sel].name : ''); });
 $('sugg').addEventListener('mousedown', e => e.preventDefault());
 $('sugg').addEventListener('click', e => { const li = e.target.closest('li'); if (li) submit(matches[+li.dataset.n].name); });
-$('skip').addEventListener('click', () => { if (over()) return; G().g.push(null); freshRow = true; save(); view = over() ? MAX - 1 : shown() - 1; render(); });
+$('skip').addEventListener('click', () => { if (over()) return; G().g.push(null); freshRow = true; save(); view = over() ? MAX - 1 : shown() - 1; render(); countEnd(); });
 $('tabs').addEventListener('click', e => { const b = e.target.closest('.tab'); if (!b || b.disabled) return; view = +b.dataset.i; renderTabs(); renderClue(); });
 $('tabs').addEventListener('keydown', e => {
  if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;

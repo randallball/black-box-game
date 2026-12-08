@@ -46,42 +46,43 @@
     "cycles": [],
     "produces": true,
     "sources": [
-      "https://www.eia.gov/nuclear/state/missouri/",
+      "https://world-nuclear.org/nuclear-reactor-database/details/CALLAWAY-1",
+      "https://www.ameren.com/-/media/missouri-site/files/callaway/callaway-fact-sheet.pdf",
       "https://www.nrc.gov/info-finder/reactors/call"
     ],
-    "notes": "US pressurized water reactors run as baseload at near-constant output; national capacity factors exceed 90%. A flat line at net rating is the realistic daily trace. peak_watts is the trace peak (electricity produced); the energy-flow input at that time is 3,565 MW of fission heat."
+    "notes": "The trace is a day with the unit online at its net rating, 1,190 MW (Ameren fact sheet); the energy-flow input at that time is 3,565 MW of fission heat. How often that applies, from World Nuclear Association data for this unit, 2015-2024: 73,445 online hours of 87,672 hours in the ten years (83.8%), and a mean annual load factor of 83.3% (outages are the rest; Ameren states refueling every 18 months). Check by integration: 1,190 MW x 24 h = 28.6 GWh on a full day; the unit's 2023 output was 9,196 GWh (WNA), an average of 25.2 GWh per day, 88% of a full day, consistent with the 86.4% load factor WNA lists against its 1,215 MW reference rating. peak_watts is the trace peak (electricity produced)."
   },
   "peak_watts": 1190000000,
   "materials": {
     "split": [
       [
         "Concrete",
-        84
+        82
       ],
       [
         "Steel",
-        15
+        17
       ],
       [
         "Other",
         1
       ]
     ],
-    "total_weight": "about 230,000 metric tons for a 1,000 MWe-class plant (estimate from model-plant data)",
+    "total_weight": "about 218,000 metric tons for a published 1,000 MWe reference plant",
     "sources": [
       "https://www.osti.gov/biblio/4284838",
       "https://www.nrc.gov/docs/ML1306/ML13064A122.pdf",
       "https://fhr.nuc.berkeley.edu/wp-content/uploads/2014/10/05-001-A_Material_input.pdf"
     ],
-    "notes": "Based on the ORNL 1000 MWe PWR model plant (Bryan and Dudley, ORNL-TM-4515, 1974) as summarized by NRC Regulatory Guide 4.10 and a UC Berkeley study. Berkeley gives 40 t steel and 90 m3 concrete per average MW for 1970s PWRs; at 900 MW average that is about 36,000 t steel and 81,000 m3 (about 194,000 t) concrete. NRC lists 726 t copper, 47 t lead and 18 t aluminum, all under 1%, so in Other with the uranium fuel (about 100 t). Applying the model plant to Callaway is an estimate.",
+    "notes": "Source: Bryan and Dudley, ORNL-TM-4515 (1974), Appendix B, metric tons for a 1,000 MWe PWR plant with river cooling, excluding fuel and operating materials. Concrete 179,661 t. Steel: carbon steel 32,731 + galvanized iron 1,257 + stainless steel 2,080 = 36,069 t (the UC Berkeley report UCBTH-05-001, Table 1, gives the same 36,069 t steel and iron). Copper 695 + brass 10 + bronze 25 = 730 t, lead 46, aluminum 18, Inconel 124, thermal insulation 922, nickel 0.7, silver 0.5, babbitt 0.4 (these metals and insulation total 1,842 t, under 1% each or together, so Other). Total 217,572 t = 479.7 million lb. Shares: concrete 82.6%, steel 16.6%, Other 0.8%, rounded to 82, 17, 1. Wood and paint are left out because the report gives them as board feet and gallons, not mass. This is the published inventory of a reference plant of the same design family, not a count for Callaway; Callaway has a cooling tower (40,000 cubic yards of concrete, Ameren) and 1,190 MWe net, so its true totals differ. Estimate flag kept for that reason.",
     "estimate": true,
-    "weight_lb": 507000000.0
+    "weight_lb": 480000000.0
   },
   "price": {
     "year": 1984,
     "nominal_usd": 3000000000,
     "today_usd": 9300000000,
-    "cpi_note": "BLS CPI-U annual average, 1984 (103.9) -> 2025 (about 322)",
+    "cpi_note": "BLS CPI-U annual average, 1984 (103.9) -> 2025 (322.0). 3,000,000,000 x 322.0 / 103.9 = 9.30 billion",
     "what": "Cost to build one, finished and running",
     "sources": [
       "https://www.ameren.com/-/media/missouri-site/files/callaway/callaway-fact-sheet.pdf",

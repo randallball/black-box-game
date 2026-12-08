@@ -13,20 +13,20 @@
     "ins": [
       {
         "form": "Electricity",
-        "watts": 220,
+        "watts": 325,
         "label": "wall outlet"
       }
     ],
     "outs": [
       {
         "form": "Motion",
-        "watts": 125,
+        "watts": 185,
         "useful": true,
         "label": "churning and spinning the load"
       },
       {
         "form": "Heat",
-        "watts": 94.9999,
+        "watts": 139.9999,
         "useful": false,
         "label": "motor and gearbox losses"
       },
@@ -41,9 +41,10 @@
       "https://forum.solar-electric.com/discussion/comment/222157",
       "https://forum.solar-electric.com/discussion/comment/279831",
       "https://courses.ems.psu.edu/egee102/node/2404",
-      "https://pdf.lowes.com/productdocuments/52eb81ac-c4cd-4af9-ac51-693225cf8083/44123723.pdf"
+      "https://pdf.lowes.com/productdocuments/52eb81ac-c4cd-4af9-ac51-693225cf8083/44123723.pdf",
+      "https://www.law.cornell.edu/cfr/text/10/appendix-J2_to_subpart_B_of_part_430"
     ],
-    "notes": "Average over the 47-minute cycle in the day trace: fill 12 W, agitate 250 W, drain 90 W, spin 300-500 W, about 0.17 kWh, so 220 W. The blind check put the machine-only energy at about 0.11 kWh per load from the EnergyGuide label (290 kWh/yr, 85-90% of it water heating), 130 W; owner meter readings run higher, so 220 W is kept. Motor and drive efficiency about 57% (estimate; small appliance motor). The washer does not heat water itself. Review 2026-12-04: sound was 1 W, about 120 dB of sound power; washers are labeled near 50-75 dB(A) sound power (wash to spin), 0.0001 W or less. Set to 0.0001 W (estimate); heat 95 W.",
+    "notes": "Machine energy per load from the EnergyGuide label for WTW5057L* (Lowe's PDF W11428638): 290 kWh a year, $34 with an electric water heater, $20 with a gas water heater, six loads a week (312 loads a year), $0.12 per kWh, $1.09 per therm. Split of the 290 kWh into machine (M) and water heating (H) by the DOE test method (10 CFR 430 Appendix J2): electric heating adds H with no efficiency factor; gas heating uses H / 0.75 at 3,412 Btu per kWh. Gas label: 0.12 M + 1.09 x (H / 0.75 x 3412 / 100,000) = 20, and M + H = 290, so 0.12 M + 0.04958 (290 - M) = 20, which gives M = 80 kWh and H = 210 kWh a year (M = 85 kWh if the $34 label cost is used for the electric total; label costs are rounded to the dollar). Per load: 80 / 312 = 0.256 kWh. Over the 47-minute cycle in the day trace that is 0.256 / (47/60) = 325 W. Heating water is therefore about 72% of the label energy for this model. Penn State's course page gives a broader 85-90% (https://courses.ems.psu.edu/egee102/node/2404). Motor and drive efficiency of 57% is the only unsourced number here (CANNOT SOURCE), so motion 185 W is an estimate. The washer does not heat water itself. Sound: washers are labeled near 50-75 dB(A) sound power (wash to spin), which is 0.0001 W or less; 0.0001 W is kept (estimate). Heat is the remainder.",
     "estimate": true
   },
   "day": {
@@ -54,49 +55,49 @@
       {
         "start": "18:00",
         "end": "18:06",
-        "watts": 12,
+        "watts": 18,
         "label": "filling with water"
       },
       {
         "start": "18:06",
         "end": "18:20",
-        "watts": 250,
+        "watts": 370,
         "label": "agitating the wash"
       },
       {
         "start": "18:20",
         "end": "18:24",
-        "watts": 350,
+        "watts": 520,
         "label": "drain and spin"
       },
       {
         "start": "18:24",
         "end": "18:29",
-        "watts": 12,
+        "watts": 18,
         "label": "rinse fill"
       },
       {
         "start": "18:29",
         "end": "18:35",
-        "watts": 250,
+        "watts": 370,
         "label": "rinse agitation"
       },
       {
         "start": "18:35",
         "end": "18:37",
-        "watts": 90,
+        "watts": 130,
         "label": "draining"
       },
       {
         "start": "18:37",
         "end": "18:40",
-        "watts": 500,
+        "watts": 740,
         "label": "final spin, ramping up"
       },
       {
         "start": "18:40",
         "end": "18:47",
-        "watts": 300,
+        "watts": 440,
         "label": "final spin, at speed"
       }
     ],
@@ -104,11 +105,14 @@
     "produces": false,
     "sources": [
       "https://forum.solar-electric.com/discussion/comment/222157",
-      "https://forum.solar-electric.com/discussion/comment/279831"
+      "https://forum.solar-electric.com/discussion/comment/279831",
+      "https://pdf.lowes.com/productdocuments/52eb81ac-c4cd-4af9-ac51-693225cf8083/44123723.pdf",
+      "https://www.law.cornell.edu/cfr/text/10/appendix-J2_to_subpart_B_of_part_430"
     ],
-    "notes": "Phase order follows a standard agitator cycle; phase powers are estimates guided by owner meter readings. Agitation strokes last seconds, so 250 W is an average. About 0.15 kWh for the machine itself. Standby 1 W is an estimate."
+    "notes": "Anchor: machine energy per load 0.256 kWh (80 kWh a year / 312 loads, from the EnergyGuide label split worked out in the energy notes). Integration of the trace: 6 min x 18 W + 14 x 370 + 4 x 520 + 5 x 18 + 6 x 370 + 2 x 130 + 3 x 740 + 7 x 440 = 1.8 + 86.3 + 34.7 + 1.5 + 37.0 + 4.3 + 37.0 + 51.3 = 254 Wh, within 1% of 256 Wh. The DOE test method (10 CFR 430 Appendix J2) counts 295 cycles a year. The phase order and phase lengths follow an ordinary agitator cycle with no published per-phase measurement for this model; they are estimates scaled to match the label energy (CANNOT SOURCE). Agitation strokes last seconds, so 370 W is an average. Standby 1 W is an estimate (the Appendix J2 test counts 8,465 low-power hours a year but sets no wattage).",
+    "estimate": true
   },
-  "peak_watts": 500,
+  "peak_watts": 740,
   "materials": {
     "split": [
       [
@@ -147,15 +151,15 @@
   },
   "price": {
     "year": 2026,
-    "nominal_usd": 899,
-    "today_usd": 899,
+    "nominal_usd": 933,
+    "today_usd": 933,
     "cpi_note": "Current 2026 retail price; no conversion needed",
     "what": "One new unit, retail",
     "sources": [
       "https://www.pcrichard.com/whirlpool-27.75-in-4.8-cu-ft-top-load-washer-with-2-in-1-removable-agitator-white/WTW5057LW.html",
       "https://greentoe.com/product/Whirlpool_WTW5057LW"
     ],
-    "notes": "Regular retail runs $899 to $998 (P.C. Richard regular $932.97, sale $798.97; Greentoe MSRP $998.12; checked 2026-12-04); $899 kept as a typical regular price. The old source page (standardtvandappliance.com) now returns 404."
+    "notes": "P.C. Richard regular price $932.97 (sale $798.97), read 2026-12-07; rounded to $933. Current-year price, so no CPI conversion."
   },
   "patent": {
     "number": "US 966,677",
@@ -175,6 +179,6 @@
     "Kept in a laundry room or basement, near water pipes and a drain.",
     "The patent shows an end view of a stand on splayed legs, with a big spoked wheel and a large toothed gear at the top, driven by belts from a small motor near the floor."
   ],
-  "fun_fact": "About 85-90% of the energy a clothes washer accounts for goes to heating the water, not to running the machine.",
-  "fun_fact_source": "https://courses.ems.psu.edu/egee102/node/2404"
+  "fun_fact": "On this model's EnergyGuide label, the machine itself uses only about 80 of the 290 kWh a year. The other 210 kWh heats the water.",
+  "fun_fact_source": "https://pdf.lowes.com/productdocuments/52eb81ac-c4cd-4af9-ac51-693225cf8083/44123723.pdf"
 }

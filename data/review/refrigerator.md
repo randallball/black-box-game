@@ -17,3 +17,10 @@ Changed
 
 Left, needs decision
 - fun_fact_source is a dead link (https://www.energy.gov/cmei/buildings/articles/refrigerator-standards-save-consumers-billions). I did not find the live DOE page within this pass; a replacement URL is needed.
+
+## Firm-up 2026-12-07
+- No number changed. Confirmed from the ENERGY STAR export PDF for record 2344549 (https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2344549/export/pdf): GTE18GTN****, top freezer, automatic defrost, no ice maker, 17.5 ft3, 359 kWh/yr, federal standard 400 kWh/yr.
+- Price $1,049 confirmed on the GE page (list $1,049, sale $944).
+CANNOT SOURCE: refrigerator: compressor running draw 90 W, COP 1.55 (heat moved 140 W), off draw 2 W, defrost heater 450 W for 25 min, duty cycle, dinner-hour run; why: GE publishes no running wattage or defrost heater wattage for this model and the field-metering studies found (NBS, PNNL-11991) are for other refrigerators; proposed swap: a refrigerator with a published metered power trace, for example a unit in an NBS or PNNL field study, or a model whose manual lists compressor and defrost-heater watts.
+CANNOT SOURCE: refrigerator: materials split (blend of a recycling breakdown and a glass-door EPD) and weight 173 lb (sibling model); why: no bill of materials or weight for GTE18GTNRWW; proposed swap: a refrigerator with a manufacturer EPD that lists mass by material (the environdec EPD already cited is for a glass-door design).
+CANNOT SOURCE: refrigerator: fun fact source URL, why: https://pirg.org/edfund/articles/can-refrigerators-be-more-efficient/ returned 403 and could not be read; proposed swap: a DOE or ENERGY STAR page that states the 1970s-to-today energy change.

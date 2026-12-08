@@ -141,7 +141,7 @@
     "year": 1959,
     "nominal_usd": 27500,
     "today_usd": 304000,
-    "cpi_note": "BLS CPI-U annual average, 1959 (29.1) -> 2025 (about 322)",
+    "cpi_note": "BLS CPI-U annual average, 1959 (29.1) -> 2025 (322.0, base-year CPI used for all puzzles); $27,500 x 322.0 / 29.1 = $304,000",
     "what": "One bought outright, though most were leased",
     "sources": [
       "https://en.wikipedia.org/wiki/Xerox_914"

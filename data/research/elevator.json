@@ -35,23 +35,23 @@
       "https://www.kone.com/en/Images/KONE_MonoSpace_700_EPD_2205_tcm17-115859.pdf",
       "https://www.iso.org/standard/60951.html"
     ],
-    "notes": "Physics estimate. Counterweight balances the empty car plus 45% of rated load, so a full car (1,588 kg) leaves 55% = 873 kg unbalanced. Lifting 873 kg at 1.78 m/s (350 ft/min) takes 873 x 9.81 x 1.78 = 15.2 kW. Overall efficiency of a permanent-magnet gearless machine, drive and hoistway about 78% (estimate), so 19.5 kW in. Machine noise (about 70-80 dB near the machine) is well under 0.01 W of sound, so no sound band is shown. An independent blind check using VA design criteria (gearless 90% mechanical efficiency, counterweight at car plus 40% of load) got 20.5 kW in and 81% efficiency, close to this.",
+    "notes": "Calculation. TK Elevator sizes the counterweight at the car weight plus 40 to 50% of rated load (https://tkelevator.com/us-en/tools/classroom-on-demand/counterweights.html); 45% is the midpoint. A full car (1,588 kg) then leaves 55% = 873 kg unbalanced. Lifting 873 kg at 1.78 m/s (350 ft/min) takes 873 x 9.81 x 1.78 = 15.2 kW. Dividing by an overall efficiency of 78% for machine, drive and hoistway gives 19.5 kW in. The 78% has no published source that was read for this unit and stays an estimate (CANNOT SOURCE). Machine noise (about 70-80 dB near the machine) is well under 0.01 W of sound, so no sound band is shown. An independent blind check using VA design criteria (gearless 90% mechanical efficiency, counterweight at car plus 40% of load) got 20.5 kW in and 81% efficiency, close to this.",
     "estimate": true
   },
   "day": {
     "scenario": "A weekday in a 10-story office building: morning rush up, steady midday trips, a lunch peak, an evening rush down, then standby overnight",
     "measure": "Power from the wall",
-    "base_watts": 150,
+    "base_watts": 82,
     "segments": [],
     "cycles": [
       {
         "start": "06:30",
         "end": "08:00",
         "on_min": 1,
-        "off_min": 5,
+        "off_min": 3,
         "on_watts": 8000,
-        "off_watts": 300,
-        "pulse_seconds": 20
+        "off_watts": 208,
+        "pulse_seconds": 7.4
       },
       {
         "start": "08:00",
@@ -59,60 +59,62 @@
         "on_min": 1,
         "off_min": 1,
         "on_watts": 19500,
-        "off_watts": 300,
-        "pulse_seconds": 20
+        "off_watts": 208,
+        "pulse_seconds": 7.4
       },
       {
         "start": "09:30",
         "end": "11:45",
         "on_min": 1,
-        "off_min": 4,
+        "off_min": 2,
         "on_watts": 7000,
-        "off_watts": 300,
-        "pulse_seconds": 20
+        "off_watts": 208,
+        "pulse_seconds": 7.4
       },
       {
         "start": "11:45",
         "end": "13:30",
         "on_min": 1,
-        "off_min": 2,
+        "off_min": 1,
         "on_watts": 10000,
-        "off_watts": 300,
-        "pulse_seconds": 20
+        "off_watts": 208,
+        "pulse_seconds": 7.4
       },
       {
         "start": "13:30",
         "end": "16:45",
         "on_min": 1,
-        "off_min": 4,
+        "off_min": 2,
         "on_watts": 7000,
-        "off_watts": 300,
-        "pulse_seconds": 20
+        "off_watts": 208,
+        "pulse_seconds": 7.4
       },
       {
         "start": "16:45",
         "end": "18:30",
         "on_min": 1,
-        "off_min": 2,
+        "off_min": 1,
         "on_watts": 4000,
-        "off_watts": 300,
-        "pulse_seconds": 20
+        "off_watts": 208,
+        "pulse_seconds": 7.4
       },
       {
         "start": "18:30",
         "end": "22:00",
         "on_min": 1,
-        "off_min": 15,
+        "off_min": 11,
         "on_watts": 5000,
-        "off_watts": 200,
-        "pulse_seconds": 20
+        "off_watts": 120,
+        "pulse_seconds": 7.4
       }
     ],
     "produces": false,
     "sources": [
-      "https://www.iso.org/standard/60951.html"
+      "https://cdn.standards.iteh.ai/samples/60951/f69235b87f6b4511855b47f503f23cc7/ISO-25745-2-2015.pdf",
+      "https://www.mdpi.com/2071-1050/14/8/4779/htm",
+      "https://www.kone.nl/Images/KONE_MonoSpace_700_EPD_22012714_tcm30-94408.pdf"
     ],
-    "notes": "Estimate. ISO 25745-2 splits elevator energy into running and standby; the pattern here follows the usual office traffic peaks. Standby 150 W overnight (controller, door operator, cab lights off) and 300 W idle by day with cab lights and fan on. Morning up-peak trips carry full cars up at about 19.5 kW; evening down-peak trips draw little because full cars descend with gravity helping. Idle and standby lowered 2026-12-04 so the year total (about 6,000 kWh) sits near a scaled KONE environmental declaration (about 5,000 kWh). Each trip lasts about 20 seconds (pulse_seconds); it is drawn one minute wide so it shows, and hover gives its real length.",
+    "notes": "Trip count: ISO 25745-2:2015 Table 1 sets usage category 3 (medium) at 300 trips a day; the schedule has 22.5 + 45 + 45 + 52.5 + 65 + 52.5 + 17.5 = 300 trips (06:30-22:00). Trip length: ISO Table 2 puts the average travel at 49% of full travel for more than 3 stops. The KONE MonoSpace 700 EPD gives 12 m for 5 stops, 3.0 m a floor, so 10 stops is 27 m and an average trip is 13.2 m. At 1.78 m/s that is 13.2 / 1.78 = 7.4 s at full speed (pulse_seconds; ramps and doors not counted). Idle and standby: measured on a six-floor commercial office lift in Sustainability 2022, 14(8), 4779: idle 208 W, standby 120.1 W after 5 min, 81.7 W after 30 min. Idle (208 W) is used by day when trips come every 2 to 4 minutes, 120 W in the evening when gaps are 11 minutes, 82 W overnight (22:00 to 06:30, the base level). Integration: trips 5.45 kWh (trips x level x 7.4 s / 3600) + idle 2.38 kWh + evening standby 0.42 kWh + night 0.70 kWh = 8.9 kWh a day, about 3,300 kWh a year. Published comparisons: KONE MonoSpace 700 (1,600 kg, 1.0 m/s, 12 m, usage category 3) 1,184 kWh a year; the same paper's six-floor office lift (usage category 4, 589 trips) 6,423 kWh a year. The power level of each trip (4 to 19.5 kW, set by how full the cars are) has no published source because the ISO average-load table is paywalled; it stays an estimate. Each trip is drawn one minute wide so it shows, and hover gives its real length.",
     "estimate": true
   },
   "peak_watts": 19500,
@@ -120,15 +122,11 @@
     "split": [
       [
         "Steel",
-        64
-      ],
-      [
-        "Iron",
-        8
+        72
       ],
       [
         "Concrete",
-        23
+        24
       ],
       [
         "Plastic",
@@ -136,15 +134,14 @@
       ],
       [
         "Other",
-        4
+        3
       ]
     ],
     "total_weight": "about 6,950 kg (15,300 lb) for a comparable 1,600 kg-rated machine-room-less unit; a 10-story hoistway adds rails and ropes",
     "sources": [
       "https://www.kone.nl/Images/KONE_MonoSpace_700_EPD_22012714_tcm30-94408.pdf"
     ],
-    "notes": "KONE MonoSpace 700 EPD (2019), read directly: 1,600 kg rated load, 1.0 m/s, 5 stops, 12 m travel; total mass 6,953 kg; ferrous metals (zinc-coated, stainless and cold-rolled steel, cast iron) 72.11%; inorganic materials (concrete, glass) 24.62%, mostly the concrete counterweight filler ('a counterweight made of concrete'); non-ferrous metals (aluminium, copper) 1.10%; plastics and rubbers 1.00%; electronics 0.76%; plywood 0.29%; other 0.13%. Estimates: the steel/cast iron split (the cast-iron hoisting machine and sheaves about 8%), concrete taken as 23 of the 24.6 inorganic points. Other = non-ferrous metals, glass, electronics, plywood and glue. The EPD unit is shorter and slower than this 10-story unit, which would carry more rail and rope steel.",
-    "estimate": true,
+    "notes": "KONE MonoSpace 700 EPD (2019), summary page, kg of 6,953 kg total: steel (all types, includes cast iron) 5,014 = 72.1%; concrete 1,683 = 24.2%; plastics 69 = 1.0%; electronics 53, aluminium 39, copper 37, plywood 20, calcium carbonate 17, glass 11, others 9, together 186 = 2.7%. Rounded: Steel 72, Concrete 24, Plastic 1, Other 3. The EPD does not split out cast iron, so no Iron share is shown. The EPD unit (1,600 kg, 1.0 m/s, 5 stops, 12 m) is the closest published machine-room-less unit of this load; a 10-story unit would carry more rail and rope steel.",
     "weight_lb": 15300
   },
   "price": {
@@ -171,8 +168,8 @@
   "how_it_works": "Steel ropes hang the car on one side of a grooved wheel and a heavy counterweight on the other, so the motor only has to lift the difference. An electric motor turns the wheel, and friction between the ropes and the grooves moves the car up or down. Guide rails keep the car straight, and a governor trips safety brakes that grip the rails if the car ever goes too fast. A controller answers calls from each floor and slows the car to stop level with the landing.",
   "clue_notes": [
     "Electricity in and lifting (potential energy) out, with most of the input becoming useful lift.",
-    "Short, sharp bursts of power all day, packed tight in the morning and at lunch, with a low standby draw all night.",
-    "Mostly steel and iron in rails, ropes, car and frame, plus about a quarter concrete: the filler of a heavy counterweight.",
+    "Short, sharp bursts of power all day, packed tight in the morning and at lunch, with a low standby draw all night: about 300 trips a day.",
+    "Mostly steel in rails, ropes, car and frame, plus about a quarter concrete: the filler of a heavy counterweight.",
     "About two hundred thousand dollars installed.",
     "Found in office and other commercial buildings.",
     "A drawing of a platform hung between two toothed uprights, with ropes, a drum and a counterweight."

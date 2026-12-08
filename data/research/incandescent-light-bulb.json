@@ -25,16 +25,10 @@
         "label": "visible light"
       },
       {
-        "form": "Light",
-        "watts": 45,
-        "useful": false,
-        "label": "infrared, felt as warmth"
-      },
-      {
         "form": "Heat",
-        "watts": 12,
+        "watts": 57,
         "useful": false,
-        "label": "heat carried off through its body"
+        "label": "infrared and warmth from the bulb"
       }
     ],
     "sources": [
@@ -42,48 +36,37 @@
       "https://www.energystar.gov/products/lighting_fans/light_bulbs/learn_about_led_bulbs",
       "https://www.1000bulbs.com/product/111176/GE-41028-4PK.html"
     ],
-    "notes": "Penn State puts visible light at about 5% of input (3 W); DOE and ENERGY STAR round it to 10% light and 90% heat. Most of the waste leaves as infrared radiation (Light category per the brief). The 45 W infrared / 12 W conducted split is an estimate based on the filament radiating most of its power.",
-    "estimate": true
+    "notes": "Penn State (EGEE 102): about 5 percent of the electrical energy becomes visible light and the rest is emitted as heat or infrared radiation. 5% x 60 W = 3 W light; 60 W - 3 W = 57 W heat and infrared. The earlier split of the 57 W into infrared and conducted heat is dropped because no published figure for a 60 W bulb was found. DOE and ENERGY STAR round the same split to 10% light and 90% heat."
   },
   "day": {
-    "scenario": "A living room lamp on a winter weekday: on before work, then from dusk until bed",
+    "scenario": "A living room lamp on for the national average of 2.0 hours a day, in the evening",
     "measure": "Power from the wall",
     "base_watts": 0,
     "segments": [
       {
-        "start": "06:30",
-        "end": "07:30",
+        "start": "19:00",
+        "end": "21:00",
         "watts": 60,
-        "label": "morning before work"
-      },
-      {
-        "start": "17:00",
-        "end": "23:00",
-        "watts": 60,
-        "label": "dusk until bed"
+        "label": "evening"
       }
     ],
     "cycles": [],
     "produces": false,
     "sources": [
-      "https://www.energy.gov/sites/default/files/2021-08/ES-EE%20Lighting_080921.pdf"
+      "https://www.osti.gov/servlets/purl/1219460"
     ],
-    "notes": "Usage pattern is an estimate; 7 hours a day is on the high side for one lamp but typical for a main living room light in winter. Pure on/off with no standby."
+    "notes": "DOE 2010 U.S. Lighting Market Characterization (Navigant), Table 4.14: lamps in living and family rooms run 2.0 hours a day on average (logger data). Integral: 2.0 h x 60 W = 120 Wh a day. The study gives the daily total, not the clock times; the 19:00 to 21:00 placement is only where the block sits. Pure on/off with no standby."
   },
   "peak_watts": 60,
   "materials": {
     "split": [
       [
         "Glass",
-        82
+        87
       ],
       [
         "Aluminum",
-        8
-      ],
-      [
-        "Copper",
-        2
+        5
       ],
       [
         "Other",
@@ -92,17 +75,17 @@
     ],
     "total_weight": "about 1.1 oz (32 g)",
     "sources": [
-      "https://satco.com/products/S3938"
+      "https://satco.com/products/S3938",
+      "https://ledvance.com/en-uk/company/sustainability/product-sustainability/lca-pep/lca-of-an-incandescent-lamp"
     ],
-    "notes": "Weight from a SATCO 60 W A19 spec (0.07 lb). Split is an estimate: thin glass envelope plus glass stem and black glass insulator in the base; aluminum screw shell; copper-clad lead-in wires; Other = basing cement, solder, nickel and molybdenum supports and a tungsten filament weighing a few hundredths of a gram.",
-    "estimate": true,
+    "notes": "Weight from a SATCO 60 W A19 spec (0.07 lb). Split from the LEDVANCE life cycle analysis of an incandescent lamp (Classic A CL 40, 40 W; the page says its materials stand in for incandescent lamps generally). Masses in grams: glass 20.54, aluminum 1.15, cement 1.45, ferrous metal 0.084, other non-ferrous metal 0.2095, other 0.163; total 23.6. Shares: glass 87.0%, aluminum 4.9%, the remaining 8.1% (cement, steel, other metals, chemicals) is Other. The 40 W lamp is the closest published inventory; a 60 W bulb has a heavier glass envelope, so shares are approximate.",
     "weight_lb": 0.07
   },
   "price": {
     "year": 2014,
     "nominal_usd": 0.37,
     "today_usd": 0.5,
-    "cpi_note": "BLS CPI-U annual averages: 2014 = 236.736; 2025 = 322.1 (mean of BLS 2025 half-year indexes 320.229 and 324.000; October 2025 was not collected)",
+    "cpi_note": "BLS CPI-U annual averages: 2014 = 236.736; 2025 = 322.0 (base-year CPI used for all puzzles). $1.47 / 4 = $0.3675; x 322.0 / 236.736 = $0.50",
     "what": "One, sold in a four-pack",
     "sources": [
       "https://www.dallasnews.com/business/technology/2014/04/04/the-cost-savings-analysis-of-different-light-bulbs/",
@@ -122,7 +105,7 @@
   "how_it_works": "Current flows through a thin coiled tungsten wire, the filament. The wire resists the current and heats to about 2,500 C, hot enough to glow white. The glass bulb holds an inert gas, not air, so the hot wire does not burn up. Most of the energy leaves as infrared heat; only a few percent becomes visible light.",
   "clue_notes": [
     "Electricity goes in and almost all of it comes out as heat and infrared; only a sliver is the useful output.",
-    "Square blocks of a steady 60 W, on in the early morning and again all evening, off at night and during the day.",
+    "One square block of a steady 60 W for a couple of hours in the evening, off the rest of the day.",
     "Almost all glass, with a small aluminum base.",
     "Less than a dollar: something sold in packs.",
     "Found in lamps and ceiling fixtures in every room of a house.",

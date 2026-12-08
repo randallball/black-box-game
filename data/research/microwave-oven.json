@@ -26,21 +26,9 @@
       },
       {
         "form": "Heat",
-        "watts": 561,
+        "watts": 590,
         "useful": false,
-        "label": "electronics losses"
-      },
-      {
-        "form": "Motion",
-        "watts": 25,
-        "useful": false,
-        "label": "cooling fan"
-      },
-      {
-        "form": "Light",
-        "watts": 4,
-        "useful": false,
-        "label": "a small lamp"
+        "label": "losses in the tube and electronics, blown out the vents"
       }
     ],
     "sources": [
@@ -48,13 +36,12 @@
       "https://shop.panasonic.com/products/1-2-cu-ft-inverter-microwave-1200w-nn-sn686sr",
       "https://www.govinfo.gov/content/pkg/FR-2010-07-22/html/2010-17773.htm"
     ],
-    "notes": "Input 1,480 W is Panasonic's power-consumption spec. Its 1,200 W cooking-power rating comes from the IEC water-heating test, which favors the oven, so useful output uses DOE measurements instead: 53 ovens tested with a water load gave 55 to 62% cooking efficiency (Federal Register 2010-07-22); 60% of 1,480 W = 890 W. The microwaves are shown as Light, the game's category for radio waves and microwaves; they become heat inside the food. The rest is an estimate: fan and turntable about 25 W, lamp light about 4 W (counted as waste), and about 560 W of heat from the magnetron and inverter, blown out the vents. Checked against an independent blind estimate (data/verify), which gives the same split.",
-    "estimate": true
+    "notes": "Input 1,480 W is Panasonic's power-consumption spec. Its 1,200 W cooking-power rating comes from the IEC water-heating test, which favors the oven, so useful output uses DOE measurements instead: 53 ovens tested with a water load gave 55 to 62% cooking efficiency (Federal Register 2010-07-22); 60% of 1,480 W = 890 W. The microwaves are shown as Light, the game's category for radio waves and microwaves; they become heat inside the food. Everything else is the remainder: 1,480 - 890 = 590 W, shown as heat. It includes the tube and inverter losses plus the fan, turntable motor and lamp, whose power draws are not published for this model and all end as heat in the room, so they are not split out. Checked against an independent blind estimate (data/verify), which gives the same split."
   },
   "day": {
-    "scenario": "A weekday at home: coffee reheat in the morning, leftovers at lunch, defrosting and reheating at dinner, popcorn at night",
+    "scenario": "A weekday at home: coffee reheat in the morning, leftovers at lunch, steamed vegetables at dinner, popcorn at night",
     "measure": "Power from the wall",
-    "base_watts": 1,
+    "base_watts": 0.7,
     "segments": [
       {
         "start": "07:30",
@@ -67,12 +54,6 @@
         "end": "12:18",
         "watts": 1480,
         "label": "lunch leftovers"
-      },
-      {
-        "start": "18:00",
-        "end": "18:08",
-        "watts": 500,
-        "label": "defrosting chicken at low power"
       },
       {
         "start": "18:40",
@@ -92,9 +73,9 @@
     "sources": [
       "https://www.govinfo.gov/content/pkg/FR-2023-06-20/html/2023-12958.htm",
       "https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-sn686sazh/",
-      "https://www.energy.gov/eere/buildings/articles/mwo-ecs-rfi-faq"
+      "https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/mwo_snopr_ch7_energyuse.pdf"
     ],
-    "notes": "Uses and times are an estimate of a typical household; about 20 minutes of cooking a day. Integrated, the trace gives about 0.46 kWh of cooking a day plus 1 W standby, about 178 kWh a year, close to DOE's average of 166 kWh a year per microwave. Standby of 1 W (clock display) is the federal limit for ovens built before June 2026 (0.6 W after). An inverter oven runs defrost at reduced continuous power; 500 W is an estimate."
+    "notes": "Use time: DOE's energy-use analysis for microwave ovens (chapter 7) gives an average of 71 operating hours a year, 71 x 60 / 365 = 11.7 minutes a day. The trace has four runs at full power: 2 + 3 + 4 + 3 = 12 minutes a day, within 3% of that. Run times inside the day are illustrative; the daily total is the sourced part. Power while running is Panasonic's 1,480 W consumption spec. Integrated: 12 min x 1,480 W = 296 Wh a day, 108 kWh a year, plus standby. Standby 0.7 W: DOE's 2023 notice lists tested standby power of 1 W (15% of models), 0.8 W (45%), 0.6 W (29%) and 0.4 W (11%) for countertop ovens, a weighted average of 0.15 x 1 + 0.45 x 0.8 + 0.29 x 0.6 + 0.11 x 0.4 = 0.73 W, rounded to 0.7 W; about 6 kWh a year. The earlier low-power defrost run is dropped because no published level exists for it."
   },
   "peak_watts": 1480,
   "materials": {

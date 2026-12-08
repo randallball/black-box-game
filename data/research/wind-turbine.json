@@ -143,12 +143,12 @@
     "year": 2010,
     "nominal_usd": 495000,
     "today_usd": 731000,
-    "cpi_note": "LBNL gives turbine prices in 2010 dollars; BLS CPI-U annual average 2010 (218.056) -> 2025 (about 322.1)",
+    "cpi_note": "LBNL gives turbine prices in 2010 dollars; BLS CPI-U annual average 2010 (218.056) -> 2025 (322.0, base-year CPI used for all puzzles)",
     "what": "One unit at the US average price, not counting foundation or grid hookup",
     "sources": [
       "https://eta-publications.lbl.gov/sites/default/files/lbnl-5119e.pdf"
     ],
-    "notes": "Review 2026-12-04: LBNL-5119E reports US turbine prices at a low of about $750/kW from 2000 to 2002, stated in 2010 dollars (Figure ES-1 axis: 2010 $/kW). 660 kW x $750 = $495,000 in 2010 dollars; x 322.1 / 218.056 = $731,000. The earlier entry treated it as 2001 dollars and used the 2024 index ($877,000)."
+    "notes": "Review 2026-12-04: LBNL-5119E reports US turbine prices at a low of about $750/kW from 2000 to 2002, stated in 2010 dollars (Figure ES-1 axis: 2010 $/kW). 660 kW x $750 = $495,000 in 2010 dollars; x 322.0 / 218.056 = $731,000. The earlier entry treated it as 2001 dollars and used the 2024 index ($877,000)."
   },
   "patent": {
     "number": "US 4,353,681",

@@ -184,7 +184,7 @@
     "year": 1919,
     "nominal_usd": 53600,
     "today_usd": 998000,
-    "cpi_note": "BLS CPI-U annual averages: 1919 = 17.3; 2025 = 322.1 (mean of BLS 2025 half-year indexes 320.229 and 324.000; October 2025 was not collected)",
+    "cpi_note": "BLS CPI-U annual averages: 1919 = 17.3; 2025 = 322.0 (project base). 53,600 x 322.0 / 17.3 = 997,600, rounded to 998,000",
     "what": "One new unit, built to a standard government design",
     "sources": [
       "https://www.asterhobby.com/pdf/railwayhistory/2017_18_USRA_Mikado.pdf",

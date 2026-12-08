@@ -17,3 +17,12 @@
 - Fun fact says 85-90% of washer energy goes to heating water (Penn State EGEE 102). With this trace the machine is about 18% of the label energy, so water is about 82%. Close enough given the label mixes warm and cold cycles; flag if you want them to agree exactly.
 - Standby 1 W is an estimate; plausible for an electronic-control washer.
 - First built 1908 Thor: widely cited; earlier electric washers were advertised from about 1904, so "first" is contested. The entry does not claim "first".
+
+## Firm-up 2026-12-07
+- energy input 220 W -> 325 W, motion 125 -> 185, heat 95 -> 140: label 290 kWh/yr (electric heater $34, gas heater $20, six loads a week, $0.12/kWh, $1.09/therm) split with the DOE method (gas heater 0.75 efficiency, 3,412 Btu/kWh) gives machine 80 kWh/yr, water heating 210 kWh/yr; 80 / 312 loads = 0.256 kWh a load; over 47 min = 325 W. https://pdf.lowes.com/productdocuments/52eb81ac-c4cd-4af9-ac51-693225cf8083/44123723.pdf and https://www.law.cornell.edu/cfr/text/10/appendix-J2_to_subpart_B_of_part_430
+- day phase powers 12/250/350/12/250/90/500/300 W -> 18/370/520/18/370/130/740/440 W so the trace integrates to 254 Wh (0.256 kWh target); peak_watts 500 -> 740. Phase lengths and the shape of the cycle are unchanged and unsourced.
+- fun fact "85-90% of the energy goes to heating the water" -> "the machine itself uses only about 80 of the 290 kWh a year; the other 210 kWh heats the water" (72% water). The trace and the fun fact now agree, both from the label. Penn State's 85-90% (https://courses.ems.psu.edu/egee102/node/2404) is named in the energy notes as a broader figure.
+- price $899 -> $933 (P.C. Richard regular price $932.97, read 2026-12-07), https://www.pcrichard.com/whirlpool-27.75-in-4.8-cu-ft-top-load-washer-with-2-in-1-removable-agitator-white/WTW5057LW.html
+- weight 120 lb confirmed on the same page (120 lbs).
+- DOE test method counts 295 cycles a year (Appendix J2), noted; the label uses 312.
+CANNOT SOURCE: washing-machine: motor and drive efficiency 57% (motion 185 W), phase lengths and shape of the 47-minute cycle, 1 W standby, sound 0.0001 W, materials split; why: no per-phase power or bill of materials found for this model; proposed swap: a washer with a published bill of materials and per-cycle power trace, for example a European washer covered by the EU Ecodesign preparatory study for household washing machines, or keep this unit and cite a lab power-vs-time log of a top-loader.

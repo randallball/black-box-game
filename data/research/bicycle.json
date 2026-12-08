@@ -13,20 +13,20 @@
     "ins": [
       {
         "form": "Motion",
-        "watts": 110,
+        "watts": 100,
         "label": "pushed by a person"
       }
     ],
     "outs": [
       {
         "form": "Motion",
-        "watts": 105,
+        "watts": 96,
         "useful": true,
         "label": "moving the rider forward"
       },
       {
         "form": "Heat",
-        "watts": 5,
+        "watts": 4,
         "useful": false,
         "label": "friction in moving parts"
       }
@@ -35,72 +35,35 @@
       "https://en.wikipedia.org/wiki/Bicycle_performance",
       "https://www.sciencedaily.com/releases/1999/08/990819180058.htm"
     ],
-    "notes": "Physics estimate, set to the 110 W the day trace shows for flat riding. Rider 80 kg plus 18 kg bike on a flat road. Power at the wheel = rolling resistance 0.006 x 98 x 9.81 x v plus air drag 0.5 x 1.2 x 0.6 m2 x v^3; 105 W at the wheel gives v of about 5.8 m/s (21 km/h, 13 mph): rolling 34 W plus air 71 W. Drivetrain efficiency about 95.5% (Wikipedia: derailleur systems lose 1-7%; Johns Hopkins chain tests found 81-98.6%, lower at moderate power), so 5 W of the rider's 110 W is lost as friction heat. An independent blind check got 100 W in and 96% efficiency. The useful output is the motion that carries the rider; at steady speed it is spent against air and tires.",
-    "estimate": true
+    "notes": "Wikipedia (Bicycle performance): \"A person pedalling with 100 W power can achieve 5.5 m/s on a roadster\" on the flat, about 20 km/h, so the rider puts in 100 W. The same page puts the loss in a derailleur drivetrain at 1 to 7 percent of pedal power; the midpoint, 4 percent, gives 4 W lost as friction heat and 96 W reaching the wheel. The Johns Hopkins chain tests (ScienceDaily) span 81 to 98.6 percent, a wider range that brackets this. The useful output is the motion that carries the rider; at steady speed it is spent against air and tires."
   },
   "day": {
-    "scenario": "A weekday commute of about 8 km each way, with one short hill each direction",
+    "scenario": "A weekday commute on the flat, 19 minutes each way, morning and evening",
     "measure": "Power put in by a person",
     "base_watts": 0,
     "segments": [
       {
         "start": "07:40",
-        "end": "07:52",
-        "watts": 110,
-        "label": "riding to work on the flat"
-      },
-      {
-        "start": "07:52",
-        "end": "07:55",
-        "watts": 250,
-        "label": "climbing the hill"
-      },
-      {
-        "start": "07:55",
-        "end": "07:57",
-        "watts": 20,
-        "label": "coasting down the far side"
-      },
-      {
-        "start": "07:57",
-        "end": "08:05",
-        "watts": 110,
-        "label": "riding to work on the flat"
+        "end": "07:59",
+        "watts": 100,
+        "label": "riding to work"
       },
       {
         "start": "17:30",
-        "end": "17:38",
-        "watts": 110,
-        "label": "riding home on the flat"
-      },
-      {
-        "start": "17:38",
-        "end": "17:41",
-        "watts": 250,
-        "label": "climbing the hill"
-      },
-      {
-        "start": "17:41",
-        "end": "17:43",
-        "watts": 20,
-        "label": "coasting down the far side"
-      },
-      {
-        "start": "17:43",
-        "end": "17:56",
-        "watts": 110,
-        "label": "riding home on the flat"
+        "end": "17:49",
+        "watts": 100,
+        "label": "riding home"
       }
     ],
     "cycles": [],
     "produces": false,
     "sources": [
-      "https://en.wikipedia.org/wiki/Bicycle_performance"
+      "https://en.wikipedia.org/wiki/Bicycle_performance",
+      "https://www.census.gov/newsroom/archives/2014-pr/cb14-86.html"
     ],
-    "notes": "Estimate. Wikipedia gives 100 W for about 20 km/h on an upright roadster; a heavier 10-speed at 110 W cruises near 20 km/h, so 8 km takes about 25 minutes. Hill effort of 250 W is a hard but sustainable few-minute push for an untrained adult (about 2x the one-hour level per Wikipedia). Traffic-light stops are left out.",
-    "estimate": true
+    "notes": "Census Bureau (2008-2012 ACS): the median commute for people who bike to work is about 19.3 minutes, rounded to 19. Power is the 100 W that Wikipedia (Bicycle performance) gives for about 20 km/h on the flat, so 19 minutes covers about 6 km. Integral: 2 trips x 19 min x 100 W = 63 Wh a day. The sources give the trip length, not the clock times; the 07:40 and 17:30 starts only place the two rides."
   },
-  "peak_watts": 250,
+  "peak_watts": 100,
   "materials": {
     "split": [
       [
@@ -137,7 +100,7 @@
     "year": 1973,
     "nominal_usd": 102.95,
     "today_usd": 747,
-    "cpi_note": "BLS CPI-U annual averages: 1973 = 44.4; 2025 = 322.1 (mean of BLS 2025 half-year indexes 320.229 and 324.000; October 2025 was not collected)",
+    "cpi_note": "BLS CPI-U annual averages: 1973 = 44.4; 2025 = 322.0 (base-year CPI used for all puzzles). $102.95 x 322.0 / 44.4 = $747",
     "what": "One new, from a mail-order catalog",
     "sources": [
       "https://bikehistory.org/bikes/varsity/",
@@ -154,10 +117,10 @@
     "drawing_description": "Side view of a pedal velocipede facing left, on a ground line. Two spoked wheels of nearly equal size, the forward wheel A slightly larger, sit one in front of the other, each drawn as a circle with a thick tire and about twelve straight spokes. A single bar C, like a long flattened arch, runs over the top of both wheels and connects them, with short downward arms at each end reaching the wheel axles. On top of bar C, near its middle, a saddle-seat H rests on a flat spring I that curves up from the bar. At the front, the forward wheel turns in a fork whose top carries a crosswise handlebar D, D with a grip at each end. On the hub of the forward wheel, short crank arms E carry small rocking treadles F (pedals). Callouts: A front drive wheel, B rear wheel, C connecting bar, D handles, E cranks, F treadles, H seat, I spring. Wheel spokes and proportions are inferred; check against the drawing sheet.",
     "url": "https://patents.google.com/patent/US59915A/en"
   },
-  "how_it_works": "The rider pushes pedals around on cranks, and a chain carries that turning to a sprocket on the rear wheel. A derailleur shifts the chain between sprockets of different sizes so the rider can trade speed for easier pedaling on hills. Steel tubes hold the rider up over two narrow wheels, and the bike stays upright through steering and forward motion. About 95 percent of the rider's effort reaches the rear wheel; on a flat road most of it goes into pushing air aside, and the rest into flexing the tires.",
+  "how_it_works": "The rider pushes pedals around on cranks, and a chain carries that turning to a sprocket on the rear wheel. A derailleur shifts the chain between sprockets of different sizes so the rider can trade speed for easier pedaling on hills. Steel tubes hold the rider up over two narrow wheels, and the bike stays upright through steering and forward motion. About 96 percent of the rider's effort reaches the rear wheel; on a flat road most of it goes into pushing air aside, and the rest into flexing the tires.",
   "clue_notes": [
     "The only input is human effort as motion, about a hundred watts, and nearly all of it comes back out as motion that carries the rider forward.",
-    "Two short bursts near 8 in the morning and 5:30 in the evening, a pattern that matches a trip to work and back.",
+    "Two short blocks of steady effort near 8 in the morning and 5:30 in the evening, a pattern that matches a trip to work and back.",
     "Almost all steel, with some rubber, and light enough to lift with one hand.",
     "A few hundred of today's dollars.",
     "It is a vehicle that one person rides.",

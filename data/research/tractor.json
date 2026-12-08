@@ -26,15 +26,9 @@
       },
       {
         "form": "Heat",
-        "watts": 57305.9,
+        "watts": 57306,
         "useful": false,
         "label": "radiator and exhaust"
-      },
-      {
-        "form": "Sound",
-        "watts": 0.1,
-        "useful": false,
-        "label": "engine noise"
       }
     ],
     "sources": [
@@ -42,8 +36,7 @@
       "https://en.wikipedia.org/wiki/Farmall_H",
       "https://afdc.energy.gov/fuels/properties"
     ],
-    "notes": "Nebraska test (gasoline): 26.20 belt hp at 2.3 gal/hr (tractordata). Gasoline 114,000 BTU/gal lower heating value (DOE AFDC), so 2.3 gal/hr = 76843 W. Efficiency about 25%. Sound power about 50 W is an estimate. Review 2026-12-04: sound was 50 W, which is about 137 dB of sound power, far above any engine; replaced with 0.1 W (about 110 dB(A) sound power, estimate; the blind check put it at 0.03 W). Heat raised to match.",
-    "estimate": false
+    "notes": "Nebraska test (gasoline), maximum belt power: 26.20 hp at 2.3 gal/hr (tractordata). Gasoline 114,000 BTU/gal lower heating value (DOE AFDC), so 2.3 gal/hr = 2.3 x 114,000 / 3.412 = 76,843 W in. Motion out = 26.20 hp x 745.7 W/hp = 19,537 W. Efficiency 19,537 / 76,843 = 25.4%. Heat = 76,843 - 19,537 = 57,306 W. Engine noise is a tiny fraction of the input and no published measurement of its sound power exists for this model, so no sound output is listed; it is counted inside the heat."
   },
   "day": {
     "scenario": "A spring day plowing a field with a two-bottom plow, with a lunch break and a drive back to the barn",
@@ -53,54 +46,56 @@
       {
         "start": "06:45",
         "end": "07:00",
-        "watts": 16705,
+        "watts": 31073,
         "label": "warming up and hitching the plow"
       },
       {
         "start": "15:00",
         "end": "15:40",
         "watts": 76843,
-        "label": "heavy ground on a slope, engine at full load"
+        "label": "heavy ground, engine at full load with no turning breaks"
       },
       {
         "start": "17:30",
         "end": "17:45",
-        "watts": 40092,
-        "label": "driving back to the barn in road gear"
+        "watts": 31073,
+        "label": "driving back to the barn, engine at governed speed, light load"
       }
     ],
     "cycles": [
       {
         "start": "07:00",
         "end": "11:30",
-        "on_min": 12,
-        "off_min": 1,
-        "on_watts": 66820,
-        "off_watts": 16705
+        "on_min": 17,
+        "off_min": 3,
+        "on_watts": 76843,
+        "off_watts": 31073
       },
       {
         "start": "12:30",
         "end": "15:00",
-        "on_min": 12,
-        "off_min": 1,
-        "on_watts": 66820,
-        "off_watts": 16705
+        "on_min": 17,
+        "off_min": 3,
+        "on_watts": 76843,
+        "off_watts": 31073
       },
       {
         "start": "15:40",
         "end": "17:30",
-        "on_min": 12,
-        "off_min": 1,
-        "on_watts": 66820,
-        "off_watts": 16705
+        "on_min": 17,
+        "off_min": 3,
+        "on_watts": 76843,
+        "off_watts": 31073
       }
     ],
     "produces": false,
     "sources": [
       "https://www.tractordata.com/farm-tractors/000/2/9/290-farmall-h-tests.html",
-      "https://forums.yesterdaystractors.com/threads/h-nebraska-tractor-test.1000743/"
+      "https://forums.yesterdaystractors.com/threads/h-nebraska-tractor-test.1000743/",
+      "https://ag.arizona.edu/crop/equipment/agmgttable3.pdf",
+      "https://store.extension.iastate.edu/Product/Estimating-Field-Capacity-of-Farm-Machines-pdf"
     ],
-    "notes": "Estimate. Plowing near rated drawbar load at about 2.0 gal/hr, idling at headland turns about 0.5 gal/hr, road travel about 1.2 gal/hr. A forum copy of the Nebraska test reports 2.26 gal/hr at 26.2 hp and about 0.93 gal/hr at near-zero load at governed speed. The day burns about 19 gallons, so the 17.5-gallon tank gets topped up at lunch.",
+    "notes": "Levels. Working at full load uses the same 2.3 gal/hr as the energy flow, 76,843 W, so the trace matches it while plowing. Light load at governed speed (headland turns, warm-up, the drive home) uses the Nebraska test's near-zero-load fuel rate, 0.93 gal/hr (forum copy of the test, read in a search excerpt): 0.93 x 114,000 / 3.412 = 31,073 W. Road travel is not a published test point, so it is shown at this lowest published rate. Schedule. Field efficiency of a moldboard plow is 85% (70-90% range, 85% typical; University of Arizona Cooperative Extension machinery table, quoted in a search excerpt, and Iowa State extension, 85%). Field efficiency is the share of time spent working, so each cycle is 17 minutes at full load and 3 minutes of turning (17 / 20 = 85%). Check by integration: cycles cover 530 min, so 450 min at 2.3 gal/hr (17.3 gal) plus 80 min at 0.93 gal/hr (1.2 gal); segments add 0.2 gal warm-up, 1.5 gal in the 40-minute full-load stretch and 0.2 gal for the drive home, about 20.5 gal for the day. The start, lunch and finish clock times are the scenario and are not a published figure.",
     "estimate": true
   },
   "peak_watts": 76843,
@@ -131,7 +126,7 @@
     "sources": [
       "https://www.tractordata.com/farm-tractors/000/2/9/290-farmall-h.html"
     ],
-    "notes": "Weight from tractordata (Wikipedia lists 2,845 lb). Split is an estimate: engine block, transmission case, rear axle housings and front bolster are cast iron; frame rails, wheels, axles, gears, sheet metal and fuel tank are steel; four rubber tires weigh about 270 lb; brass radiator core counts as Copper; Other covers babbitt, paint, glass gauges and gaskets.",
+    "notes": "Weight from tractordata (Wikipedia lists 2,845 lb). No published material breakdown found, so the split stays an estimate: engine block, transmission case, rear axle housings and front bolster are cast iron; frame rails, wheels, axles, gears, sheet metal and fuel tank are steel; four rubber tires weigh about 270 lb; brass radiator core counts as Copper; Other covers babbitt, paint, glass gauges and gaskets.",
     "estimate": true,
     "weight_lb": 3875
   },
@@ -139,7 +134,7 @@
     "year": 1940,
     "nominal_usd": 962,
     "today_usd": 22100,
-    "cpi_note": "BLS CPI-U annual averages: 1940 = 14.0; 2025 = 322.1 (mean of BLS 2025 half-year indexes 320.229 and 324.000; October 2025 was not collected)",
+    "cpi_note": "BLS CPI-U annual averages: 1940 = 14.0; 2025 = 322.0 (project base). 962 x 322.0 / 14.0 = 22,126, rounded to 22,100",
     "what": "One new unit on rubber tires, list price",
     "sources": [
       "https://www.yesterdaystractors.com/atrp/list/ih.htm",
@@ -159,7 +154,7 @@
   "how_it_works": "A four-cylinder gasoline engine turns a crankshaft, and a gearbox slows that rotation and sends it to the two big rear wheels. The front wheels sit close together so they can run between crop rows while the tall rear wheels straddle them. Plows and cultivators hitch behind or mount alongside, and a belt pulley and a power take-off shaft let the engine drive other farm machines. About a quarter of the fuel's energy becomes useful work; the rest is heat from the radiator and exhaust.",
   "clue_notes": [
     "About 75 kilowatts of fuel in for about 20 kilowatts of shaft work, the efficiency of a small gasoline engine.",
-    "A long working day from dawn to evening: a steady heavy load broken by a short idle dip every quarter hour or so, a lunch break, and a short stretch at full load.",
+    "A long working day from dawn to evening: a steady heavy load broken by a short light-load dip every twenty minutes, a lunch break, and a short low draw at each end of the day.",
     "Mostly cast iron and steel, with rubber tires, and it weighs nearly two tons.",
     "About twenty-two thousand of today's dollars, the price of a small car.",
     "Found on a farm.",

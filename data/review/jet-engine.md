@@ -18,3 +18,8 @@ Left
 - First built 1937 (Power Jets WU, first run April 1937). Von Ohain's HeS 1 ran later that year. Fine.
 - Materials split is an estimate (no public breakdown).
 - Engine price is an estimate from airliner price share; no list price found.
+
+## Firm-up 2026-12-07
+- CPI note: 2025 base stated as 322.0; 350,000 x 322.0 / 34.8 = 3,238,500 -> 3,240,000 (value unchanged).
+- Read: Scholz table has a JT8D-15A row (cruise thrust 4,920 lb at M0.80, 30,000 ft, TSFC 0.779) but no JT8D-9 row, https://www.fzt.haw-hamburg.de/pers/Scholz/links/Data_for_some_Civil_Gas_Turbine_Engines.html . Wikipedia gives -9 air flow 144.7 kg/s, weight 3,205-3,402 lb, https://en.wikipedia.org/wiki/Pratt_%26_Whitney_JT8D
+- CANNOT SOURCE: jet-engine: cruise thrust 3,500 lbf and TSFC 0.80 for the -9, the 0.39 thermal efficiency waste split, idle, climb, descent and approach fuel flows, material split, and engine price. No JT8D-9 cruise table, price, or material breakdown found; the ICAO emissions databank row for the JT8D-9 holds measured idle, approach, climb and takeoff fuel flows but I could not open the spreadsheet. Proposed swap: keep the unit and replace the day-trace fuel flows with the ICAO databank JT8D-9 row (https://www.easa.europa.eu/en/easa-and-you/environment/icao-aircraft-engine-emissions-databank, row not read). For a price, swap to an engine with a published sale price (none verified). Flags kept.

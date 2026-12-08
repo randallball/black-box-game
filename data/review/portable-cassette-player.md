@@ -13,3 +13,7 @@ Judged and left:
 - First built 1963 (Philips EL 3300 portable cassette recorder) fits "portable cassette player". If the game means the personal headphone player, 1979 is the year. Decision.
 - Materials split is an estimate (aluminum case largest); no teardown weights found.
 - SVG: ribbed stretch sections are not confirmed in the patent text; harmless. Label 8 has no leader.
+
+## Firm-up 2026-12-07
+No values changed after a second pass. A search for the bundled headphone's (MDR-3L2) sensitivity found no spec page.
+- CANNOT SOURCE: portable-cassette-player: tape drive 0.03 W, sound 0.0001 W (headphone efficiency 1-10% is a range, not a measurement), commute and jog schedule, materials split. The 0.6 W input rests on Sony's 8 h manual figure and Energizer E91 data (not re-read in this pass). Proposed swap: none needed for the input; for sound output use the headphone's published sensitivity (dB SPL per mW) from the bundled MDR headphone spec sheet, and for the schedule use a published usage survey of portable cassette use. Neither was found in this pass.

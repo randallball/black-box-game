@@ -14,3 +14,8 @@
 
 ## Judged and left
 - first_built year 1874: it is the year the game uses for "typewriter"; earlier one-offs (Mill 1714 patent, Burt 1829, Hansen 1865/1870) make the year contestable. Needs an owner decision only if the game wants "first ever built".
+
+## Firm-up 2026-12-07
+No values changed after a second pass. A second search for published key travel or typebar speed found only patents and a calculator page, no measurement.
+- Found: an Underwood Champion restorer measured key start force 40-50 gf and shift about 450 gf (https://badonoer.blogspot.com/2021/04/adjusting-for-uniform-key-pressure-on.html, https://badonoer.blogspot.com/2021/04/adjusting-shifting-force-on-underwood.html, from search snippets). These support the force input only. No source gives key travel in mm, typebar mass, carriage return work, or useful-work fraction.
+- CANNOT SOURCE: typewriter: finger and lever power (0.21 W, 0.11 W), useful motion 0.04 W, 0.32 W peak, burst schedule, materials split. Key travel, typebar energy and carriage-return force have no published measurement. Proposed swap: IBM Selectric (motor rated 1/40 hp, 115 V, 60 Hz in the 1966 manual https://kuiper.mirrorservice.org/sites/www.bitsavers.org/pdf/ibm/typewriter/selectric/241-5032-2_Selectric_Instruction_Manual_Jan66.pdf, per search result) with an owner survey of electric typewriter wattage https://typewriter.boardhost.com/viewtopic_mobile.php?id=486. The job form would stay Motion.

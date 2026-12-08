@@ -18,3 +18,10 @@
 - Tower weight 66.4 t is the database's single figure and may be the tallest tower; noted in materials notes. Unit says about 50 m hub height (within 40-55 m).
 - The patent shows a two-blade machine; the unit has three. The figure is a fair patent for the kind of machine.
 - setting_detail "On a windy ridge, one of many": "windy" is a hint but the energy flow already shows moving air in.
+
+## Firm-up 2026-12-07
+- Price: cpi_note -> $495,000 (2010 $) x 322.0 / 218.056 = $731,000, https://eta-publications.lbl.gov/sites/default/files/lbnl-5119e.pdf
+- Kept as published: 362.5 kW at 9.02 m/s, Cp 0.464, https://nrel.github.io/turbine-models/VestasV47_660kW_47.html
+- CANNOT SOURCE: wind-turbine: drivetrain loss (92% assumed, 31.5 kW), no efficiency published for the V47 gearbox and generator; proposed swap: the NREL 5 MW reference turbine, which publishes drivetrain efficiencies (NREL/TP-500-38060).
+- CANNOT SOURCE: wind-turbine: day trace hourly levels, no published hourly output for one V47; proposed swap: anchor to a published hourly wind profile such as the NREL Wind Toolkit at a named site.
+- CANNOT SOURCE: wind-turbine: materials split, only component weights are published; proposed swap: a Vestas life cycle assessment with a material mass table.

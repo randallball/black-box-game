@@ -133,15 +133,15 @@
   },
   "price": {
     "year": 2025,
-    "nominal_usd": 175000,
-    "today_usd": 175000,
+    "nominal_usd": 230000,
+    "today_usd": 230000,
     "cpi_note": "Price is a 2025 figure, so no conversion",
     "what": "One new fixed installation, before room shielding work",
     "sources": [
       "https://www.blockimaging.com/bid/72486/3-price-points-for-digital-x-ray-equipment-options",
       "https://blockimaging.com/x-ray-machine-cost-price-guide"
     ],
-    "notes": "Block Imaging (updated April 2025): new factory-built DR room $160,000 to $300,000; its 2026 guide puts fully digital rooms at $90,000 to $190,000 including install and first-year service. $175,000 is toward the low end for a new room."
+    "notes": "Block Imaging (page updated April 30, 2025, read 2026-12-07): native digital X-ray, new, $160,000 - $300,000. Midpoint (160,000 + 300,000) / 2 = $230,000. A 2025 figure, so no CPI conversion (CPI-U 2025 = 322.0 is the base year)."
   },
   "patent": {
     "number": "US 1,203,495",

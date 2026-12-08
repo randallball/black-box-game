@@ -347,7 +347,7 @@
     "year": 1968,
     "nominal_usd": 350000,
     "today_usd": 3240000,
-    "cpi_note": "BLS CPI-U annual averages: 1968 = 34.8; 2025 = 322.1 (mean of BLS 2025 half-year indexes 320.229 and 324.000; October 2025 was not collected)",
+    "cpi_note": "BLS CPI-U annual averages: 1968 = 34.8; 2025 = 322.0 (project base). 350,000 x 322.0 / 34.8 = 3,238,500, rounded to 3,240,000",
     "what": "One new unit",
     "sources": [
       "https://www.flightglobal.com/jt8d-runs-up-remarkable-longevity-record/2790.article",

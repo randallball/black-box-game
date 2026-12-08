@@ -17,3 +17,14 @@
 - Energy flow is the maximum belt load (76.8 kW in); the trace spends most of the day at 66.8 kW (2.0 gal/h). The full-load stretch 15:00-15:40 ties them together. Rated working load fits the brief's rule for engines.
 - Wikipedia's 2,845 lb weight conflicts with tractordata's 3,875 lb; kept tractordata (Nebraska test weights run higher still with ballast).
 - First built 1892 Froelich: standard claim for the first practical gasoline tractor. Steam traction engines came earlier, but the game's machine is a gasoline tractor.
+
+## Firm-up 2026-12-07
+- Day on_watts 66,820 -> 76,843 (2.3 gal/hr, Nebraska maximum belt fuel rate, same as energy flow), https://www.tractordata.com/farm-tractors/000/2/9/290-farmall-h-tests.html
+- Day off_watts 16,705 -> 31,073 (0.93 gal/hr near-zero-load Nebraska rate, read in a search excerpt of the forum copy; forum page itself returned 403), https://forums.yesterdaystractors.com/threads/h-nebraska-tractor-test.1000743/
+- Warm-up segment 16,705 -> 31,073; drive-home segment 40,092 -> 31,073 (road travel is not a published test point; shown at the lowest published rate)
+- Cycle 12 on / 1 off -> 17 on / 3 off (85% field efficiency, moldboard plow; Arizona extension table and Iowa State, both read in search excerpts), https://ag.arizona.edu/crop/equipment/agmgttable3.pdf , https://store.extension.iastate.edu/Product/Estimating-Field-Capacity-of-Farm-Machines-pdf
+- Day integrates to about 20.5 gal (17.3 + 1.2 in cycles, 1.9 in segments). Dropped the unsourced 17.5 gal tank claim.
+- Sound out 0.1 W (estimate) removed; heat 57,305.9 -> 57,306 W. Outs now 19,537 + 57,306 = 76,843 W. No published sound power exists.
+- CPI note: 2025 base stated as 322.0; $962 x 322.0 / 14.0 = $22,126 -> $22,100 (unchanged).
+- Clue note 2 reworded to match the new trace.
+- CANNOT SOURCE: tractor: day clock hours (06:45 start, lunch, 17:45 end) and material split; no published hours-per-day for one plowing day or breakdown of a Farmall H; proposed swap: keep the unit and anchor hours to the CARB 19RD002 final report, which logged engine hours on 208 farm tractors (https://ww2.arb.ca.gov/sites/default/files/2025-09/Research%20Contract%2019RD002%20Final%20Report.pdf, seen in a search result only). Flags kept on day and materials.

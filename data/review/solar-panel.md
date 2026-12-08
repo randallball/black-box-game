@@ -14,3 +14,13 @@ Changed
 
 Left
 - Output is labeled "power sent to the house" but 360 W is DC at the panel; an inverter would lose 3-4%. Too small to matter on the chart.
+
+## Firm-up 2026-12-07
+- Electricity out: 360 W -> 368 W (400 W x (1 - 0.0034 x (48.75 - 25)), NMOT 43 C), https://cdn.myced.com/images/Products/ZZ0000/ZZ3048/00000/ZZ304800090_DS.pdf and https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/cell-temperature/noct-cell-temperature/
+- Heat out: 1,524 W -> 1,516 W (remainder of 1,964 W).
+- peak_watts 359.9 -> 368; trace rescaled to a 368 W peak.
+- Weight 48.5 lb: sourced to the Qcells data sheet.
+- Price kept: $0.27/W x 400 W = $108, https://www.energy.gov/eere/solar/quarterly-solar-industry-update
+- CANNOT SOURCE: solar-panel: reflected light 80 W (4.1%); only an uncoated-glass figure of about 4% exists (https://www.arxiv.org/pdf/2101.05446); proposed swap: a test report giving reflectance of this module's coated glass.
+- CANNOT SOURCE: solar-panel: day trace shape and kWh; proposed approach: run NREL PVWatts (https://pvwatts.nrel.gov/) for 0.4 kW in Boulder in May and use its hourly output.
+- CANNOT SOURCE: solar-panel: materials split, industry averages with no Qcells bill of materials; proposed swap: a module with a published LCA or EPD listing mass shares.

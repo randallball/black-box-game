@@ -15,3 +15,7 @@ Changed
 Left, needs judgment
 - Motion 2 kW (antenna turning) is marked useful and is wider than the 1.1 kW radio band. At constant speed all drive power ends as friction and wind heat; one could fold it into heat. Kept because scanning is part of the job.
 - Materials and 40,000 lb weight remain unsourced estimates; no published breakdown found.
+
+## Firm-up 2026-12-07
+- No numbers changed. Searched for the ASR-9 prime power or input power. Found only RF output (1.1 MW peak per Wikipedia; 1.3 MW and 1,336 kW average-power sentence in https://archive.org/stream/DTIC_ADA289261/DTIC_ADA289261_djvu.txt , which is a peak-power-times-duty figure that does not match this file's 1.1 kW average and was not used) and the 50 kW standby generator. The DTIC solid-state transmitter report logs line currents but gives no kW or kVA.
+- CANNOT SOURCE: radar: 30 kW site input (and day-trace level, 2 kW antenna drive, 26.9 kW heat), and materials weight and split. No published ASR-9 primary power figure found; the 12 kW and 30 kW values both stay unsourced; proposed swap: NEXRAD WSR-88D, whose NOAA Radar Operations Center engineering pages (https://roc.noaa.gov/wsr88d/Engineering/NEXRADTechInfo.aspx) may list site power; I could not read a figure there, so confirm before swapping. Flags kept.

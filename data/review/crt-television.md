@@ -14,3 +14,10 @@ Needs a decision
 - First built 1927 (Farnsworth, all-electronic). If the game's machine is "a TV with a CRT display," Kenjiro Takayanagi showed a CRT-display TV image in December 1926, and Boris Rosing showed simple shapes on a CRT receiver in 1911. 1927 is defensible only as "first all-electronic." Not changed.
 - The museum page calls the tube 12-inch; GE sold it as 11-inch viewable. Unit text says 11-inch; fine.
 - The patent figure shows delta guns and a wire mask; the Porta-Color used in-line guns and a hole mask. The how_it_works describes the Porta-Color correctly; the drawing is the landmark patent, so acceptable.
+
+## Firm-up 2026-12-07
+Second pass (Nielsen PDF now read). Changes:
+- Evening block 18:00-23:30 (330 min) -> 18:30-23:27 (297 min). With the 45-minute morning block the day totals 342 min, which is Nielsen's 1966-67 household average of 5:42 per day. Source https://develop.nielsen.com/wp-content/uploads/sites/2/2019/04/historicalviewing.pdf (table read: 1965-66 5:32, 1966-67 5:42, 1967-68 5:46).
+- energy.estimate false -> true, since light 0.2 W and sound 0.1 W remain unsourced.
+Earlier note: Re-read https://www.earlytelevision.org/Etzold/portacolor-e.html: it gives 200 W, 14 tubes, 16 kV and a 12-inch tube, and no beam current, light output, weight, price or speaker power.
+- CANNOT SOURCE: crt-television: light 0.2 W (beam current 0.5 mA, 80% mask loss, 15% phosphor are unsourced), sound 0.1 W, 07:00-07:45 and 18:00-23:30 viewing hours, materials split. Searches found no published whole-tube efficacy for a 1960s color tube. Nielsen's historical table reportedly lists about 5:42 per household per day for 1966-67, but the PDF (https://develop.nielsen.com/wp-content/uploads/sites/2/2019/04/historicalviewing.pdf) could not be read here, so it is not used. The current trace totals 6.25 h, above that figure. Proposed swap: a late-era CRT set with a DOE or EPA measured test (for example a 27-inch CRT TV in the Energy Star or LBNL television test data), where on-mode watts and annual use hours are published.

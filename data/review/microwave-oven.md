@@ -14,3 +14,12 @@ Judged and left:
 - First built 1947 (history.com). APS says the Radarange reached market in 1946. Left 1947; a decision if you want 1946.
 - SVG matches the patent text: secondary ends to the magnetron envelopes, center tap to the cathodes, coax loops into one waveguide aimed at the conveyor. Labels 11 and 28 have no leader lines; minor.
 - Price is a 2026 shop price, so no CPI conversion.
+
+## Firm-up 2026-12-07
+- energy outs: Heat 561 + fan Motion 25 + lamp Light 4 -> one Heat 590 W (1,480 - 890). No published fan or lamp wattage exists for this model, and both end as room heat. Useful 890 W stays (60% x 1,480 W, DOE 55-62% cooking efficiency), https://www.govinfo.gov/content/pkg/FR-2010-07-22/html/2010-17773.htm. Estimate flag removed.
+- day use: about 20 min a day -> 12 min a day at full power; DOE average 71 operating hours a year = 11.7 min a day, https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/mwo_snopr_ch7_energyuse.pdf
+- day defrost segment 500 W for 8 min -> removed (no published level).
+- standby base 1 W -> 0.7 W: DOE tested standby for countertop ovens, 1 W (15%), 0.8 W (45%), 0.6 W (29%), 0.4 W (11%), weighted 0.73 W, https://www.govinfo.gov/content/pkg/FR-2023-06-20/html/2023-12958.htm
+- The "DOE average 166 kWh/yr" check is dropped: the cited FAQ is a PDF I could not read. New check: 12 min x 1,480 W x 365 = 108 kWh/yr cooking plus about 6 kWh standby.
+CANNOT SOURCE: microwave-oven: materials split (steel 55, plastic 15, glass 10, aluminum 6, copper 4, other 10), why: no bill of materials found for NN-SN686S; proposed swap: a microwave with a published teardown or LCA material list (designlife-cycle.com/microwave-oven is already cited but gives no unit-specific split), or keep the unit and cite its disassembly mass table.
+CANNOT SOURCE: microwave-oven: run times inside the day (07:30, 12:15, 18:40, 21:00 and their 2/3/4/3 min lengths), why: only the daily total (11.7 min) is published; the split into events is illustrative; proposed swap: RECS or a time-use survey that lists microwave events per day.

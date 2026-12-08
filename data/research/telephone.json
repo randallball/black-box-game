@@ -13,7 +13,7 @@
     "ins": [
       {
         "form": "Electricity",
-        "watts": 0.3,
+        "watts": 0.16,
         "label": "DC from a central 48 V battery"
       },
       {
@@ -37,7 +37,7 @@
       },
       {
         "form": "Heat",
-        "watts": 0.29796,
+        "watts": 0.15796,
         "useful": false,
         "label": "internal resistance"
       }
@@ -47,7 +47,7 @@
       "https://people.ece.ubc.ca/edc/4550.fall2017/lec2.pdf",
       "https://en.wikipedia.org/wiki/Model_500_telephone"
     ],
-    "notes": "The central office feeds the line from a 48 V battery. Off hook, loop current is typically 20-120 mA and the voltage at the set drops to roughly 3-9 V depending on loop length. A mid-length loop at about 40 mA and 7.5 V gives 0.3 W into the set. The carbon transmitter acts as an amplifier: the speaker's voice (on the order of 10 microwatts of sound reaching it) modulates a much larger DC current, so the signal sent down the line is a few milliwatts. Signal and earpiece figures are estimates.",
+    "notes": "The central office feeds the line from a 48 V battery. Input: a published PABX line spec gives loop current 25-40 mA and off-hook voltage 4-6 V DC (computer.rip, 2023, which also says AT&T set 20 mA as the lowest current at which the 500 performed acceptably). Mid-range values: 32.5 mA x 5 V = 0.1625 W, shown as 0.16 W. Those are line-interface specs, not a bench test of this set. The carbon transmitter acts as an amplifier: the voice modulates a larger DC current, so the signal sent down the line is a few milliwatts. The signal out (2 mW), earpiece sound (0.05 mW) and voice in (10 microwatts) have no published measurement found and remain estimates. Heat is the remainder, 0.16001 - 0.00205 = 0.15796 W.",
     "estimate": true
   },
   "day": {
@@ -58,49 +58,49 @@
       {
         "start": "08:05",
         "end": "08:06",
-        "watts": 0.16,
+        "watts": 0.39,
         "label": "ringing"
       },
       {
         "start": "08:06",
         "end": "08:14",
-        "watts": 0.3,
+        "watts": 0.16,
         "label": "call from a relative"
       },
       {
         "start": "12:30",
         "end": "12:41",
-        "watts": 0.3,
+        "watts": 0.16,
         "label": "dialing out and talking"
       },
       {
         "start": "18:20",
         "end": "18:21",
-        "watts": 0.16,
+        "watts": 0.39,
         "label": "ringing"
       },
       {
         "start": "18:21",
         "end": "18:45",
-        "watts": 0.3,
+        "watts": 0.16,
         "label": "evening call"
       },
       {
         "start": "20:00",
         "end": "20:12",
-        "watts": 0.3,
+        "watts": 0.16,
         "label": "calling a friend"
       }
     ],
     "cycles": [],
     "produces": false,
     "sources": [
-      "https://en.wikipedia.org/wiki/Model_500_telephone",
+      "https://en.wikipedia.org/wiki/Ringtone",
       "https://en.wikipedia.org/wiki/Ringer_equivalence_number"
     ],
-    "notes": "On hook, a capacitor in the ringer circuit blocks DC, so the idle set draws nothing. Ringing is about 90 V AC at 20 Hz, on 2 s and off 4 s. A ringer load of about 7 kilohm (1 REN) takes about 1.2 W while the bell sounds; averaged over a minute with a few rings, that is about 0.16 W. Call times and counts are assumptions."
+    "notes": "On hook, a capacitor in the ringer circuit blocks DC, so the idle set draws nothing. Ringing: North America specifies about 90 V AC at 20 Hz (Wikipedia, Ringtone) with a cadence of 2 s on, 4 s off (same page). One ringer equivalence number is 7000 ohm at 20 Hz (ANSI/TIA-968-B, via Wikipedia, Ringer equivalence number). Power while sounding: 90^2 / 7000 = 1.16 W, an upper bound because the ringer is partly reactive. Averaged over a full minute of rings: 1.16 x 2 / 6 = 0.39 W. Talking power is the 0.16 W from the energy section. The times and number of calls in this day are not from a survey; no published calls-per-household figure was found."
   },
-  "peak_watts": 0.3,
+  "peak_watts": 0.39,
   "materials": {
     "split": [
       [

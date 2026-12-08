@@ -13,3 +13,7 @@ Judged and left:
 - No wall draw for the Model Eleven exists online; the 20 W stays an estimate. A service manual or nameplate would settle it.
 - Patent is Berliner's gramophone (1887) while first_built is Edison's phonograph (1877); both fit the game's "phonograph".
 - Materials split is an estimate.
+
+## Firm-up 2026-12-07
+No values changed after a second pass. A ManualsLib AT6 page gives voltage and pulley data but no wattage; Garrard 401 (12 W) and 301 (16 W) remain only analogies. Radiomuseum blocks fetches (403), so nothing could be checked against a page read in full.
+- CANNOT SOURCE: phonograph: wall draw 20 W (and the 12 W motor and 8 W amplifier split), sound 0.01 W, 19:00-22:00 listening schedule, materials split. No published wall draw or service-manual figure exists for the KLH Model Eleven; the 30 W peak amplifier rating is the only wattage found. Proposed swap: Crosley Cruiser Plus portable turntable, which has a published spec-sheet power figure (9 W on mode, Currys listing https://www.currys.co.uk/products/crosley-cruiser-plus-belt-drive-bluetooth-turntable-fawn-white-10251501.html, per search result, not read in full); or the Audio-Technica AT-LP60X (manufacturer page https://audio-technica.com/en-ca/at-lp60x lists 12 V adapter, 0.6 A max, 2.6 kg).

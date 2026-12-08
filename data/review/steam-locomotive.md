@@ -16,3 +16,8 @@ Changed
 Left
 - The SVG draws the hind driver larger than the two fore drivers. The patent text does not give wheel sizes and I could not view the drawing sheet; worth a look at the image on Google Patents.
 - Tender coal 16 tonnes on Wikipedia; some USRA references say 16 short tons. Either way the day's burn fits.
+
+## Firm-up 2026-12-07
+- CPI note: 2025 base stated as 322.0; 53,600 x 322.0 / 17.3 = 997,600 -> 998,000 (value unchanged).
+- Coal heating value 13,000 Btu/lb is stated in https://patents.google.com/patent/US4425763A/en (read). Wikipedia lists 2,991 hp output, 67 sq ft grate, 200 psi, https://en.wikipedia.org/wiki/USRA_Light_Mikado
+- CANNOT SOURCE: steam-locomotive: energy flow 1,500 drawbar hp, 5% overall efficiency, coal 5,900 lb/h, 20 kW sound; and every day-trace level and duration (fire-up, siding, grade burn rates). The patent page I read gives no efficiency figure, the trains.com forum page returned 403, and no published drawbar-hp or coal-rate test for the USRA Light Mikado was found. Proposed swap: Pennsylvania Railroad K4s 4-6-2, which was tested on the Altoona locomotive testing plant with published coal and drawbar-hp results (not yet read by me; confirm before use). Flags kept. Materials split and price (Aster Hobby secondary source) also stay estimates.

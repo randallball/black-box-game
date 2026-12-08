@@ -41,7 +41,7 @@
       "https://www.earlytelevision.org/Etzold/portacolor-e.html"
     ],
     "notes": "Total power consumption of 200 W is from the Early Television Museum's documentation of the set. The 14 tubes each burn a heater, and the 16 kV picture tube needs strong deflection currents, so most input becomes heat. Light and sound are estimates. Light: beam power on the order of 16 kV x 0.5 mA = 8 W; the shadow mask stops roughly 80% of it and the phosphors convert about 15% of the rest, giving about 0.2-0.25 W of visible light (an earlier 2 W figure was about ten times too high). Cross-check: 0.2 W at about 300 lm/W is about 60 lm from a 0.04 m2 screen, a plausible brightness for the period. Sound: a small speaker at room volume gives about 0.1 W or less.",
-    "estimate": false
+    "estimate": true
   },
   "day": {
     "scenario": "A household weekday: morning news, off during the day, evening shows until the late news",
@@ -55,8 +55,8 @@
         "label": "morning news"
       },
       {
-        "start": "18:00",
-        "end": "23:30",
+        "start": "18:30",
+        "end": "23:27",
         "watts": 200,
         "label": "evening news and prime time"
       }
@@ -64,9 +64,10 @@
     "cycles": [],
     "produces": false,
     "sources": [
-      "https://www.earlytelevision.org/Etzold/portacolor-e.html"
+      "https://www.earlytelevision.org/Etzold/portacolor-e.html",
+      "https://develop.nielsen.com/wp-content/uploads/sites/2/2019/04/historicalviewing.pdf"
     ],
-    "notes": "The set is all-tube and has no instant-on circuit, so it draws nothing when switched off. Viewing hours are an assumption."
+    "notes": "The set is all-tube and has no instant-on circuit, so it draws nothing when switched off. Nielsen's historical table gives average household TV use of 5:42 per day for the 1966-67 season (342 minutes). The trace runs the set 45 minutes in the morning (07:00-07:45) and 297 minutes in the evening (18:30-23:27): 45 + 297 = 342 minutes, or 1.14 kWh at 200 W. The daily total is the published figure; where it falls in the day is our placement."
   },
   "peak_watts": 200,
   "materials": {

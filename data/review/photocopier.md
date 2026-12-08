@@ -10,3 +10,9 @@ Changed:
 Judged and left:
 - Input 1,500 W and 700 W standby are estimates; no 914 nameplate found.
 - First built 1938 is Carlson's first xerographic copy, a lab demo, not a machine. Options: keep 1938; Xerox Model A (1949), the first xerographic copier sold; or the Photostat (about 1907) if "photocopier" includes photographic copiers. Decision for the game owner since guesses are scored on this year.
+
+## Firm-up 2026-12-07
+- Price: cpi_note states the base year, $27,500 x 322.0 / 29.1 = $304,000, https://en.wikipedia.org/wiki/Xerox_914 (1959 vs 1960 launch price year is ambiguous in sources)
+- CANNOT SOURCE: photocopier: 1,500 W input, 700 W standby and the use pattern; no 914 power rating is published; proposed swap: a later copier with an ENERGY STAR or manufacturer sheet giving running, ready and sleep watts.
+- CANNOT SOURCE: photocopier: useful-output split (115/5/20 W), built on assumed lamp and motor figures; same swap.
+- CANNOT SOURCE: photocopier: materials split, no bill of materials for the 914; same swap, with a manufacturer environmental declaration.
